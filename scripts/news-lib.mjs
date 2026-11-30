@@ -93,7 +93,17 @@ export function extractJson(text) {
   const start = body.indexOf('{')
   const end = body.lastIndexOf('}')
   if (start < 0 || end <= start) throw new Error('no JSON object in model output')
-  return JSON.parse(body.slice(start, end + 1))
+  const json = body.slice(start, end + 1)
+  try {
+    return JSON.parse(json)
+  } catch (error) {
+    // Free models often drop a comma between items or leave a trailing comma; repair only those cases.
+    const repaired = json
+      .replace(/,\s*([}\]])/g, '$1')
+      .replace(/([}\]"])(\s*\n\s*)(?=["{[])/g, '$1,$2')
+    if (repaired === json) throw error
+    return JSON.parse(repaired)
+  }
 }
 
 const str = (value, max = 400) => typeof value === 'string' ? value.replace(/\s+/g, ' ').trim().slice(0, max) : ''

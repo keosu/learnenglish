@@ -38,8 +38,10 @@ const used = new Set()
 const readyAt = new Map()
 const strikes = new Map()
 
+const isFormatError = (error) => error instanceof SyntaxError || /no JSON object/.test(error.message)
+
 async function chat(messages) {
-  let lastError
+  let lastError = new Error('no provider available')
   for (const provider of providers) {
     if ((strikes.get(provider.name) ?? 0) >= 4) continue
     for (let attempt = 0; attempt < 3; attempt += 1) {
@@ -68,6 +70,8 @@ async function chat(messages) {
       } catch (error) {
         lastError = error
         readyAt.set(provider.name, Math.max(readyAt.get(provider.name) ?? 0, Date.now() + provider.gap))
+        // A malformed reply is a content problem, not a provider outage: let lesson() ask again with the error.
+        if (isFormatError(error)) throw error
         if (!/rate limited/.test(error.message)) strikes.set(provider.name, (strikes.get(provider.name) ?? 0) + 1)
         console.warn(`  ${provider.name} attempt ${attempt + 1} failed: ${error.message}`)
         if (/rate limited/.test(error.message)) continue
@@ -144,8 +148,16 @@ async function lesson(item, category) {
     { role: 'system', content: LESSON_RULES },
     { role: 'user', content: `Source: ${item.source}\nPublished: ${item.publishedAt}\nHeadline: ${item.title}\nSummary: ${item.summary.slice(0, 1400)}` },
   ]
-  for (let attempt = 0; attempt < 2; attempt += 1) {
-    const raw = await chat(messages)
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    let raw
+    try {
+      raw = await chat(messages)
+    } catch (error) {
+      if (!isFormatError(error) || attempt === 2) throw error
+      console.warn(`  reply was not valid JSON, asking again: ${error.message}`)
+      messages.push({ role: 'user', content: 'Your reply was not valid JSON. Reply again with one complete JSON object only: escape every double quote inside a string, put a comma between array items, and no trailing commas.' })
+      continue
+    }
     const result = validateLesson(raw, { ...item, category })
     if (result) return result
     const count = Array.isArray(raw?.sentences) ? raw.sentences.length : 0
@@ -184,7 +196,7 @@ async function main() {
           console.log(`  ✓ ${result.title} (${result.sentences.length} sentences)`)
         } else console.warn(`  ✗ invalid lesson: ${item.title}`)
       } catch (error) {
-        console.warn(`  ✗ ${item.title}: ${error.message}`)
+        console.warn(`  ✗ ${item.title}: ${error?.message ?? error}`)
       }
     }
   }

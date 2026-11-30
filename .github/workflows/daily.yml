@@ -37,7 +37,6 @@ jobs:
 
       - name: Generate lessons with free models
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.generate)
-        continue-on-error: true
         timeout-minutes: 40
         run: node scripts/news.mjs
 

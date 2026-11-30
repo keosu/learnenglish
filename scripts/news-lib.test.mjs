@@ -47,6 +47,7 @@ describe('model output', () => {
   it('extracts JSON from fenced replies', () => {
     expect(extractJson('Here:\n```json\n{"a":1}\n```')).toEqual({ a: 1 })
     expect(() => extractJson('OK')).toThrow()
+    expect(extractJson('{"a":[{"x":1}\n{"x":2}],"b":[1,2,],}')).toEqual({ a: [{ x: 1 }, { x: 2 }], b: [1, 2] })
   })
 
   const sentence = (en) => ({ en, zh: '中文', tip: '主干：Lawmakers reached；听：reached a 连读', focus: [{ text: 'reached a deal', meaning: '达成协议' }, { text: 'not in sentence', meaning: 'x' }] })
