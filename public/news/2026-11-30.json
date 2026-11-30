@@ -1,0 +1,1177 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T10:18:21.828Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "2z9go9",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "publishedAt": "2026-11-29T21:43:48.000Z",
+   "title": "Nvidia CEO Jensen Huang Is Scheduled to Testify Before Congress",
+   "titleZh": "英伟达首席执行官黄仁勋本周将出席国会听证",
+   "summaryZh": "英伟达首席执行官黄仁勋本周计划在美国国会两院作证，公司总法律顾问蒂姆·特特也将接受众议院委员会质询。听证安排包括公开和闭门环节，值得关注的是哪些委员会将提问以及接下来的议程。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia CEO Jensen Huang is scheduled to testify before Congress this week.",
+     "zh": "英伟达首席执行官黄仁勋计划于本周在国会作证。",
+     "tip": "主干是黄仁勋计划作证；听：scheduled to 弱读并注意 testify 重音。",
+     "focus": [
+      {
+       "text": "scheduled to testify",
+       "meaning": "计划作证",
+       "note": "常用于描述预定的正式证词或出席安排。"
+      }
+     ]
+    },
+    {
+     "en": "He is expected to appear before both houses of Congress.",
+     "zh": "预计他将在国会两院出席。",
+     "tip": "主干是他预计将出席；听：expected to 中的 to 常弱读。",
+     "focus": [
+      {
+       "text": "both houses of Congress",
+       "meaning": "国会两院",
+       "note": "指美国参议院和众议院。"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia General Counsel Tim Teter will also face questions from House committee members.",
+     "zh": "英伟达总法律顾问蒂姆·特特也将接受众议院委员会成员的提问。",
+     "tip": "主干是特特将接受提问；听：will also 连读，重读 face questions。",
+     "focus": [
+      {
+       "text": "face questions",
+       "meaning": "接受提问",
+       "note": "常用于描述某人接受正式询问或质询。"
+      }
+     ]
+    },
+    {
+     "en": "His questioning is set for a closed-door session on Wednesday.",
+     "zh": "对他的询问定于周三在闭门会议中进行。",
+     "tip": "主干是询问定于周三进行；听：set for 连读，突出 closed-door。",
+     "focus": [
+      {
+       "text": "closed-door session",
+       "meaning": "闭门会议",
+       "note": "指不对公众开放的会议。"
+      }
+     ]
+    },
+    {
+     "en": "On Tuesday, members of three House committees will question Huang.",
+     "zh": "周二，三个众议院委员会的成员将询问黄仁勋。",
+     "tip": "主干是委员会成员将询问黄仁勋；听：句首时间状语后稍停顿。",
+     "focus": [
+      {
+       "text": "three House committees",
+       "meaning": "三个众议院委员会",
+       "note": "committee 在这里指国会委员会。"
+      }
+     ]
+    },
+    {
+     "en": "The intelligence and foreign affairs committees are among those involved.",
+     "zh": "参与其中的委员会包括情报委员会和外交事务委员会。",
+     "tip": "主干是这两个委员会参与其中；听：and 连接两组委员会名称。",
+     "focus": [
+      {
+       "text": "among those involved",
+       "meaning": "属于参与其中的机构",
+       "note": "用于从较大范围中列举部分参与者。"
+      }
+     ]
+    },
+    {
+     "en": "The hearings bring company leaders before lawmakers for questioning.",
+     "zh": "这些听证会让公司领导人出席议员面前接受询问。",
+     "tip": "主干是听证会让企业领导人接受询问；听：bring 后接宾语和 before 短语。",
+     "focus": [
+      {
+       "text": "before lawmakers",
+       "meaning": "在议员面前",
+       "note": "在正式语境中表示出席议员面前。"
+      }
+     ]
+    },
+    {
+     "en": "The schedule includes both a committee session and testimony to Congress.",
+     "zh": "这项安排包括委员会会议，以及向国会作证。",
+     "tip": "主干是安排包括两项内容；听：both 后注意 and 的并列结构。",
+     "focus": [
+      {
+       "text": "testimony to Congress",
+       "meaning": "向国会作证",
+       "note": "testimony 是名词，表示正式证词。"
+      }
+     ]
+    },
+    {
+     "en": "Attention now turns to the questions lawmakers will raise and what follows.",
+     "zh": "现在，关注点转向议员将提出哪些问题，以及后续会发生什么。",
+     "tip": "主干是关注点转向问题和后续发展；听：turns to 后接并列内容。",
+     "focus": [
+      {
+       "text": "what follows",
+       "meaning": "接下来会发生什么",
+       "note": "简洁表达后续发展或下一步情况。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "When is Tim Teter scheduled to face questions?",
+     "options": [
+      "On Tuesday",
+      "On Wednesday",
+      "Later this month",
+      "The summary does not say"
+     ],
+     "answer": 1,
+     "explainZh": "摘要说明，蒂姆·特特将在周三的闭门会议中接受质询。"
+    },
+    {
+     "q": "Which committees are mentioned as being involved in questioning Huang?",
+     "options": [
+      "Finance and judiciary",
+      "Intelligence and foreign affairs",
+      "Education and health",
+      "Energy and agriculture"
+     ],
+     "answer": 1,
+     "explainZh": "摘要提到，参与询问黄仁勋的委员会包括情报委员会和外交事务委员会。"
+    }
+   ]
+  },
+  {
+   "id": "jb42dt",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "publishedAt": "2026-11-28T14:00:00.000Z",
+   "title": "Sakana AI’s Homegrown Models Aim to Boost Japan’s Industry",
+   "titleZh": "Sakana AI自研模型旨在提升日本产业竞争力",
+   "summaryZh": "Sakana AI首席执行官表示，公司自研的人工智能模型不只是为了日本的国家安全。公司还希望借此增强日本的产业竞争力，这也体现了本土人工智能技术的经济意义。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Sakana AI’s CEO says the company’s homegrown AI models serve a purpose beyond national security.",
+     "zh": "Sakana AI首席执行官表示，公司的自研人工智能模型用途不止于国家安全。",
+     "tip": "主干是CEO says models serve a purpose；听：beyond后重读。",
+     "focus": [
+      {
+       "text": "homegrown AI models",
+       "meaning": "自研人工智能模型",
+       "note": "homegrown强调在本国或本地开发。"
+      },
+      {
+       "text": "beyond national security",
+       "meaning": "超越国家安全范畴",
+       "note": "beyond表示“不仅限于”。"
+      }
+     ]
+    },
+    {
+     "en": "The company also wants these models to strengthen Japan’s industrial competitiveness.",
+     "zh": "公司还希望这些模型能够增强日本的产业竞争力。",
+     "tip": "主干是company wants models to strengthen；听：wants these会自然连读。",
+     "focus": [
+      {
+       "text": "strengthen Japan’s industrial competitiveness",
+       "meaning": "增强日本的产业竞争力",
+       "note": "strengthen常与竞争力搭配。"
+      }
+     ]
+    },
+    {
+     "en": "That goal connects artificial intelligence with the strength of the country’s industries.",
+     "zh": "这一目标将人工智能与该国产业的实力联系起来。",
+     "tip": "主干是goal connects AI with strength；听：注意connects与with的衔接。",
+     "focus": [
+      {
+       "text": "connects artificial intelligence with",
+       "meaning": "将人工智能与……联系起来",
+       "note": "connect A with B表示把两者联系起来。"
+      }
+     ]
+    },
+    {
+     "en": "Sakana AI is developing models at home, rather than relying only on technology from abroad.",
+     "zh": "Sakana AI正在本土开发模型，而不是只依赖来自国外的技术。",
+     "tip": "主干是Sakana AI is developing models；听：rather than后对比重读。",
+     "focus": [
+      {
+       "text": "developing models at home",
+       "meaning": "在本土开发模型",
+       "note": "at home在这里指本国境内。"
+      },
+      {
+       "text": "relying only on",
+       "meaning": "只依赖于",
+       "note": "rely on后接依赖的对象。"
+      }
+     ]
+    },
+    {
+     "en": "Homegrown technology can support both national priorities and business development.",
+     "zh": "本土技术既能支持国家重点目标，也能推动商业发展。",
+     "tip": "主干是technology can support；听：both和and标出并列。",
+     "focus": [
+      {
+       "text": "support both national priorities",
+       "meaning": "支持国家重点目标",
+       "note": "both...and...用于并列两项。"
+      },
+      {
+       "text": "business development",
+       "meaning": "商业发展",
+       "note": "常指企业或商业活动的发展。"
+      }
+     ]
+    },
+    {
+     "en": "The CEO’s remarks highlight a wider role for AI in Japan’s economy.",
+     "zh": "首席执行官的言论凸显了人工智能在日本经济中更广泛的作用。",
+     "tip": "主干是remarks highlight a role；听：wider重读，表示范围更广。",
+     "focus": [
+      {
+       "text": "highlight a wider role",
+       "meaning": "凸显更广泛的作用",
+       "note": "highlight表示强调或凸显。"
+      },
+      {
+       "text": "in Japan’s economy",
+       "meaning": "在日本经济中",
+       "note": "说明作用发生的领域。"
+      }
+     ]
+    },
+    {
+     "en": "The approach matters because industrial competitiveness can influence a country’s long-term economic strength.",
+     "zh": "这种做法很重要，因为产业竞争力会影响一个国家的长期经济实力。",
+     "tip": "主干是approach matters；because引出原因，听：重读competitiveness和strength。",
+     "focus": [
+      {
+       "text": "industrial competitiveness",
+       "meaning": "产业竞争力",
+       "note": "指产业在竞争中的优势与能力。"
+      },
+      {
+       "text": "long-term economic strength",
+       "meaning": "长期经济实力",
+       "note": "long-term表示长期的。"
+      }
+     ]
+    },
+    {
+     "en": "The key question is how these models will help Japanese industries compete and grow.",
+     "zh": "关键问题是，这些模型将如何帮助日本产业参与竞争并实现发展。",
+     "tip": "主干是key question is how；听：how后面是间接疑问句。",
+     "focus": [
+      {
+       "text": "help Japanese industries compete",
+       "meaning": "帮助日本产业参与竞争",
+       "note": "help后可接宾语加动词原形。"
+      },
+      {
+       "text": "compete and grow",
+       "meaning": "竞争并发展",
+       "note": "两个动词并列，共用主语。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for signs of how Sakana AI’s models support Japan’s industrial ambitions.",
+     "zh": "请关注Sakana AI的模型如何支持日本的产业发展目标。",
+     "tip": "主干是Watch for signs；听：for signs of连读，how引出具体内容。",
+     "focus": [
+      {
+       "text": "Watch for signs",
+       "meaning": "留意迹象",
+       "note": "新闻结尾常用来提示后续关注点。"
+      },
+      {
+       "text": "industrial ambitions",
+       "meaning": "产业发展目标",
+       "note": "ambitions指希望实现的目标。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to the briefing, what does Sakana AI want its homegrown models to strengthen?",
+     "options": [
+      "Japan’s industrial competitiveness",
+      "Japan’s tourism industry",
+      "The company’s overseas sales",
+      "National security alone"
+     ],
+     "answer": 0,
+     "explainZh": "文中指出，Sakana AI希望自研模型增强日本的产业竞争力，而不只是服务于国家安全。"
+    },
+    {
+     "q": "What should listeners watch for next?",
+     "options": [
+      "Whether the models support Japan’s industrial ambitions",
+      "A new model launch date",
+      "A government funding figure",
+      "A statement from another company"
+     ],
+     "answer": 0,
+     "explainZh": "最后一句提示关注这些模型如何支持日本的产业发展目标。"
+    }
+   ]
+  },
+  {
+   "id": "1loa3iv",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "publishedAt": "2026-11-29T21:54:57.000Z",
+   "title": "Startups Bring Wearable Tech Closer to the Body",
+   "titleZh": "初创公司让可穿戴科技更贴近人体",
+   "summaryZh": "两家初创公司正在探索新一代可穿戴科技，让电子设备直接接触眼睛和皮肤。这一趋势拓展了可穿戴设备的应用范围，值得继续关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Two startups are exploring a new frontier in wearable technology.",
+     "zh": "两家初创公司正在探索可穿戴科技的新领域。",
+     "tip": "主干是“两家公司正在探索领域”；听：注意 exploring 的重音。",
+     "focus": [
+      {
+       "text": "exploring a new frontier",
+       "meaning": "探索新领域",
+       "note": "常用于描述新的发展方向"
+      }
+     ]
+    },
+    {
+     "en": "Their ideas bring electronics directly onto the human eye and skin.",
+     "zh": "它们的构想让电子设备直接接触人眼和皮肤。",
+     "tip": "主干是“构想让电子设备接触眼睛和皮肤”；听：注意 onto the 连读。",
+     "focus": [
+      {
+       "text": "bring electronics directly onto",
+       "meaning": "让电子设备直接接触",
+       "note": "bring A onto B 表示把A带到B上"
+      },
+      {
+       "text": "the human eye and skin",
+       "meaning": "人眼和皮肤",
+       "note": "并列表达身体部位"
+      }
+     ]
+    },
+    {
+     "en": "One direction involves smart contact lenses placed on the eye.",
+     "zh": "一个方向涉及佩戴在眼睛上的智能隐形眼镜。",
+     "tip": "主干是“一个方向涉及智能隐形眼镜”；听：placed on 是后置修饰。",
+     "focus": [
+      {
+       "text": "smart contact lenses",
+       "meaning": "智能隐形眼镜",
+       "note": "科技与日常用品结合的表达"
+      }
+     ]
+    },
+    {
+     "en": "Another involves smart bandages worn directly on the skin.",
+     "zh": "另一个方向涉及直接贴在皮肤上的智能绷带。",
+     "tip": "主干是“另一个方向涉及智能绷带”；听：注意 worn directly on 的重音。",
+     "focus": [
+      {
+       "text": "smart bandages",
+       "meaning": "智能绷带",
+       "note": "指具备电子功能的绷带"
+      },
+      {
+       "text": "directly on the skin",
+       "meaning": "直接贴在皮肤上",
+       "note": "强调设备与身体的接触"
+      }
+     ]
+    },
+    {
+     "en": "Together, these projects point to wearable devices becoming more personal.",
+     "zh": "这些项目共同显示，可穿戴设备正变得更加贴近个人。",
+     "tip": "主干是“这些项目显示设备变得更贴近个人”；听：注意 becoming 的弱读。",
+     "focus": [
+      {
+       "text": "point to",
+       "meaning": "表明，指向",
+       "note": "常用于引出趋势或证据"
+      },
+      {
+       "text": "more personal",
+       "meaning": "更加贴近个人",
+       "note": "描述更直接服务于个人的技术"
+      }
+     ]
+    },
+    {
+     "en": "Wearable technology already connects electronic tools with everyday life.",
+     "zh": "可穿戴科技早已将电子工具与日常生活联系起来。",
+     "tip": "主干是“可穿戴科技连接工具与日常生活”；听：注意 connects 的词尾。",
+     "focus": [
+      {
+       "text": "connects electronic tools with",
+       "meaning": "将电子工具与……联系起来",
+       "note": "connect A with B 表示连接两者"
+      }
+     ]
+    },
+    {
+     "en": "These startups are pushing that idea closer to the body itself.",
+     "zh": "这些初创公司正推动这一理念进一步贴近人体本身。",
+     "tip": "主干是“初创公司推动这一理念”；听：注意 closer to 的连读。",
+     "focus": [
+      {
+       "text": "pushing that idea",
+       "meaning": "推动这一理念",
+       "note": "push an idea 表示推动某种想法"
+      },
+      {
+       "text": "closer to the body",
+       "meaning": "更贴近身体",
+       "note": "比较级 closer 表示距离更近"
+      }
+     ]
+    },
+    {
+     "en": "The shift matters because it could expand where wearable technology is used.",
+     "zh": "这一变化很重要，因为它可能扩大可穿戴科技的应用场景。",
+     "tip": "主干是“这一变化很重要，因为它可能扩大应用范围”；听：注意 because 后的原因。",
+     "focus": [
+      {
+       "text": "The shift matters",
+       "meaning": "这一变化很重要",
+       "note": "简洁说明事件的重要性"
+      },
+      {
+       "text": "expand where",
+       "meaning": "扩大……的应用范围",
+       "note": "where 引导应用地点或场景"
+      }
+     ]
+    },
+    {
+     "en": "Watch how these ideas develop as electronics move onto the eye and skin.",
+     "zh": "随着电子设备进入眼睛和皮肤领域，值得关注这些构想将如何发展。",
+     "tip": "主干是“关注构想如何发展”；听：how 引导宾语从句。",
+     "focus": [
+      {
+       "text": "Watch how these ideas develop",
+       "meaning": "关注这些构想如何发展",
+       "note": "常用于新闻结尾展望后续"
+      },
+      {
+       "text": "move onto the eye and skin",
+       "meaning": "进入眼睛和皮肤领域",
+       "note": "onto 表示移动到表面"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where are the startups bringing electronics, according to the briefing?",
+     "options": [
+      "Onto the human eye and skin",
+      "Inside household appliances",
+      "Into public transport systems",
+      "Under city streets"
+     ],
+     "answer": 0,
+     "explainZh": "文中说明，这些初创公司探索将电子设备直接用于眼睛和皮肤。"
+    },
+    {
+     "q": "What should listeners watch next?",
+     "options": [
+      "How the ideas develop",
+      "When the startups open new offices",
+      "How much the devices cost",
+      "Which company hires more staff"
+     ],
+     "answer": 0,
+     "explainZh": "简报最后提出，应关注这些构想接下来如何发展。"
+    }
+   ]
+  },
+  {
+   "id": "1fyegm8",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/former-philippine-president-rodrigo-dutertes-icc-trial-set-to-begin",
+   "publishedAt": "2026-11-30T09:38:19.000Z",
+   "title": "Duterte’s ICC Trial Set to Begin",
+   "titleZh": "杜特尔特国际刑事法院审判即将开始",
+   "summaryZh": "菲律宾前总统罗德里戈·杜特尔特在国际刑事法院的审判将于周一开始，他被控犯有危害人类罪。此案与他多年进行的禁毒战争有关，审判将审视这些指控。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The trial of former Philippine President Rodrigo Duterte is set to begin Monday at the International Criminal Court.",
+     "zh": "菲律宾前总统罗德里戈·杜特尔特的审判定于周一在国际刑事法院开始。",
+     "tip": "主干是审判将开始；听：注意 to begin 的连读。",
+     "focus": [
+      {
+       "text": "is set to begin",
+       "meaning": "定于开始",
+       "note": "常用于报道计划或安排。"
+      },
+      {
+       "text": "International Criminal Court",
+       "meaning": "国际刑事法院",
+       "note": "机构名称，常简称 ICC。"
+      }
+     ]
+    },
+    {
+     "en": "Duterte is accused of crimes against humanity in connection with his years-long war on drugs.",
+     "zh": "杜特尔特被控犯有危害人类罪，相关指控涉及他持续多年的禁毒战争。",
+     "tip": "主干是杜特尔特被控；听：重音落在 crimes 和 humanity。",
+     "focus": [
+      {
+       "text": "is accused of",
+       "meaning": "被指控",
+       "note": "后接罪名或行为。"
+      },
+      {
+       "text": "years-long war on drugs",
+       "meaning": "持续多年的禁毒战争",
+       "note": "years-long 表示持续多年。"
+      }
+     ]
+    },
+    {
+     "en": "The case concerns actions linked to Duterte’s long-running campaign against drugs.",
+     "zh": "此案涉及与杜特尔特长期禁毒行动有关的行为。",
+     "tip": "主干是此案涉及相关行为；听：注意 concerns 后接的内容。",
+     "focus": [
+      {
+       "text": "The case concerns",
+       "meaning": "此案涉及",
+       "note": "concern 作动词，表示涉及或关于。"
+      },
+      {
+       "text": "campaign against drugs",
+       "meaning": "禁毒行动",
+       "note": "campaign 可指持续开展的行动。"
+      }
+     ]
+    },
+    {
+     "en": "Duterte served as president of the Philippines before becoming a former president.",
+     "zh": "杜特尔特曾担任菲律宾总统，后来成为前总统。",
+     "tip": "主干是杜特尔特曾任总统；听：served as 意为担任。",
+     "focus": [
+      {
+       "text": "served as president",
+       "meaning": "担任总统",
+       "note": "serve as 表示担任某职务。"
+      },
+      {
+       "text": "the Philippines",
+       "meaning": "菲律宾",
+       "note": "国家名称前通常用 the。"
+      }
+     ]
+    },
+    {
+     "en": "The International Criminal Court is the court where this trial is taking place.",
+     "zh": "国际刑事法院是这场审判举行的法院。",
+     "tip": "主干是该法院是审判地点；听：where 引出地点信息。",
+     "focus": [
+      {
+       "text": "trial is taking place",
+       "meaning": "审判正在举行",
+       "note": "take place 表示发生或举行。"
+      }
+     ]
+    },
+    {
+     "en": "The proceedings will examine accusations tied to Duterte’s years-long anti-drug campaign.",
+     "zh": "审理将检视与杜特尔特多年禁毒行动相关的指控。",
+     "tip": "主干是审理将检视指控；听：注意 tied to 表示相关。",
+     "focus": [
+      {
+       "text": "examine accusations",
+       "meaning": "审视指控",
+       "note": "examine 常用于调查或审理语境。"
+      },
+      {
+       "text": "tied to",
+       "meaning": "与……有关",
+       "note": "口语中常用来表示关联。"
+      }
+     ]
+    },
+    {
+     "en": "Crimes against humanity is the accusation described in the report, not a verdict.",
+     "zh": "报道所述的是危害人类罪的指控，而不是判决。",
+     "tip": "主干是这是指控而非判决；听：not a verdict 有对比重音。",
+     "focus": [
+      {
+       "text": "the accusation described",
+       "meaning": "所述的指控",
+       "note": "过去分词短语修饰 accusation。"
+      },
+      {
+       "text": "not a verdict",
+       "meaning": "不是判决",
+       "note": "用于区分指控与裁决。"
+      }
+     ]
+    },
+    {
+     "en": "The start of the trial matters because it brings the accusations before an international court.",
+     "zh": "审判开始很重要，因为这使相关指控进入国际法院审理程序。",
+     "tip": "主干是审判开始很重要；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "The start of the trial",
+       "meaning": "审判开始",
+       "note": "名词短语，可作句子主语。"
+      },
+      {
+       "text": "before an international court",
+       "meaning": "在国际法院面前",
+       "note": "before 此处表示提交法院审理。"
+      }
+     ]
+    },
+    {
+     "en": "Next, attention will turn to the proceedings and how the court addresses the accusations.",
+     "zh": "接下来，人们将关注审理进程以及法院如何处理这些指控。",
+     "tip": "主干是关注将转向审理进程；听：注意 turn to 后接关注对象。",
+     "focus": [
+      {
+       "text": "attention will turn to",
+       "meaning": "关注将转向",
+       "note": "新闻报道中常用来引出后续焦点。"
+      },
+      {
+       "text": "addresses the accusations",
+       "meaning": "处理这些指控",
+       "note": "address 作动词，表示处理或应对。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where is Rodrigo Duterte’s trial set to begin?",
+     "options": [
+      "At the International Criminal Court",
+      "At a Philippine city court",
+      "At the United Nations",
+      "At a national parliament"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，杜特尔特的审判将在国际刑事法院开始。"
+    },
+    {
+     "q": "What are the accusations connected to?",
+     "options": [
+      "His years-long war on drugs",
+      "A campaign for public office",
+      "A dispute over trade",
+      "His years as a judge"
+     ],
+     "answer": 0,
+     "explainZh": "摘要称，危害人类罪指控与他多年进行的禁毒战争有关。"
+    }
+   ]
+  },
+  {
+   "id": "hputc9",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-11-30T09:53:36.000Z",
+   "title": "Kim Jong Un to Visit China, State Media Says",
+   "titleZh": "朝鲜官方媒体称金正恩将访问中国",
+   "summaryZh": "朝鲜官方媒体称，金正恩将访问中国，这将是他今年第二次与习近平会面。此前，习近平于六月访问了平壤；此次行程受到关注，因为两位领导人今年将再次会面。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "North Korean state media says Kim Jong Un is set to visit China.",
+     "zh": "朝鲜官方媒体称，金正恩将访问中国。",
+     "tip": "主干：媒体称金正恩将访问中国；听：注意连读 set to。",
+     "focus": [
+      {
+       "text": "state media says",
+       "meaning": "官方媒体称",
+       "note": "用于转述官方媒体发布的信息。"
+      },
+      {
+       "text": "is set to visit",
+       "meaning": "即将访问",
+       "note": "常用于报道计划或预定行程。"
+      }
+     ]
+    },
+    {
+     "en": "The trip would bring Kim together with Chinese President Xi Jinping.",
+     "zh": "此次行程将使金正恩与中国国家主席习近平会面。",
+     "tip": "主干：行程将让两人会面；听：重读 bring、together 和 Xi Jinping。",
+     "focus": [
+      {
+       "text": "bring Kim together with",
+       "meaning": "让金正恩与……会面",
+       "note": "描述安排会面或使人相聚。"
+      }
+     ]
+    },
+    {
+     "en": "It would be Kim's second meeting with Xi this year.",
+     "zh": "这将是金正恩今年第二次与习近平会面。",
+     "tip": "主干：这将是第二次会面；听：留意 Kim's 中的弱读。",
+     "focus": [
+      {
+       "text": "second meeting with",
+       "meaning": "第二次与……会面",
+       "note": "说明会面的次数和对象。"
+      },
+      {
+       "text": "this year",
+       "meaning": "今年",
+       "note": "用于限定事件发生的时间范围。"
+      }
+     ]
+    },
+    {
+     "en": "Xi visited Pyongyang in June, ahead of the planned trip.",
+     "zh": "习近平于六月访问平壤，早于此次计划中的行程。",
+     "tip": "主干：习近平六月访问平壤；听：句尾 ahead of 表示“早于”。",
+     "focus": [
+      {
+       "text": "visited Pyongyang in June",
+       "meaning": "于六月访问平壤",
+       "note": "常见的“动词＋地点＋时间”表达。"
+      },
+      {
+       "text": "ahead of the planned trip",
+       "meaning": "在计划行程之前",
+       "note": "ahead of 表示时间上早于。"
+      }
+     ]
+    },
+    {
+     "en": "That earlier visit was part of the sequence leading to another meeting.",
+     "zh": "此前的访问是促成又一次会面的过程中的一环。",
+     "tip": "主干：此前的访问是过程中的一环；听：注意 leading to 后接结果。",
+     "focus": [
+      {
+       "text": "earlier visit",
+       "meaning": "此前的访问",
+       "note": "用 earlier 指前面提到的访问。"
+      },
+      {
+       "text": "leading to another meeting",
+       "meaning": "促成又一次会面",
+       "note": "leading to 后接结果或后续事件。"
+      }
+     ]
+    },
+    {
+     "en": "The two leaders are therefore due to meet twice this year.",
+     "zh": "因此，两位领导人今年预计将会面两次。",
+     "tip": "主干：两位领导人预计会面两次；听：重读 meet twice。",
+     "focus": [
+      {
+       "text": "twice this year",
+       "meaning": "今年两次",
+       "note": "twice 表示两次，常用于概括次数。"
+      }
+     ]
+    },
+    {
+     "en": "The report centers on the leaders' planned contact, not further details.",
+     "zh": "报道重点是两位领导人计划中的接触，而非更多细节。",
+     "tip": "主干：报道关注计划中的接触；听：注意 not 后的对比语气。",
+     "focus": [
+      {
+       "text": "centers on",
+       "meaning": "重点关注",
+       "note": "表示报道或讨论的核心内容。"
+      },
+      {
+       "text": "planned contact",
+       "meaning": "计划中的接触",
+       "note": "概括安排中的会面或交流。"
+      }
+     ]
+    },
+    {
+     "en": "The visit matters because it would add another meeting to their year.",
+     "zh": "此次访问很重要，因为这将使两人今年再多一次会面。",
+     "tip": "主干：访问重要，因为会增加一次会面；听：because 引出原因。",
+     "focus": [
+      {
+       "text": "matters because",
+       "meaning": "重要，因为",
+       "note": "常用于引出事件重要性的原因。"
+      },
+      {
+       "text": "another meeting",
+       "meaning": "又一次会面",
+       "note": "another 表示额外的一次。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further information about the trip and its timing.",
+     "zh": "请关注有关此次行程及其时间安排的更多信息。",
+     "tip": "主干：关注行程和时间安排的后续信息；听：注意 watch for 的弱读。",
+     "focus": [
+      {
+       "text": "Watch for further information",
+       "meaning": "关注更多信息",
+       "note": "常用于提示听众留意后续消息。"
+      },
+      {
+       "text": "its timing",
+       "meaning": "它的时间安排",
+       "note": "its 指代前面的行程。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What would Kim Jong Un's trip to China mark?",
+     "options": [
+      "His first meeting with Xi this year",
+      "His second meeting with Xi this year",
+      "Xi's second visit to Pyongyang this year",
+      "A meeting in Pyongyang"
+     ],
+     "answer": 1,
+     "explainZh": "摘要指出，此次行程将是金正恩今年第二次与习近平会面。"
+    },
+    {
+     "q": "What happened before the planned trip?",
+     "options": [
+      "Kim visited Pyongyang in June",
+      "Xi visited Pyongyang in June",
+      "Xi visited China in June",
+      "The leaders met twice in June"
+     ],
+     "answer": 1,
+     "explainZh": "习近平此前于六月访问了平壤。"
+    }
+   ]
+  },
+  {
+   "id": "1rsa30n",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+   "publishedAt": "2026-11-29T22:23:49.000Z",
+   "title": "Spain’s Conservative Party Wins but Needs Far-Right Support",
+   "titleZh": "西班牙保守党获胜，但执政需要极右翼支持",
+   "summaryZh": "西班牙保守党在一场备受争议的选举中获胜。极右翼政党可能左右谁来掌控政府，因此接下来的政治协商备受关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Spain’s conservative party has won an election seen as one of the country’s most contentious in recent memory.",
+     "zh": "西班牙保守党赢得了一场选举，这场选举被视为该国近年记忆中争议最大的一场。",
+     "tip": "主干是“保守党赢得选举”；听：注意 contentious 的重音。",
+     "focus": [
+      {
+       "text": "has won an election",
+       "meaning": "赢得选举",
+       "note": "现在完成时强调已发生的结果。"
+      },
+      {
+       "text": "most contentious",
+       "meaning": "最具争议的",
+       "note": "contentious 常用于描述争议激烈的事件。"
+      }
+     ]
+    },
+    {
+     "en": "But the party may not be able to govern Spain on its own.",
+     "zh": "但该党可能无法单独治理西班牙。",
+     "tip": "主干是“该党可能无法执政”；听：注意 may not 的连读。",
+     "focus": [
+      {
+       "text": "govern Spain",
+       "meaning": "治理西班牙",
+       "note": "govern 后直接接所治理的对象。"
+      }
+     ]
+    },
+    {
+     "en": "A far-right party is poised to play a key role in deciding who controls the government.",
+     "zh": "一个极右翼政党很可能在决定谁掌控政府一事上发挥关键作用。",
+     "tip": "主干是“极右翼政党将发挥关键作用”；听：注意 poised to 的连读。",
+     "focus": [
+      {
+       "text": "play a key role",
+       "meaning": "发挥关键作用",
+       "note": "常用来强调某方的重要影响。"
+      },
+      {
+       "text": "controls the government",
+       "meaning": "掌控政府",
+       "note": "control 在这里表示掌握政权。"
+      }
+     ]
+    },
+    {
+     "en": "The conservative party’s win leaves open the question of how the country will be governed.",
+     "zh": "保守党的胜利使该国将如何治理的问题仍悬而未决。",
+     "tip": "主干是“胜利留下一个问题”；听：注意 leaves open 的重读。",
+     "focus": [
+      {
+       "text": "leaves open the question",
+       "meaning": "使问题仍未解决",
+       "note": "用于表示某个问题尚无定论。"
+      }
+     ]
+    },
+    {
+     "en": "The election has been described as especially contentious in recent memory.",
+     "zh": "这场选举被认为是近年记忆中争议尤其激烈的一次。",
+     "tip": "主干是“选举被描述为争议激烈”；听：注意 been described 的弱读。",
+     "focus": [
+      {
+       "text": "especially contentious",
+       "meaning": "争议尤其激烈",
+       "note": "especially 用来加强形容词的程度。"
+      },
+      {
+       "text": "in recent memory",
+       "meaning": "在近年的记忆中",
+       "note": "指人们近些年来记得的时期。"
+      }
+     ]
+    },
+    {
+     "en": "The result could give the far-right party influence beyond its own election win.",
+     "zh": "这一结果可能让极右翼政党获得超出其自身选举胜利所带来的影响力。",
+     "tip": "主干是“结果可能给予影响力”；听：注意 could give 的弱读。",
+     "focus": [
+      {
+       "text": "give the far-right party influence",
+       "meaning": "赋予极右翼政党影响力",
+       "note": "give 后接对象和所给予的东西。"
+      }
+     ]
+    },
+    {
+     "en": "Its role may shape which political group gets to lead the government.",
+     "zh": "它所扮演的角色可能影响哪个政治团体能够领导政府。",
+     "tip": "主干是“它的角色可能影响谁来领导”；听：注意 which 的重音。",
+     "focus": [
+      {
+       "text": "shape which political group",
+       "meaning": "影响哪个政治团体",
+       "note": "shape 在此表示影响事情的发展或结果。"
+      },
+      {
+       "text": "lead the government",
+       "meaning": "领导政府",
+       "note": "常用于描述执政或掌管政府。"
+      }
+     ]
+    },
+    {
+     "en": "The next point to watch is whether the conservatives can secure enough support to govern.",
+     "zh": "接下来值得关注的是，保守党能否获得足够支持来执政。",
+     "tip": "主干是“接下来要看保守党能否获得支持”；听：注意 whether 后的语调。",
+     "focus": [
+      {
+       "text": "the next point to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "新闻报道中常用于引出后续发展。"
+      },
+      {
+       "text": "secure enough support",
+       "meaning": "获得足够支持",
+       "note": "secure 在此表示成功取得。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why may Spain’s conservative party need another party to govern?",
+     "options": [
+      "It may not be able to govern on its own.",
+      "It has withdrawn from the election.",
+      "It has agreed to hand over the government.",
+      "It has lost control of the election process."
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，保守党可能无法单独执政。"
+    },
+    {
+     "q": "What role is the far-right party poised to play?",
+     "options": [
+      "It may help decide who controls the government.",
+      "It will organize the next election.",
+      "It will replace the conservative party in the election.",
+      "It will decide whether the election was contentious."
+     ],
+     "answer": 0,
+     "explainZh": "极右翼政党可能在决定谁掌控政府一事上发挥关键作用。"
+    }
+   ]
+  },
+  {
+   "id": "1smva1p",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+   "publishedAt": "2026-11-30T08:40:34.000Z",
+   "title": "Xi Jinping to Host Kim Jong Un on State Visit to China",
+   "titleZh": "习近平将接待金正恩对中国进行国事访问",
+   "summaryZh": "朝鲜领导人金正恩应中国国家主席习近平邀请，将访问中国。此行预计将聚焦进一步扩大两国合作，因此值得关注双方如何推进合作。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "North Korean leader Kim Jong Un will visit China for a state visit.",
+     "zh": "朝鲜领导人金正恩将对中国进行国事访问。",
+     "tip": "主干：Kim Jong Un will visit China；听：注意弱读的 will。",
+     "focus": [
+      {
+       "text": "state visit",
+       "meaning": "国事访问",
+       "note": "指国家领导人正式出访。"
+      }
+     ]
+    },
+    {
+     "en": "The trip will take place at the invitation of Chinese President Xi Jinping.",
+     "zh": "此次访问应中国国家主席习近平的邀请进行。",
+     "tip": "主干：The trip will take place；听：at the 常连读。",
+     "focus": [
+      {
+       "text": "at the invitation of",
+       "meaning": "应……的邀请",
+       "note": "正式表达，后接邀请方。"
+      }
+     ]
+    },
+    {
+     "en": "Both countries announced the visit on Monday.",
+     "zh": "两国于周一宣布了此次访问。",
+     "tip": "主干：Both countries announced；听：重读 announced 和 Monday。",
+     "focus": [
+      {
+       "text": "announced the visit",
+       "meaning": "宣布此次访问",
+       "note": "announce 后可直接接所宣布的事。"
+      }
+     ]
+    },
+    {
+     "en": "The two leaders represent China and North Korea, neighboring countries in East Asia.",
+     "zh": "两位领导人分别代表中国和朝鲜，这两个国家都位于东亚并且彼此相邻。",
+     "tip": "主干：The two leaders represent China and North Korea；听：注意句末补充说明。",
+     "focus": [
+      {
+       "text": "neighboring countries",
+       "meaning": "邻国",
+       "note": "neighboring 作形容词，表示彼此相邻。"
+      }
+     ]
+    },
+    {
+     "en": "Their meeting is expected to focus on expanding cooperation between the two countries.",
+     "zh": "预计两国领导人的会晤将聚焦于扩大两国合作。",
+     "tip": "主干：Their meeting is expected to focus；听：expected to 常弱读。",
+     "focus": [
+      {
+       "text": "focus on expanding cooperation",
+       "meaning": "聚焦于扩大合作",
+       "note": "focus on 后接名词或动名词。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement does not provide further details about the visit or its agenda.",
+     "zh": "公告没有提供有关此次访问或其议程的更多细节。",
+     "tip": "主干：The announcement does not provide；听：注意 does not 的弱读。",
+     "focus": [
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "常用于表示尚未公布的具体信息。"
+      }
+     ]
+    },
+    {
+     "en": "China and North Korea have a history of cooperation, making this visit significant to both sides.",
+     "zh": "中国和朝鲜有合作历史，因此此次访问对双方都具有重要意义。",
+     "tip": "主干：China and North Korea have a history；听：句尾 making 引出结果。",
+     "focus": [
+      {
+       "text": "a history of cooperation",
+       "meaning": "合作历史",
+       "note": "表示过去曾有合作关系。"
+      }
+     ]
+    },
+    {
+     "en": "The trip could offer a chance to discuss how that cooperation may grow.",
+     "zh": "此次访问可能提供机会，讨论如何进一步发展两国合作。",
+     "tip": "主干：The trip could offer a chance；听：注意 could 的弱读。",
+     "focus": [
+      {
+       "text": "offer a chance",
+       "meaning": "提供机会",
+       "note": "后面常接 to 加动词原形。"
+      }
+     ]
+    },
+    {
+     "en": "Observers will watch for more details on the visit and its plans for cooperation.",
+     "zh": "观察人士将关注此次访问的更多细节，以及双方的合作计划。",
+     "tip": "主干：Observers will watch；听：重读 details 和 cooperation。",
+     "focus": [
+      {
+       "text": "watch for more details",
+       "meaning": "关注更多细节",
+       "note": "watch for 表示留意即将出现的信息。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why will Kim Jong Un visit China?",
+     "options": [
+      "At Xi Jinping's invitation",
+      "To announce a new trade deal",
+      "To attend a regional sports event",
+      "To meet leaders from other countries"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，金正恩应中国国家主席习近平的邀请访问中国。"
+    },
+    {
+     "q": "What is the trip expected to focus on?",
+     "options": [
+      "Expanding cooperation between the two countries",
+      "Discussing a new regional election",
+      "Announcing a change in leadership",
+      "Planning a public celebration"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，此行预计将聚焦于进一步扩大两国合作。"
+    }
+   ]
+  }
+ ]
+}
