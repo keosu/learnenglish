@@ -1,0 +1,1535 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-02T18:00:35.884Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "njo9yq",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "publishedAt": "2026-12-02T16:55:23.000Z",
+   "title": "Huang’s Testimony Reveals Chip Diversion and Pressure on Nvidia’s Board",
+   "titleZh": "黄仁勋作证称芯片被转运，并指万斯向英伟达董事会施压",
+   "summaryZh": "英伟达首席执行官黄仁勋在闭门作证中承认芯片被转运至中国，并称万斯曾向董事会施压，要求恢复他的职务。这场长达12小时的证词受到关注，后续需观察相关说法是否带来进一步影响。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia CEO Jensen Huang gave a twelve-hour, closed-door testimony about the company.",
+     "zh": "英伟达首席执行官黄仁勋就公司事务进行了长达十二小时的闭门作证。",
+     "tip": "主干是 Huang gave a testimony；听：注意 closed-door 连读。",
+     "focus": [
+      {
+       "text": "closed-door testimony",
+       "meaning": "闭门作证",
+       "note": "形容不对公众开放的证词陈述。"
+      }
+     ]
+    },
+    {
+     "en": "During the hearing, Huang admitted that chips had been diverted to China.",
+     "zh": "在听证期间，黄仁勋承认芯片曾被转运至中国。",
+     "tip": "主干是 Huang admitted；听：留意 admitted 后的 that 从句。",
+     "focus": [
+      {
+       "text": "admitted that",
+       "meaning": "承认……",
+       "note": "常用于引出承认的内容。"
+      },
+      {
+       "text": "diverted to China",
+       "meaning": "被转运至中国",
+       "note": "描述货物被转往某个目的地。"
+      }
+     ]
+    },
+    {
+     "en": "He also testified that JD Vance had pressured Nvidia’s board to reinstate him.",
+     "zh": "他还作证称，JD万斯曾向英伟达董事会施压，要求恢复他的职务。",
+     "tip": "主干是 He testified；听：注意 had pressured 的重音。",
+     "focus": [
+      {
+       "text": "pressured Nvidia’s board",
+       "meaning": "向英伟达董事会施压",
+       "note": "pressure 后可接受压力的一方。"
+      },
+      {
+       "text": "to reinstate him",
+       "meaning": "恢复他的职务",
+       "note": "to 引出施压的目的。"
+      }
+     ]
+    },
+    {
+     "en": "The testimony took place behind closed doors, so the public could not attend.",
+     "zh": "这场作证是在闭门情况下进行的，因此公众无法参加。",
+     "tip": "主干是 The testimony took place；听：so 连接原因与结果。",
+     "focus": [
+      {
+       "text": "behind closed doors",
+       "meaning": "在闭门情况下",
+       "note": "常用来形容不公开进行的事情。"
+      }
+     ]
+    },
+    {
+     "en": "Huang’s account linked chip diversion with pressure involving the company’s board.",
+     "zh": "黄仁勋的陈述将芯片转运与涉及公司董事会的施压联系起来。",
+     "tip": "主干是 Huang’s account linked A with B；听：注意 linked with 弱读。",
+     "focus": [
+      {
+       "text": "linked chip diversion with",
+       "meaning": "将芯片转运与……联系起来",
+       "note": "link A with B 表示把两者关联起来。"
+      }
+     ]
+    },
+    {
+     "en": "The hearing involved a major technology company and senior political figures.",
+     "zh": "这场听证涉及一家大型科技公司和政界高层人士。",
+     "tip": "主干是 The hearing involved；听：注意 involved 的重音。",
+     "focus": [
+      {
+       "text": "senior political figures",
+       "meaning": "政界高层人士",
+       "note": "指具有重要职位或影响力的政治人物。"
+      }
+     ]
+    },
+    {
+     "en": "Chip diversion matters because it concerns where technology products are sent.",
+     "zh": "芯片转运之所以重要，是因为它关系到科技产品被送往何处。",
+     "tip": "主干是 Chip diversion matters；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "where technology products are sent",
+       "meaning": "科技产品被送往何处",
+       "note": "where 引导间接疑问从句。"
+      }
+     ]
+    },
+    {
+     "en": "The account of political pressure also raises questions about board decisions.",
+     "zh": "关于政治施压的说法也引发了人们对董事会决策的疑问。",
+     "tip": "主干是 The account raises questions；听：注意 raises questions 连读。",
+     "focus": [
+      {
+       "text": "raises questions about",
+       "meaning": "引发对……的疑问",
+       "note": "常用于指出某事引起关注或疑虑。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further developments concerning Huang’s claims and Nvidia’s board.",
+     "zh": "接下来要关注黄仁勋的说法和英伟达董事会是否出现进一步进展。",
+     "tip": "主干是 Watch for developments；听：watch for 意为留意。",
+     "focus": [
+      {
+       "text": "further developments",
+       "meaning": "进一步进展",
+       "note": "常用于新闻报道中的后续动态。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Huang admit during the hearing?",
+     "options": [
+      "That chips had been diverted to China",
+      "That Nvidia had closed its offices",
+      "That the board had resigned",
+      "That he had left the company"
+     ],
+     "answer": 0,
+     "explainZh": "材料称黄仁勋承认芯片曾被转运至中国。"
+    },
+    {
+     "q": "According to Huang’s testimony, who pressured Nvidia’s board to reinstate him?",
+     "options": [
+      "The company’s customers",
+      "JD Vance",
+      "The hearing’s organizers",
+      "The public"
+     ],
+     "answer": 1,
+     "explainZh": "材料称黄仁勋作证表示，JD万斯曾向董事会施压，要求恢复他的职务。"
+    }
+   ]
+  },
+  {
+   "id": "7egz98",
+   "category": "ai",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "publishedAt": "2026-12-01T16:30:00.000Z",
+   "title": "OpenAI and AWS Expand Their Partnership",
+   "titleZh": "OpenAI与AWS扩大合作伙伴关系",
+   "summaryZh": "OpenAI与AWS扩大合作，帮助企业加强网络防御，并将人工智能投入实际应用。这项合作旨在支持企业更有效地运用AI应对网络安全需求。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and AWS are expanding their partnership to support enterprise technology needs.",
+     "zh": "OpenAI与AWS正在扩大合作伙伴关系，以支持企业的技术需求。",
+     "tip": "主干是两家公司正在扩大合作；听：注意 are expanding 的连读。",
+     "focus": [
+      {
+       "text": "expanding their partnership",
+       "meaning": "扩大合作伙伴关系",
+       "note": "常用于描述合作范围增加。"
+      },
+      {
+       "text": "enterprise technology needs",
+       "meaning": "企业技术需求",
+       "note": "enterprise 指企业级的或面向企业的。"
+      }
+     ]
+    },
+    {
+     "en": "The companies aim to help businesses strengthen their cyber defenses.",
+     "zh": "两家公司旨在帮助企业加强网络防御。",
+     "tip": "主干是 companies aim to help；听：重读 strengthen 和 defenses。",
+     "focus": [
+      {
+       "text": "help businesses",
+       "meaning": "帮助企业",
+       "note": "help 后可接宾语和动词原形。"
+      },
+      {
+       "text": "strengthen their cyber defenses",
+       "meaning": "加强网络防御",
+       "note": "strengthen 表示增强能力或防护。"
+      }
+     ]
+    },
+    {
+     "en": "They also want to bring artificial intelligence into production.",
+     "zh": "他们还希望将人工智能投入实际应用。",
+     "tip": "主干是 They want to bring；听：注意 want to 常弱读为 wanna。",
+     "focus": [
+      {
+       "text": "bring artificial intelligence",
+       "meaning": "引入人工智能",
+       "note": "bring ... into 常表示让某物进入某种状态。"
+      },
+      {
+       "text": "into production",
+       "meaning": "投入生产或实际应用",
+       "note": "在这里指从开发走向实际使用。"
+      }
+     ]
+    },
+    {
+     "en": "That means moving AI beyond testing and into real business operations.",
+     "zh": "这意味着让人工智能超越测试阶段，进入真实的商业运营。",
+     "tip": "主干是 That means moving AI；听：注意 beyond 与 into 的对比重音。",
+     "focus": [
+      {
+       "text": "beyond testing",
+       "meaning": "超越测试阶段",
+       "note": "beyond 表示超过某个阶段或范围。"
+      },
+      {
+       "text": "business operations",
+       "meaning": "商业运营",
+       "note": "常指企业日常运作。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement came at re:Invent, AWS's annual cloud computing conference.",
+     "zh": "这项消息是在AWS年度云计算大会 re:Invent 上公布的。",
+     "tip": "主干是 The announcement came；听：逗号后是补充说明。",
+     "focus": [
+      {
+       "text": "annual cloud computing conference",
+       "meaning": "年度云计算大会",
+       "note": "annual 表示每年举行的。"
+      }
+     ]
+    },
+    {
+     "en": "Cloud services allow organizations to run digital tools over the internet.",
+     "zh": "云服务让各类组织能够通过互联网运行数字工具。",
+     "tip": "主干是 Cloud services allow organizations；听：注意 allow 后接 to run。",
+     "focus": [
+      {
+       "text": "run digital tools",
+       "meaning": "运行数字工具",
+       "note": "run 在技术语境中表示运行软件或系统。"
+      },
+      {
+       "text": "over the internet",
+       "meaning": "通过互联网",
+       "note": "over 在此表示借助某种网络或渠道。"
+      }
+     ]
+    },
+    {
+     "en": "For companies, stronger cyber defenses can help protect systems and information.",
+     "zh": "对企业而言，更强的网络防御有助于保护系统和信息。",
+     "tip": "主干是 defenses can help protect；听：重读 protect、systems 和 information。",
+     "focus": [
+      {
+       "text": "stronger cyber defenses",
+       "meaning": "更强的网络防御",
+       "note": "stronger 是 strong 的比较级。"
+      },
+      {
+       "text": "protect systems and information",
+       "meaning": "保护系统和信息",
+       "note": "protect 常与 systems、data 或 information 搭配。"
+      }
+     ]
+    },
+    {
+     "en": "The partnership matters because businesses are seeking practical ways to use AI.",
+     "zh": "这项合作很重要，因为企业正在寻求使用人工智能的实用方法。",
+     "tip": "主干是 The partnership matters；听：because 引出原因，注意语调衔接。",
+     "focus": [
+      {
+       "text": "practical ways",
+       "meaning": "实用的方法",
+       "note": "practical 强调可实际操作或应用。"
+      },
+      {
+       "text": "use AI",
+       "meaning": "使用人工智能",
+       "note": "简洁常见的技术表达。"
+      }
+     ]
+    },
+    {
+     "en": "The next step will be whether enterprises can put these tools into everyday use.",
+     "zh": "接下来值得关注的是，企业能否将这些工具用于日常工作。",
+     "tip": "主干是 The next step will be whether；听：whether 引出间接疑问。",
+     "focus": [
+      {
+       "text": "The next step",
+       "meaning": "下一步",
+       "note": "常用于介绍后续发展或观察重点。"
+      },
+      {
+       "text": "everyday use",
+       "meaning": "日常使用",
+       "note": "指常规、实际的使用场景。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are OpenAI and AWS expanding their partnership to help enterprises do?",
+     "options": [
+      "Strengthen cyber defenses and bring AI into production",
+      "Build a new social media platform",
+      "Replace cloud computing with local servers",
+      "Publish a report about annual conferences"
+     ],
+     "answer": 0,
+     "explainZh": "摘要说明，合作旨在帮助企业加强网络防御，并将AI投入实际应用。"
+    },
+    {
+     "q": "Where was the partnership announcement made, according to the briefing?",
+     "options": [
+      "At an annual AWS cloud computing conference",
+      "At a cybersecurity training course",
+      "At an enterprise software factory",
+      "At a university research library"
+     ],
+     "answer": 0,
+     "explainZh": "简报指出，这项消息是在AWS年度云计算大会 re:Invent 上公布的。"
+    }
+   ]
+  },
+  {
+   "id": "1dzoe9o",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "publishedAt": "2026-12-02T14:00:00.000Z",
+   "title": "AWS Brings Anthropic’s Claude to Customer Data Centers",
+   "titleZh": "AWS首次将Anthropic的Claude引入客户数据中心",
+   "summaryZh": "AWS将Anthropic的Claude作为其全托管AI工厂基础设施的一种选项，使Claude首次进入客户的数据中心。这让客户能够在自有数据中心使用Claude，后续值得关注这项服务如何落地。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "AWS is making Anthropic’s Claude available in customer data centers for the first time.",
+     "zh": "AWS正首次让客户能够在自己的数据中心使用Anthropic的Claude。",
+     "tip": "主干是AWS is making Claude available；听：注意available的重音。",
+     "focus": [
+      {
+       "text": "available in customer data centers",
+       "meaning": "可在客户数据中心使用",
+       "note": "available in后接可使用的地点。"
+      }
+     ]
+    },
+    {
+     "en": "The option comes through AWS’s fully managed AI Factories infrastructure.",
+     "zh": "这一选项通过AWS全托管的AI工厂基础设施提供。",
+     "tip": "主干是The option comes；听：注意comes through连读。",
+     "focus": [
+      {
+       "text": "fully managed",
+       "meaning": "全托管的",
+       "note": "常用于描述由服务商负责管理的服务。"
+      },
+      {
+       "text": "AI Factories infrastructure",
+       "meaning": "AI工厂基础设施",
+       "note": "表示用于提供AI能力的基础设施。"
+      }
+     ]
+    },
+    {
+     "en": "Anthropic is bringing its Claude system into its customer’s data centers.",
+     "zh": "Anthropic正将其Claude系统引入客户的数据中心。",
+     "tip": "主干是Anthropic is bringing its system；听：注意bringing和into的衔接。",
+     "focus": [
+      {
+       "text": "bringing its Claude system into",
+       "meaning": "将其Claude系统引入",
+       "note": "bring A into B表示把A带入B。"
+      }
+     ]
+    },
+    {
+     "en": "This marks the first time Claude has been offered for on-premises use.",
+     "zh": "这标志着Claude首次以本地部署方式提供。",
+     "tip": "主干是This marks the first time；听：注意has been offered中的弱读。",
+     "focus": [
+      {
+       "text": "the first time",
+       "meaning": "首次",
+       "note": "用于强调某事此前从未发生。"
+      },
+      {
+       "text": "on-premises use",
+       "meaning": "本地部署使用",
+       "note": "指在组织自己的场所或系统内使用。"
+      }
+     ]
+    },
+    {
+     "en": "On-premises services run in a customer’s own facilities rather than remotely.",
+     "zh": "本地部署服务运行在客户自己的设施中，而不是远程运行。",
+     "tip": "主干是Services run；听：注意rather than前后的对比重音。",
+     "focus": [
+      {
+       "text": "customer’s own facilities",
+       "meaning": "客户自己的设施",
+       "note": "own强调由客户拥有或控制。"
+      },
+      {
+       "text": "rather than remotely",
+       "meaning": "而不是远程运行",
+       "note": "rather than用于引出对比或替代选项。"
+      }
+     ]
+    },
+    {
+     "en": "AWS’s infrastructure is fully managed, according to the description of this offering.",
+     "zh": "根据这项服务的描述，AWS的基础设施由AWS全托管。",
+     "tip": "主干是AWS’s infrastructure is managed；听：句首according to是补充说明。",
+     "focus": [
+      {
+       "text": "fully managed",
+       "meaning": "全托管的",
+       "note": "说明基础设施由服务提供方管理。"
+      },
+      {
+       "text": "according to the description",
+       "meaning": "根据这项服务的描述",
+       "note": "用于交代信息来源。"
+      }
+     ]
+    },
+    {
+     "en": "The change gives AWS customers a new way to access Anthropic’s Claude.",
+     "zh": "这一变化为AWS客户提供了获取Anthropic的Claude的新方式。",
+     "tip": "主干是The change gives customers a new way；听：注意a在way前的弱读。",
+     "focus": [
+      {
+       "text": "a new way to access",
+       "meaning": "一种获取……的新方式",
+       "note": "way to后接动词原形。"
+      }
+     ]
+    },
+    {
+     "en": "It also brings the AI system closer to the customers’ own data centers.",
+     "zh": "这也让该AI系统更接近客户自己的数据中心。",
+     "tip": "主干是It brings the system closer；听：注意closer to的连读。",
+     "focus": [
+      {
+       "text": "closer to",
+       "meaning": "更接近",
+       "note": "用于表达距离或关系上的接近。"
+      },
+      {
+       "text": "own data centers",
+       "meaning": "自己的数据中心",
+       "note": "own强调数据中心属于客户。"
+      }
+     ]
+    },
+    {
+     "en": "The next point to watch is how customers use this on-premises option.",
+     "zh": "接下来值得关注的是客户将如何使用这一本地部署选项。",
+     "tip": "主干是The next point is how customers use it；听：注意how引导的从句。",
+     "focus": [
+      {
+       "text": "point to watch",
+       "meaning": "值得关注的事项",
+       "note": "新闻报道中常用于提示后续观察重点。"
+      },
+      {
+       "text": "on-premises option",
+       "meaning": "本地部署选项",
+       "note": "指在客户自有场所运行的选择。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where is Anthropic’s Claude being made available for the first time?",
+     "options": [
+      "In customer data centers",
+      "In public libraries",
+      "On personal phones",
+      "In AWS offices"
+     ],
+     "answer": 0,
+     "explainZh": "材料指出，Claude首次进入AWS客户的数据中心。"
+    },
+    {
+     "q": "How is Claude being offered through AWS?",
+     "options": [
+      "As part of AWS’s fully managed AI Factories infrastructure",
+      "As a free mobile application",
+      "As a remote consulting service",
+      "As a new computer processor"
+     ],
+     "answer": 0,
+     "explainZh": "摘要说明，Claude是AWS全托管AI工厂基础设施中的一种选项。"
+    }
+   ]
+  },
+  {
+   "id": "1ambelr",
+   "category": "ai",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "publishedAt": "2026-12-01T19:17:08.000Z",
+   "title": "What Anthropic’s Encryption Paper Really Means",
+   "titleZh": "Anthropic 加密论文真正意味着什么",
+   "summaryZh": "Anthropic 的一篇加密论文提出了一种新算法，但这种算法在实际应用中极不实用。尽管如此，这项研究仍值得关注，因为它可能影响人们对加密技术的理解。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A new paper from Anthropic describes an encryption algorithm that is wildly impractical.",
+     "zh": "Anthropic 的一篇新论文介绍了一种在实际应用中极不实用的加密算法。",
+     "tip": "主干是 paper describes an algorithm；听：注意连读 describes an。",
+     "focus": [
+      {
+       "text": "encryption algorithm",
+       "meaning": "加密算法",
+       "note": "常用于介绍加密技术。"
+      },
+      {
+       "text": "wildly impractical",
+       "meaning": "极不实用",
+       "note": "wildly 加强 impractical 的语气。"
+      }
+     ]
+    },
+    {
+     "en": "The paper has drawn attention because its findings sound more dramatic than their practical value.",
+     "zh": "这篇论文引起了关注，因为它的发现听起来比实际价值更惊人。",
+     "tip": "主干是 paper has drawn attention；听：注意 because 后面的原因。",
+     "focus": [
+      {
+       "text": "drawn attention",
+       "meaning": "引起关注",
+       "note": "常见搭配是 draw attention。"
+      },
+      {
+       "text": "practical value",
+       "meaning": "实际价值",
+       "note": "用于讨论研究的现实用途。"
+      }
+     ]
+    },
+    {
+     "en": "Anthropic is the company behind the research, which focuses on encryption.",
+     "zh": "Anthropic 是这项研究背后的公司，研究重点是加密技术。",
+     "tip": "主干是 Anthropic is the company；听：which 引出补充信息。",
+     "focus": [
+      {
+       "text": "behind the research",
+       "meaning": "研究背后的",
+       "note": "behind 可表示参与或负责。"
+      },
+      {
+       "text": "focuses on encryption",
+       "meaning": "重点关注加密",
+       "note": "focus on 后接名词或动名词。"
+      }
+     ]
+    },
+    {
+     "en": "The summary offers no technical details about how the new algorithm works.",
+     "zh": "摘要没有提供这种新算法如何运作的技术细节。",
+     "tip": "主干是 summary offers no details；听：注意 how 引导的从句。",
+     "focus": [
+      {
+       "text": "technical details",
+       "meaning": "技术细节",
+       "note": "常用于说明信息的具体程度。"
+      },
+      {
+       "text": "how the new algorithm works",
+       "meaning": "新算法如何运作",
+       "note": "how 从句说明方式。"
+      }
+     ]
+    },
+    {
+     "en": "It does, however, describe the algorithm as wildly impractical.",
+     "zh": "不过，摘要确实将这种算法描述为极不实用。",
+     "tip": "主干是 it describes the algorithm；听：however 前后有轻微停顿。",
+     "focus": [
+      {
+       "text": "describe the algorithm as",
+       "meaning": "将算法描述为",
+       "note": "describe A as B 是常见结构。"
+      },
+      {
+       "text": "wildly impractical",
+       "meaning": "极不实用",
+       "note": "语气强烈，突出实际困难。"
+      }
+     ]
+    },
+    {
+     "en": "That limitation does not mean the research is unimportant.",
+     "zh": "这一局限并不意味着这项研究不重要。",
+     "tip": "主干是 limitation does not mean；听：注意 does not 的重读。",
+     "focus": [
+      {
+       "text": "does not mean",
+       "meaning": "并不意味着",
+       "note": "用于区分事实与结论。"
+      },
+      {
+       "text": "the research is unimportant",
+       "meaning": "研究不重要",
+       "note": "本句通过否定表达反驳这一看法。"
+      }
+     ]
+    },
+    {
+     "en": "The headline argues that the paper matters despite its lack of practicality.",
+     "zh": "标题指出，尽管这篇论文缺乏实用性，它仍然很重要。",
+     "tip": "主干是 headline argues；听：despite 后接名词短语。",
+     "focus": [
+      {
+       "text": "matters despite",
+       "meaning": "尽管……仍然重要",
+       "note": "matter 表示重要或有影响。"
+      },
+      {
+       "text": "lack of practicality",
+       "meaning": "缺乏实用性",
+       "note": "lack of 后接名词。"
+      }
+     ]
+    },
+    {
+     "en": "The key question is why an impractical algorithm still deserves attention.",
+     "zh": "关键问题是，为什么一种不实用的算法仍值得关注。",
+     "tip": "主干是 question is why；听：注意 why 从句中的重音。",
+     "focus": [
+      {
+       "text": "key question",
+       "meaning": "关键问题",
+       "note": "常用于提出讨论重点。"
+      },
+      {
+       "text": "deserves attention",
+       "meaning": "值得关注",
+       "note": "deserve 后接名词或动名词。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further explanation of what the findings mean and why they matter.",
+     "zh": "请留意后续对研究发现意味着什么、为何重要的解释。",
+     "tip": "主干是 watch for further explanation；听：注意 what 和 why 引导的并列内容。",
+     "focus": [
+      {
+       "text": "further explanation",
+       "meaning": "进一步解释",
+       "note": "further 表示更多或后续的。"
+      },
+      {
+       "text": "why they matter",
+       "meaning": "它们为何重要",
+       "note": "matter 在此表示具有重要性。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How does the summary describe the new algorithm?",
+     "options": [
+      "It is widely used.",
+      "It is wildly impractical.",
+      "It has no connection to encryption.",
+      "It is already a commercial success."
+     ],
+     "answer": 1,
+     "explainZh": "摘要明确说这种新算法在实际应用中极不实用。"
+    },
+    {
+     "q": "What does the headline suggest about the paper?",
+     "options": [
+      "It matters despite the algorithm's impracticality.",
+      "It proves encryption is unnecessary.",
+      "It gives detailed instructions for using the algorithm.",
+      "It reports that Anthropic has abandoned its research."
+     ],
+     "answer": 0,
+     "explainZh": "标题表示，尽管算法极不实用，这篇论文仍然值得关注。"
+    }
+   ]
+  },
+  {
+   "id": "dif7pc",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "publishedAt": "2026-12-02T17:02:00.000Z",
+   "title": "Sonar CEO Says AI Coding Tools Still Need Human Guidance",
+   "titleZh": "Sonar首席执行官：AI编程工具仍需要人类指导",
+   "summaryZh": "Sonar首席执行官塔里克·肖卡特表示，AI编程代理在可预见的未来仍需要人类提供正确的信息和背景。此观点强调，人类在协助AI编程工具有效工作方面仍很重要。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Sonar CEO Tariq Shaukat says AI software factories still need human help.",
+     "zh": "Sonar首席执行官塔里克·肖卡特表示，AI软件工厂仍需要人类帮助。",
+     "tip": "主干是CEO says；听：重读still need human help。",
+     "focus": [
+      {
+       "text": "still need human help",
+       "meaning": "仍然需要人类帮助",
+       "note": "still强调需求尚未消失。"
+      }
+     ]
+    },
+    {
+     "en": "He says people will remain important for the foreseeable future.",
+     "zh": "他说，在可预见的未来，人仍将发挥重要作用。",
+     "tip": "主干是people will remain important；听：注意will remain的连读。",
+     "focus": [
+      {
+       "text": "for the foreseeable future",
+       "meaning": "在可预见的未来",
+       "note": "常用来说明一段可预期的时期。"
+      }
+     ]
+    },
+    {
+     "en": "Their role includes helping a coding agent work with the right information.",
+     "zh": "他们的职责包括帮助编程代理使用正确的信息。",
+     "tip": "主干是Their role includes helping；听：includes末尾的s与helping相连。",
+     "focus": [
+      {
+       "text": "the right information",
+       "meaning": "正确的信息",
+       "note": "right在这里表示合适或准确。"
+      }
+     ]
+    },
+    {
+     "en": "People also need to provide the right context for the agent.",
+     "zh": "人们还需要为代理提供合适的背景信息。",
+     "tip": "主干是People need to provide；听：注意provide the中的弱读连接。",
+     "focus": [
+      {
+       "text": "provide the right context",
+       "meaning": "提供合适的背景信息",
+       "note": "provide后常接需要提供的内容。"
+      }
+     ]
+    },
+    {
+     "en": "The comment comes from Shaukat, the CEO of Sonar.",
+     "zh": "这番话出自Sonar首席执行官肖卡特。",
+     "tip": "主干是The comment comes；听：from Shaukat中的from通常弱读。",
+     "focus": [
+      {
+       "text": "comes from Shaukat",
+       "meaning": "出自肖卡特",
+       "note": "用来说明言论或信息的来源。"
+      }
+     ]
+    },
+    {
+     "en": "His view is that coding agents still depend on human input.",
+     "zh": "他的观点是，编程代理仍依赖人类输入。",
+     "tip": "主干是His view is；听：重读still depend on。",
+     "focus": [
+      {
+       "text": "depend on human input",
+       "meaning": "依赖人类输入",
+       "note": "depend on表示依靠或取决于。"
+      }
+     ]
+    },
+    {
+     "en": "That input helps ensure the agent has useful information and context.",
+     "zh": "这些输入有助于确保代理拥有有用的信息和背景。",
+     "tip": "主干是That input helps ensure；听：has useful中的s与y顺畅衔接。",
+     "focus": [
+      {
+       "text": "helps ensure",
+       "meaning": "有助于确保",
+       "note": "helps后接动词原形，表达促进作用。"
+      }
+     ]
+    },
+    {
+     "en": "The key point is that AI tools do not work alone in this view.",
+     "zh": "这一观点的核心是，AI工具并非独自工作。",
+     "tip": "主干是The key point is；听：重读do not work alone。",
+     "focus": [
+      {
+       "text": "do not work alone",
+       "meaning": "并非独自工作",
+       "note": "用来强调需要其他支持。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to Shaukat, what do coding agents need from people?",
+     "options": [
+      "The right information and context",
+      "More software factories",
+      "A different company name",
+      "Less time to work"
+     ],
+     "answer": 0,
+     "explainZh": "肖卡特表示，人们需要确保编程代理获得正确的信息和背景。"
+    },
+    {
+     "q": "How long does Shaukat expect humans to remain important?",
+     "options": [
+      "Only for a short time",
+      "For the foreseeable future",
+      "Until Sonar closes",
+      "For one specific project"
+     ],
+     "answer": 1,
+     "explainZh": "他认为，在可预见的未来，人类仍将发挥重要作用。"
+    }
+   ]
+  },
+  {
+   "id": "qg1o4n",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "publishedAt": "2026-12-02T16:00:00.000Z",
+   "title": "Instagram Requires Labels for Realistic AI-Generated Content",
+   "titleZh": "Instagram要求为逼真的AI生成内容添加标识",
+   "summaryZh": "Instagram表示，可能被误认为真实照片的AI生成内容必须注明由AI生成。这项要求旨在让用户更容易辨别真实影像与AI内容。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Instagram is tightening its rules for realistic content created with artificial intelligence.",
+     "zh": "Instagram正在收紧对人工智能生成的逼真内容的规定。",
+     "tip": "主干是Instagram is tightening its rules；听：注意tightening与rules之间的连读。",
+     "focus": [
+      {
+       "text": "tightening its rules",
+       "meaning": "收紧规定",
+       "note": "常用于描述加强规则或管理。"
+      },
+      {
+       "text": "created with artificial intelligence",
+       "meaning": "由人工智能生成",
+       "note": "created with说明内容的制作方式。"
+      }
+     ]
+    },
+    {
+     "en": "The company says some AI-made images must clearly disclose how they were created.",
+     "zh": "该公司表示，一些AI生成的图像必须明确说明它们是如何制作的。",
+     "tip": "主干是The company says；听：some和AI-made之间稍作停顿。",
+     "focus": [
+      {
+       "text": "AI-made images",
+       "meaning": "AI生成的图像",
+       "note": "made作后置含义，表示由AI制作。"
+      },
+      {
+       "text": "clearly disclose",
+       "meaning": "明确披露",
+       "note": "disclose常用于公开说明信息。"
+      }
+     ]
+    },
+    {
+     "en": "This applies when an image could be mistaken for an authentic photograph.",
+     "zh": "当一张图像可能被误认为是真实照片时，这项要求就适用。",
+     "tip": "主干是This applies；听：could be常弱读，注意mistaken的重音。",
+     "focus": [
+      {
+       "text": "could be mistaken for",
+       "meaning": "可能被误认为",
+       "note": "常用于说明容易被当作另一事物。"
+      },
+      {
+       "text": "an authentic photograph",
+       "meaning": "一张真实照片",
+       "note": "authentic表示真实可信的。"
+      }
+     ]
+    },
+    {
+     "en": "In those cases, the content needs an AI disclosure, according to Instagram.",
+     "zh": "Instagram表示，在这些情况下，内容需要注明由AI生成。",
+     "tip": "主干是the content needs an AI disclosure；听：according to表示信息来源。",
+     "focus": [
+      {
+       "text": "needs an AI disclosure",
+       "meaning": "需要AI标识",
+       "note": "need后接名词，表达必要要求。"
+      },
+      {
+       "text": "according to Instagram",
+       "meaning": "据Instagram称",
+       "note": "用于引出消息来源。"
+      }
+     ]
+    },
+    {
+     "en": "The policy focuses on realistic material that viewers might believe is genuine.",
+     "zh": "这项政策针对的是观众可能会相信是真实的逼真内容。",
+     "tip": "主干是The policy focuses on realistic material；听：that引导后面的修饰部分。",
+     "focus": [
+      {
+       "text": "focuses on realistic material",
+       "meaning": "重点针对逼真内容",
+       "note": "focus on表示把重点放在某事上。"
+      },
+      {
+       "text": "might believe is genuine",
+       "meaning": "可能会相信是真实的",
+       "note": "might表示可能性。"
+      }
+     ]
+    },
+    {
+     "en": "AI tools can now produce images that look much like ordinary photographs.",
+     "zh": "如今，AI工具可以生成看起来很像普通照片的图像。",
+     "tip": "主干是AI tools can produce images；听：that look修饰images。",
+     "focus": [
+      {
+       "text": "produce images",
+       "meaning": "生成图像",
+       "note": "produce可用于描述制作数字内容。"
+      },
+      {
+       "text": "ordinary photographs",
+       "meaning": "普通照片",
+       "note": "ordinary表示普通的、日常的。"
+      }
+     ]
+    },
+    {
+     "en": "That makes it harder for people to tell synthetic images from real ones.",
+     "zh": "这让人们更难区分合成图像和真实图像。",
+     "tip": "主干是That makes it harder；听：tell A from B表示区分两者。",
+     "focus": [
+      {
+       "text": "harder for people to tell",
+       "meaning": "让人们更难辨别",
+       "note": "make it harder to do表示使做某事更困难。"
+      },
+      {
+       "text": "synthetic images",
+       "meaning": "合成图像",
+       "note": "synthetic指人工生成或合成的。"
+      }
+     ]
+    },
+    {
+     "en": "Clear labels may help users understand what they are seeing online.",
+     "zh": "清晰的标识可能帮助用户了解自己在网上看到的内容。",
+     "tip": "主干是Clear labels may help users；听：may弱读，重音落在clear和labels。",
+     "focus": [
+      {
+       "text": "Clear labels",
+       "meaning": "清晰的标识",
+       "note": "clear强调信息容易理解。"
+      },
+      {
+       "text": "what they are seeing online",
+       "meaning": "他们在网上看到的内容",
+       "note": "what引导名词性从句。"
+      }
+     ]
+    },
+    {
+     "en": "The key question is how Instagram will identify content that needs disclosure.",
+     "zh": "关键问题是Instagram将如何识别需要标注的内容。",
+     "tip": "主干是The key question is how；听：how引出间接疑问句。",
+     "focus": [
+      {
+       "text": "The key question",
+       "meaning": "关键问题",
+       "note": "常用于引出后续关注点。"
+      },
+      {
+       "text": "needs disclosure",
+       "meaning": "需要披露标识",
+       "note": "disclosure表示披露或说明。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "When does Instagram say AI-generated content needs a disclosure?",
+     "options": [
+      "When it could be mistaken for an authentic photo",
+      "Whenever it is posted by a company",
+      "Only when it contains a written caption",
+      "When it is shared outside Instagram"
+     ],
+     "answer": 0,
+     "explainZh": "根据报道，可能被误认为真实照片的AI生成内容需要标明由AI生成。"
+    },
+    {
+     "q": "What is one reason clear AI labels may matter?",
+     "options": [
+      "They help users understand what they are seeing",
+      "They make photographs look more realistic",
+      "They identify who took every photo",
+      "They prevent users from sharing images"
+     ],
+     "answer": 0,
+     "explainZh": "清晰标识可能帮助用户了解自己在网上看到的内容。"
+    }
+   ]
+  },
+  {
+   "id": "tb9jz0",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-02T16:31:39.000Z",
+   "title": "Russian Attacks Kill Eight and Damage German Embassy in Kyiv",
+   "titleZh": "乌克兰称俄方袭击致八人死亡，德国驻基辅使馆受损",
+   "summaryZh": "乌克兰称，俄罗斯无人机袭击造成八人死亡，德国驻基辅使馆受损；当地官员还称，哈尔科夫公交总站遭空袭，另有六人死亡。袭击涉及首都基辅和乌克兰第二大城市哈尔科夫，相关伤亡与外交设施受损情况值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Ukraine says Russian drone attacks have killed eight people and damaged the German embassy in Kyiv.",
+     "zh": "乌克兰称，俄罗斯无人机袭击造成八人死亡，并损坏了德国驻基辅大使馆。",
+     "tip": "主干是 attacks have killed and damaged；听：连读 killed eight。",
+     "focus": [
+      {
+       "text": "drone attacks",
+       "meaning": "无人机袭击",
+       "note": "常用于描述无人机发动的攻击。"
+      },
+      {
+       "text": "damaged the German embassy",
+       "meaning": "损坏德国大使馆",
+       "note": "damage 后直接接受损对象。"
+      }
+     ]
+    },
+    {
+     "en": "The reported damage to the embassy adds a diplomatic dimension to the attacks.",
+     "zh": "据报使馆受损，使这些袭击增添了外交层面的影响。",
+     "tip": "主干是 damage adds a dimension；听：重读 diplomatic dimension。",
+     "focus": [
+      {
+       "text": "diplomatic dimension",
+       "meaning": "外交层面",
+       "note": "表示事件涉及外交关系的一面。"
+      }
+     ]
+    },
+    {
+     "en": "Local officials say six more people were killed at a bus terminal in Kharkiv.",
+     "zh": "当地官员称，哈尔科夫一处公交总站另有六人死亡。",
+     "tip": "主干是 officials say；听：注意弱读 were。",
+     "focus": [
+      {
+       "text": "Local officials say",
+       "meaning": "当地官员称",
+       "note": "常见的新闻消息来源表达。"
+      },
+      {
+       "text": "bus terminal in Kharkiv",
+       "meaning": "哈尔科夫公交总站",
+       "note": "terminal 指交通线路的总站。"
+      }
+     ]
+    },
+    {
+     "en": "Kharkiv is Ukraine's second largest city, according to the summary.",
+     "zh": "据摘要所述，哈尔科夫是乌克兰第二大城市。",
+     "tip": "主干是 Kharkiv is a city；听：second largest 连读。",
+     "focus": [
+      {
+       "text": "second largest city",
+       "meaning": "第二大城市",
+       "note": "用于表示城市规模排名。"
+      }
+     ]
+    },
+    {
+     "en": "The terminal was hit in a Russian air strike, officials say.",
+     "zh": "官员称，该总站在俄罗斯的一次空袭中遭到袭击。",
+     "tip": "主干是 terminal was hit；听：被动结构 was hit。",
+     "focus": [
+      {
+       "text": "Russian air strike",
+       "meaning": "俄罗斯空袭",
+       "note": "air strike 指空中发动的攻击。"
+      },
+      {
+       "text": "was hit in",
+       "meaning": "在……中遭到袭击",
+       "note": "被动表达，说明受袭地点或情境。"
+      }
+     ]
+    },
+    {
+     "en": "Together, the reports describe deadly attacks in both Kyiv and Kharkiv.",
+     "zh": "综合这些报道，基辅和哈尔科夫都发生了致命袭击。",
+     "tip": "主干是 reports describe attacks；听：重读 both 和地名。",
+     "focus": [
+      {
+       "text": "deadly attacks",
+       "meaning": "致命袭击",
+       "note": "表示造成死亡的袭击。"
+      },
+      {
+       "text": "both Kyiv and Kharkiv",
+       "meaning": "基辅和哈尔科夫两地",
+       "note": "both...and 用来并列两项。"
+      }
+     ]
+    },
+    {
+     "en": "The reported deaths and damage show the serious human and diplomatic costs of the attacks.",
+     "zh": "据报的死亡和损毁情况显示，这些袭击带来了严重的人道与外交代价。",
+     "tip": "主干是 deaths and damage show costs；听：注意 costs of 的连读。",
+     "focus": [
+      {
+       "text": "human and diplomatic costs",
+       "meaning": "人道与外交代价",
+       "note": "并列形容事件的不同影响。"
+      }
+     ]
+    },
+    {
+     "en": "Further reports may clarify the full damage and casualties in the two cities.",
+     "zh": "后续报道可能会进一步说明两座城市的完整损毁情况和伤亡人数。",
+     "tip": "主干是 reports may clarify；听：may 弱读，重读 full damage。",
+     "focus": [
+      {
+       "text": "Further reports",
+       "meaning": "后续报道",
+       "note": "常用于展望后续信息。"
+      },
+      {
+       "text": "damage and casualties",
+       "meaning": "损毁和伤亡",
+       "note": "新闻中常见的影响描述。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many people does Ukraine say were killed in the drone attacks mentioned in the headline?",
+     "options": [
+      "Six",
+      "Eight",
+      "Fourteen",
+      "The report gives no number"
+     ],
+     "answer": 1,
+     "explainZh": "标题称，乌克兰表示无人机袭击造成八人死亡。"
+    },
+    {
+     "q": "Where was the bus terminal hit, according to local officials?",
+     "options": [
+      "Kyiv",
+      "Kharkiv",
+      "Berlin",
+      "The summary does not say"
+     ],
+     "answer": 1,
+     "explainZh": "摘要称，遭空袭的公交总站位于哈尔科夫。"
+    }
+   ]
+  },
+  {
+   "id": "dfvxz5",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+   "publishedAt": "2026-12-02T10:22:26.000Z",
+   "title": "China and North Korea Agree to Deepen Cooperation",
+   "titleZh": "中国与朝鲜同意深化合作",
+   "summaryZh": "朝鲜领导人金正恩访问中国期间，中朝双方称赞两国合作不断加深。此次访问进入第二天，两国关系进一步拉近，值得关注后续合作发展。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "China and North Korea have praised their growing cooperation during a visit by Kim Jong Un.",
+     "zh": "金正恩访问期间，中国和朝鲜称赞两国日益增长的合作。",
+     "tip": "主干是 China and North Korea have praised；听：注意 growing cooperation 的重音。",
+     "focus": [
+      {
+       "text": "praised their growing cooperation",
+       "meaning": "称赞双方日益增长的合作",
+       "note": "praised 后可接具体受到称赞的事物。"
+      }
+     ]
+    },
+    {
+     "en": "The North Korean leader is making his first state visit to China.",
+     "zh": "这位朝鲜领导人正在对中国进行首次国事访问。",
+     "tip": "主干是 The leader is making a visit；听：注意 is making 的连读。",
+     "focus": [
+      {
+       "text": "first state visit",
+       "meaning": "首次国事访问",
+       "note": "state visit 指正式的国家访问。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement came on the visit’s second day, Wednesday.",
+     "zh": "这一消息发布于此次访问的第二天，也就是星期三。",
+     "tip": "主干是 The announcement came；听：注意 second day 的重音。",
+     "focus": [
+      {
+       "text": "on the visit’s second day",
+       "meaning": "在访问的第二天",
+       "note": "on 用于表示具体某一天或某一天内。"
+      }
+     ]
+    },
+    {
+     "en": "China and North Korea are also known as Beijing and Pyongyang in reports.",
+     "zh": "在新闻报道中，中国和朝鲜也常分别被称为北京和“平壤”。",
+     "tip": "主干是 China and North Korea are known；听：注意 are 的弱读。",
+     "focus": [
+      {
+       "text": "known as Beijing and Pyongyang",
+       "meaning": "被称为北京和“平壤”",
+       "note": "新闻中常用首都代指国家或政府。"
+      }
+     ]
+    },
+    {
+     "en": "The two countries say their cooperation is deepening as their ties grow closer.",
+     "zh": "两国表示，随着关系日益密切，双方合作也在不断深化。",
+     "tip": "主干是 The two countries say；听：留意 as 引出的背景信息。",
+     "focus": [
+      {
+       "text": "cooperation is deepening",
+       "meaning": "合作正在深化",
+       "note": "现在进行时表示正在发展的变化。"
+      },
+      {
+       "text": "ties grow closer",
+       "meaning": "关系变得更加密切",
+       "note": "ties 常指国家之间的关系。"
+      }
+     ]
+    },
+    {
+     "en": "Their leaders’ meeting reflects closer relations between the neighboring countries.",
+     "zh": "两国领导人的会晤反映出这两个邻国的关系更加密切。",
+     "tip": "主干是 meeting reflects relations；听：注意 reflects 后接名词。",
+     "focus": [
+      {
+       "text": "reflects closer relations",
+       "meaning": "反映出更加密切的关系",
+       "note": "reflect 可表示体现或反映某种情况。"
+      }
+     ]
+    },
+    {
+     "en": "The visit offers a moment to highlight cooperation between China and North Korea.",
+     "zh": "此次访问为强调中国与朝鲜之间的合作提供了契机。",
+     "tip": "主干是 The visit offers a moment；听：注意 offers 的重音。",
+     "focus": [
+      {
+       "text": "a moment to highlight",
+       "meaning": "一个强调……的契机",
+       "note": "to highlight 说明这个契机的用途。"
+      }
+     ]
+    },
+    {
+     "en": "Closer ties matter because the two countries share a border.",
+     "zh": "关系更加密切很重要，因为两国接壤。",
+     "tip": "主干是 Closer ties matter；听：because 后是原因，注意重读 border。",
+     "focus": [
+      {
+       "text": "share a border",
+       "meaning": "接壤",
+       "note": "常用于描述相邻国家或地区。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further signs of cooperation as the visit continues.",
+     "zh": "随着访问继续，关注双方是否展现出更多合作迹象。",
+     "tip": "主干是 Watch for signs；听：注意祈使句开头没有主语。",
+     "focus": [
+      {
+       "text": "further signs of cooperation",
+       "meaning": "更多合作迹象",
+       "note": "further 表示进一步的或更多的。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "When did China and North Korea praise their deepening cooperation?",
+     "options": [
+      "On the second day of Kim Jong Un’s visit",
+      "Before the visit began",
+      "At the end of the visit",
+      "During a meeting in Pyongyang"
+     ],
+     "answer": 0,
+     "explainZh": "消息是在金正恩访问中国的第二天发布的。"
+    },
+    {
+     "q": "What was notable about Kim Jong Un’s visit to China?",
+     "options": [
+      "It was his first state visit to China",
+      "It was a visit to sign a trade deal",
+      "It was his first visit to Pyongyang",
+      "It was a visit with a published schedule"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，这是金正恩首次对中国进行国事访问。"
+    }
+   ]
+  },
+  {
+   "id": "us3yyj",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
+   "publishedAt": "2026-12-02T17:24:44.000Z",
+   "title": "Supermarket Multi-Buy Deals May Cost Shoppers More",
+   "titleZh": "超市多件优惠可能让顾客花得更多",
+   "summaryZh": "分析显示，澳大利亚科尔斯和伍尔沃斯的多件优惠，有时会让顾客比购买单件特价商品花更多钱。价格数据表明，超市可能在推出优惠前先提高商品价格，因此消费者应留意每件商品的实际价格。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Pricing analysis suggests that multi-buy deals at Coles and Woolworths can leave shoppers worse off.",
+     "zh": "价格分析显示，科尔斯和伍尔沃斯的多件优惠可能让顾客吃亏。",
+     "tip": "主干是分析显示优惠可能让顾客吃亏；听：注意 suggests that 的连接。",
+     "focus": [
+      {
+       "text": "pricing analysis",
+       "meaning": "价格分析",
+       "note": "常用于引出基于价格数据的研究。"
+      },
+      {
+       "text": "leave shoppers worse off",
+       "meaning": "让顾客处境更差、吃亏",
+       "note": "leave 后接宾语和描述其结果的形容词短语。"
+      }
+     ]
+    },
+    {
+     "en": "The two major Australian supermarkets regularly advertise thousands of these promotions.",
+     "zh": "这两家澳大利亚大型超市经常宣传数千种此类促销活动。",
+     "tip": "主干是超市经常宣传促销；听：重读 regularly 和 thousands。",
+     "focus": [
+      {
+       "text": "major Australian supermarkets",
+       "meaning": "澳大利亚大型超市",
+       "note": "major 表示规模或影响力较大的。"
+      },
+      {
+       "text": "advertise thousands of",
+       "meaning": "宣传数千种",
+       "note": "advertise 后可接商品或促销活动。"
+      }
+     ]
+    },
+    {
+     "en": "Data seen by Guardian Australia shows some products cost more per item during the offer.",
+     "zh": "《卫报》澳大利亚版看到的数据表明，有些商品在促销期间的单件价格反而更高。",
+     "tip": "主干是数据表明商品单件更贵；听：注意 cost more per item 的重音。",
+     "focus": [
+      {
+       "text": "shows some products",
+       "meaning": "表明一些商品",
+       "note": "shows 引出数据所显示的情况。"
+      },
+      {
+       "text": "more per item",
+       "meaning": "单件价格更高",
+       "note": "用于比较每件商品的实际价格。"
+      }
+     ]
+    },
+    {
+     "en": "The analysis says supermarkets commonly raise a product’s price before launching a multi-buy special.",
+     "zh": "分析称，超市通常会在推出多件优惠前提高商品价格。",
+     "tip": "主干是超市先涨价再推出优惠；听：注意 before 后的动作顺序。",
+     "focus": [
+      {
+       "text": "raise a product’s price",
+       "meaning": "提高商品价格",
+       "note": "raise price 是“涨价”的常见表达。"
+      },
+      {
+       "text": "before launching a multi-buy special",
+       "meaning": "在推出多件优惠之前",
+       "note": "before 后接动名词，表示先后顺序。"
+      }
+     ]
+    },
+    {
+     "en": "As a result, shoppers may pay more for each item than they would otherwise.",
+     "zh": "因此，顾客买到的每件商品可能比原本情况下更贵。",
+     "tip": "主干是顾客可能每件多付钱；听：otherwise 常弱读，留意句尾。",
+     "focus": [
+      {
+       "text": "As a result",
+       "meaning": "因此",
+       "note": "用于引出前述情况导致的结果。"
+      },
+      {
+       "text": "pay more for each item",
+       "meaning": "每件商品付更多钱",
+       "note": "pay more for 表示为某物多付钱。"
+      }
+     ]
+    },
+    {
+     "en": "One expert warns that such offers can create an illusion of saving.",
+     "zh": "一位专家警告说，这类优惠可能营造出省钱的错觉。",
+     "tip": "主干是专家警告优惠会制造错觉；听：重读 illusion 和 saving。",
+     "focus": [
+      {
+       "text": "warns that such offers",
+       "meaning": "警告说这类优惠",
+       "note": "warn that 用于提醒某种风险或问题。"
+      },
+      {
+       "text": "illusion of saving",
+       "meaning": "省钱的错觉",
+       "note": "illusion of 后接名词或动名词。"
+      }
+     ]
+    },
+    {
+     "en": "A shopper may spend more than by choosing individual items on special.",
+     "zh": "顾客可能比选择单件特价商品花费更多。",
+     "tip": "主干是顾客可能花得更多；听：注意 than by 后面的比较方式。",
+     "focus": [
+      {
+       "text": "spend more than",
+       "meaning": "花费更多",
+       "note": "用于比较两种购买方式的花费。"
+      },
+      {
+       "text": "individual items on special",
+       "meaning": "单件特价商品",
+       "note": "on special 是“在促销”的常见说法。"
+      }
+     ]
+    },
+    {
+     "en": "The findings matter because shoppers may mistake a bundled offer for a genuine saving.",
+     "zh": "这些发现很重要，因为顾客可能把组合优惠误当成真正省钱。",
+     "tip": "主干是发现很重要，因为顾客可能误判；听：注意 because 引出的原因。",
+     "focus": [
+      {
+       "text": "The findings matter",
+       "meaning": "这些发现很重要",
+       "note": "用于说明某项分析的重要性。"
+      },
+      {
+       "text": "a genuine saving",
+       "meaning": "真正的节省",
+       "note": "genuine 强调真实、并非表面上的。"
+      }
+     ]
+    },
+    {
+     "en": "Shoppers can compare the price per item with recent specials before deciding what to buy.",
+     "zh": "顾客可以在决定购买前，将单件价格与近期特价进行比较。",
+     "tip": "主干是顾客可以比较价格；听：注意 before deciding 表示购买前。",
+     "focus": [
+      {
+       "text": "price per item",
+       "meaning": "单件价格",
+       "note": "用于比较不同包装或优惠的实际成本。"
+      },
+      {
+       "text": "before deciding what to buy",
+       "meaning": "在决定买什么之前",
+       "note": "before 后接动名词短语，表示时间顺序。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What may supermarkets do before launching some multi-buy specials?",
+     "options": [
+      "Raise a product’s price",
+      "Remove all special offers",
+      "Lower every item’s price",
+      "Stop selling individual products"
+     ],
+     "answer": 0,
+     "explainZh": "分析称，超市通常会在推出多件优惠前提高某些商品的价格。"
+    },
+    {
+     "q": "What does the expert say multi-buy offers might create?",
+     "options": [
+      "A shortage of groceries",
+      "An illusion of saving",
+      "A guarantee of lower prices",
+      "A ban on individual specials"
+     ],
+     "answer": 1,
+     "explainZh": "专家表示，多件优惠可能制造省钱的错觉；消费者实际花费可能更多。"
+    }
+   ]
+  }
+ ]
+}
