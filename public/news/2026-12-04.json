@@ -1,0 +1,1866 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-03T21:54:58.050Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1sagr60",
+   "category": "ai",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "publishedAt": "2026-12-03T15:55:32.000Z",
+   "title": "Molmo 3 Adds 3D Understanding to an Open Model",
+   "titleZh": "Molmo 3 为开放模型加入三维理解能力",
+   "summaryZh": "Hugging Face 发布了 Molmo 3，这是一款加入三维理解与定位能力的开放视觉语言模型。它展示了视觉语言模型向空间理解发展的方向，但具体功能细节尚未提供。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Hugging Face has introduced Molmo 3, an open vision-language model with a focus on three-dimensional understanding.",
+     "zh": "Hugging Face 推出了 Molmo 3，这是一款专注于三维理解的开放视觉语言模型。",
+     "tip": "主干：Hugging Face 推出了 Molmo 3；听：注意连读 introduced Molmo。",
+     "focus": [
+      {
+       "text": "has introduced",
+       "meaning": "推出了",
+       "note": "常用于报道新产品或新技术。"
+      },
+      {
+       "text": "three-dimensional understanding",
+       "meaning": "三维理解",
+       "note": "指理解物体及其空间关系的能力。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement highlights two abilities: understanding 3D scenes and grounding what the model sees.",
+     "zh": "这则发布消息重点介绍了两种能力：理解三维场景，以及为模型看到的内容进行定位。",
+     "tip": "主干：公告强调两种能力；听：冒号后是两个并列内容。",
+     "focus": [
+      {
+       "text": "highlights two abilities",
+       "meaning": "重点介绍两种能力",
+       "note": "用于概括一项发布的主要特点。"
+      },
+      {
+       "text": "grounding what the model sees",
+       "meaning": "为模型看到的内容进行定位",
+       "note": "grounding 在这里指把内容联系到场景或位置。"
+      }
+     ]
+    },
+    {
+     "en": "The project comes from Hugging Face, which is known for sharing artificial intelligence tools and models.",
+     "zh": "该项目来自 Hugging Face；这个平台以分享人工智能工具和模型而闻名。",
+     "tip": "主干：项目来自 Hugging Face；听：which 引出补充说明。",
+     "focus": [
+      {
+       "text": "comes from Hugging Face",
+       "meaning": "来自 Hugging Face",
+       "note": "用于说明项目或产品的来源。"
+      },
+      {
+       "text": "sharing artificial intelligence tools",
+       "meaning": "分享人工智能工具",
+       "note": "sharing 后接名词，说明平台提供的活动。"
+      }
+     ]
+    },
+    {
+     "en": "Molmo 3 belongs to the vision-language model field, where systems work with both images and words.",
+     "zh": "Molmo 3 属于视觉语言模型领域；这类系统同时处理图像和文字。",
+     "tip": "主干：Molmo 3 属于这一领域；听：where 后补充说明该领域。",
+     "focus": [
+      {
+       "text": "vision-language model field",
+       "meaning": "视觉语言模型领域",
+       "note": "指结合视觉信息与语言处理的技术方向。"
+      },
+      {
+       "text": "both images and words",
+       "meaning": "图像和文字两者",
+       "note": "both...and... 用于并列强调两项内容。"
+      }
+     ]
+    },
+    {
+     "en": "Adding 3D understanding suggests a move beyond simply describing objects in flat images.",
+     "zh": "加入三维理解能力，意味着模型不再只是描述平面图像中的物体。",
+     "tip": "主干：加入能力意味着一种变化；听：注意 beyond 后的重读。",
+     "focus": [
+      {
+       "text": "Adding 3D understanding",
+       "meaning": "加入三维理解能力",
+       "note": "动名词短语作句子主语。"
+      },
+      {
+       "text": "beyond simply describing objects",
+       "meaning": "不再只是描述物体",
+       "note": "beyond 表示超出某种范围或做法。"
+      }
+     ]
+    },
+    {
+     "en": "Grounding also points to connecting visual information with specific places or parts of a scene.",
+     "zh": "定位能力还意味着把视觉信息与场景中的具体位置或部分联系起来。",
+     "tip": "主干：定位意味着建立联系；听：connecting 与后面的内容连读。",
+     "focus": [
+      {
+       "text": "connecting visual information",
+       "meaning": "联系视觉信息",
+       "note": "connecting A with B 表示把两者联系起来。"
+      },
+      {
+       "text": "specific places or parts",
+       "meaning": "具体位置或部分",
+       "note": "specific 强调明确而非笼统。"
+      }
+     ]
+    },
+    {
+     "en": "These features could help make vision-language systems more useful for tasks involving space and location.",
+     "zh": "这些特性可能让视觉语言系统更适用于涉及空间和位置的任务。",
+     "tip": "主干：这些特性可能让系统更有用；听：could help 表示可能性。",
+     "focus": [
+      {
+       "text": "could help make",
+       "meaning": "可能有助于使……",
+       "note": "could 表示可能，语气较为谨慎。"
+      },
+      {
+       "text": "involving space and location",
+       "meaning": "涉及空间和位置",
+       "note": "involving 后接相关主题或活动。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement offers a glimpse of how open models may develop more advanced visual skills.",
+     "zh": "这则发布让人一窥开放模型可能如何发展出更先进的视觉能力。",
+     "tip": "主干：发布展示了发展方向；听：how 引导宾语从句。",
+     "focus": [
+      {
+       "text": "offers a glimpse of",
+       "meaning": "让人一窥",
+       "note": "用于介绍某事所展示的初步迹象。"
+      },
+      {
+       "text": "more advanced visual skills",
+       "meaning": "更先进的视觉能力",
+       "note": "advanced 表示更成熟或更复杂。"
+      }
+     ]
+    },
+    {
+     "en": "Further details will show how Molmo 3 handles 3D understanding and grounding in practice.",
+     "zh": "更多细节将展示 Molmo 3 在实际应用中如何处理三维理解与定位。",
+     "tip": "主干：更多细节将展示具体做法；听：注意 how 引导的从句。",
+     "focus": [
+      {
+       "text": "Further details will show",
+       "meaning": "更多细节将展示",
+       "note": "常用于报道中提示后续值得关注的内容。"
+      },
+      {
+       "text": "in practice",
+       "meaning": "在实际应用中",
+       "note": "与理论上的描述相对。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What two abilities does the announcement highlight?",
+     "options": [
+      "Speech recognition and translation",
+      "3D scene understanding and grounding",
+      "Video editing and image generation",
+      "Text search and summarization"
+     ],
+     "answer": 1,
+     "explainZh": "发布消息重点介绍了三维场景理解与 grounding，也就是把所见内容联系到具体位置或场景。"
+    },
+    {
+     "q": "What should readers look for next?",
+     "options": [
+      "Details on how the model handles these abilities in practice",
+      "A new company name",
+      "A release date for another product",
+      "A list of user quotes"
+     ],
+     "answer": 0,
+     "explainZh": "来源没有提供更多功能细节，因此接下来值得关注的是 Molmo 3 如何实际处理三维理解与定位。"
+    }
+   ]
+  },
+  {
+   "id": "11ftz5n",
+   "category": "ai",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "publishedAt": "2026-12-03T05:01:31.000Z",
+   "title": "VisionPsy2 Advances Compact On-Device Vision-Language Models",
+   "titleZh": "VisionPsy2 推进轻量级端侧视觉语言模型",
+   "summaryZh": "Hugging Face 发布了 VisionPsy2，探索参数量低于十亿的端侧视觉语言模型。此类模型旨在设备本地处理图像和语言任务，轻量化发展可能让更多设备运行多模态人工智能。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Hugging Face has introduced VisionPsy2, a project focused on compact vision-language models.",
+     "zh": "Hugging Face 推出了 VisionPsy2，这是一个专注于轻量级视觉语言模型的项目。",
+     "tip": "主干是 Hugging Face has introduced VisionPsy2；听：注意 has introduced 的连读。",
+     "focus": [
+      {
+       "text": "focused on",
+       "meaning": "专注于",
+       "note": "后接名词或动名词。"
+      },
+      {
+       "text": "vision-language models",
+       "meaning": "视觉语言模型",
+       "note": "指结合视觉与语言能力的模型。"
+      }
+     ]
+    },
+    {
+     "en": "The headline highlights models with fewer than one billion parameters for on-device use.",
+     "zh": "标题强调的是参数量少于十亿、可在设备端使用的模型。",
+     "tip": "主干是 The headline highlights models；听：重读 fewer than one billion。",
+     "focus": [
+      {
+       "text": "fewer than one billion",
+       "meaning": "少于十亿",
+       "note": "用于可数事物的数量。"
+      },
+      {
+       "text": "on-device use",
+       "meaning": "设备端使用",
+       "note": "表示直接在设备上运行。"
+      }
+     ]
+    },
+    {
+     "en": "These systems combine visual input with language processing in a single model.",
+     "zh": "这类系统在一个模型中结合视觉输入与语言处理。",
+     "tip": "主干是 These systems combine input with processing；听：注意 combine 与 with 的衔接。",
+     "focus": [
+      {
+       "text": "visual input",
+       "meaning": "视觉输入",
+       "note": "例如模型接收的图像信息。"
+      },
+      {
+       "text": "language processing",
+       "meaning": "语言处理",
+       "note": "指处理和理解语言内容。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement connects VisionPsy2 with the broader effort to make AI models smaller.",
+     "zh": "这项发布将 VisionPsy2 与让人工智能模型变得更小的广泛努力联系起来。",
+     "tip": "主干是 The announcement connects A with B；听：A、B 两部分之间有轻微停顿。",
+     "focus": [
+      {
+       "text": "broader effort",
+       "meaning": "更广泛的努力",
+       "note": "指多个相关项目或行动。"
+      },
+      {
+       "text": "AI models smaller",
+       "meaning": "让人工智能模型更小",
+       "note": "make 后接宾语和形容词。"
+      }
+     ]
+    },
+    {
+     "en": "Smaller models can be easier to run directly on phones and other personal devices.",
+     "zh": "较小的模型通常更容易直接在手机及其他个人设备上运行。",
+     "tip": "主干是 Smaller models can be easier；听：注意 can be 的弱读。",
+     "focus": [
+      {
+       "text": "easier to run",
+       "meaning": "更容易运行",
+       "note": "形容词后接不定式说明用途。"
+      },
+      {
+       "text": "personal devices",
+       "meaning": "个人设备",
+       "note": "如手机、平板或电脑。"
+      }
+     ]
+    },
+    {
+     "en": "On-device processing may also reduce the need to send data to remote servers.",
+     "zh": "设备端处理也可能减少将数据发送到远程服务器的需要。",
+     "tip": "主干是 On-device processing may reduce the need；听：重读 reduce 和 remote servers。",
+     "focus": [
+      {
+       "text": "on-device processing",
+       "meaning": "设备端处理",
+       "note": "表示在本地设备上处理数据。"
+      },
+      {
+       "text": "remote servers",
+       "meaning": "远程服务器",
+       "note": "指通过网络访问的服务器。"
+      }
+     ]
+    },
+    {
+     "en": "However, the source provides no performance figures or technical details about VisionPsy2.",
+     "zh": "不过，来源没有提供 VisionPsy2 的性能数据或技术细节。",
+     "tip": "主干是 the source provides no figures or details；听：注意 however 后的转折。",
+     "focus": [
+      {
+       "text": "performance figures",
+       "meaning": "性能数据",
+       "note": "指衡量模型表现的数值。"
+      },
+      {
+       "text": "technical details",
+       "meaning": "技术细节",
+       "note": "用于说明设计或实现的信息。"
+      }
+     ]
+    },
+    {
+     "en": "The key question is how well the project balances model size with useful abilities.",
+     "zh": "关键问题是，该项目如何平衡模型大小与实用能力。",
+     "tip": "主干是 The key question is how well；听：how well 引出间接问题。",
+     "focus": [
+      {
+       "text": "key question",
+       "meaning": "关键问题",
+       "note": "用于引出最值得关注的方面。"
+      },
+      {
+       "text": "balances model size",
+       "meaning": "平衡模型大小",
+       "note": "balance A with B 表示兼顾两方面。"
+      }
+     ]
+    },
+    {
+     "en": "Next, watch for details on supported devices, real-world results, and public availability.",
+     "zh": "接下来，可关注支持的设备、实际使用结果以及是否公开提供。",
+     "tip": "主干是 watch for details；听：注意三个并列项目的节奏。",
+     "focus": [
+      {
+       "text": "supported devices",
+       "meaning": "支持的设备",
+       "note": "指能够运行该模型的设备。"
+      },
+      {
+       "text": "public availability",
+       "meaning": "公开提供情况",
+       "note": "指公众是否可以使用或获取。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the headline say VisionPsy2 is focused on?",
+     "options": [
+      "Large cloud-based language models",
+      "Sub-one-billion-parameter models for on-device use",
+      "A new phone operating system",
+      "Remote server hardware"
+     ],
+     "answer": 1,
+     "explainZh": "标题指出，VisionPsy2 面向参数量低于十亿的端侧视觉语言模型。"
+    },
+    {
+     "q": "Which details does the source provide about VisionPsy2?",
+     "options": [
+      "Its exact speed and accuracy",
+      "A list of supported phones",
+      "No performance figures or technical details",
+      "Its launch price"
+     ],
+     "answer": 2,
+     "explainZh": "来源摘要没有提供性能数据或技术细节。"
+    }
+   ]
+  },
+  {
+   "id": "1hmvr5o",
+   "category": "ai",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "publishedAt": "2026-12-02T19:21:36.000Z",
+   "title": "Google Unveils Faster Gemini 4 Live Voice Models",
+   "titleZh": "谷歌推出速度更快的 Gemini 4 Live 语音模型",
+   "summaryZh": "谷歌公布了 Gemini 4 Live 和 Gemini 4 Live Translate 两款语音模型，并表示它们有显著的速度提升。这是谷歌语音模型采用 Gemini 4 技术的更新，后续值得关注其实际表现。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Google has unveiled Gemini 4 Live and Gemini 4 Live Translate, its latest voice models.",
+     "zh": "谷歌推出了 Gemini 4 Live 和 Gemini 4 Live Translate，这是其最新的语音模型。",
+     "tip": "主干是 Google has unveiled two models；听：注意模型名称间的停顿。",
+     "focus": [
+      {
+       "text": "has unveiled",
+       "meaning": "已推出；已公布",
+       "note": "常用于报道新产品或计划。"
+      },
+      {
+       "text": "latest voice models",
+       "meaning": "最新语音模型",
+       "note": "latest 表示目前最新的。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement brings Google's voice models into the Gemini 4 generation.",
+     "zh": "这次公布让谷歌的语音模型进入了 Gemini 4 这一代。",
+     "tip": "主干是 The announcement brings models into a generation；听：into 与前词连读。",
+     "focus": [
+      {
+       "text": "voice models",
+       "meaning": "语音模型",
+       "note": "指处理语音的人工智能模型。"
+      }
+     ]
+    },
+    {
+     "en": "The two products are Gemini 4 Live and Gemini 4 Live Translate.",
+     "zh": "这两款产品分别是 Gemini 4 Live 和 Gemini 4 Live Translate。",
+     "tip": "主干是 The two products are...；听：注意 and 连接的两个名称。",
+     "focus": [
+      {
+       "text": "two products",
+       "meaning": "两款产品",
+       "note": "用于引出一组产品。"
+      },
+      {
+       "text": "Live Translate",
+       "meaning": "实时翻译",
+       "note": "产品名称的一部分。"
+      }
+     ]
+    },
+    {
+     "en": "Google says the new models bring a major boost in speed.",
+     "zh": "谷歌表示，新模型在速度上有显著提升。",
+     "tip": "主干是 Google says models bring a boost；听：重读 major boost。",
+     "focus": [
+      {
+       "text": "a major boost",
+       "meaning": "显著提升",
+       "note": "boost 常指性能或数量的提升。"
+      },
+      {
+       "text": "in speed",
+       "meaning": "在速度方面",
+       "note": "说明提升发生的方面。"
+      }
+     ]
+    },
+    {
+     "en": "The available summary offers no further details about how the models work.",
+     "zh": "现有摘要没有提供关于这些模型如何运作的更多细节。",
+     "tip": "主干是 The summary offers no details；听：how the models work 是细节内容。",
+     "focus": [
+      {
+       "text": "no further details",
+       "meaning": "没有更多细节",
+       "note": "常用于说明信息有限。"
+      },
+      {
+       "text": "how the models work",
+       "meaning": "这些模型如何运作",
+       "note": "how 引导间接疑问内容。"
+      }
+     ]
+    },
+    {
+     "en": "It does not describe their features, availability, or specific speed gains.",
+     "zh": "摘要没有介绍它们的功能、可用情况或具体的速度提升幅度。",
+     "tip": "主干是 It does not describe...；听：留意三个并列项目。",
+     "focus": [
+      {
+       "text": "does not describe",
+       "meaning": "没有描述",
+       "note": "用于指出报道未涵盖的内容。"
+      },
+      {
+       "text": "specific speed gains",
+       "meaning": "具体的速度提升",
+       "note": "specific 表示具体的。"
+      }
+     ]
+    },
+    {
+     "en": "Voice models can make spoken interactions with technology feel more natural.",
+     "zh": "语音模型可以让人与技术的口头互动更加自然。",
+     "tip": "主干是 Voice models can make interactions feel natural；听：make 后接宾语和形容词。",
+     "focus": [
+      {
+       "text": "spoken interactions",
+       "meaning": "口头互动",
+       "note": "指通过说话进行的交流。"
+      },
+      {
+       "text": "feel more natural",
+       "meaning": "感觉更加自然",
+       "note": "feel 后可接形容词描述体验。"
+      }
+     ]
+    },
+    {
+     "en": "Translation tools may also help people communicate across language barriers.",
+     "zh": "翻译工具也可能帮助人们跨越语言障碍进行交流。",
+     "tip": "主干是 Translation tools may help people communicate；听：across language barriers 是补充信息。",
+     "focus": [
+      {
+       "text": "help people communicate",
+       "meaning": "帮助人们交流",
+       "note": "help 后可接动词原形。"
+      },
+      {
+       "text": "language barriers",
+       "meaning": "语言障碍",
+       "note": "常指不同语言造成的沟通困难。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement matters because speed can shape the experience of voice technology.",
+     "zh": "这次公布值得关注，因为速度会影响语音技术的使用体验。",
+     "tip": "主干是 The announcement matters；听：because 引出原因，重读 speed。",
+     "focus": [
+      {
+       "text": "speed can shape",
+       "meaning": "速度会影响",
+       "note": "shape 在此表示塑造或影响。"
+      },
+      {
+       "text": "the experience of",
+       "meaning": "……的体验",
+       "note": "用于说明某种技术带来的体验。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for more information about the models and their real-world performance.",
+     "zh": "接下来可关注有关这些模型及其实际表现的更多信息。",
+     "tip": "主干是 Watch for more information；听：watch for 意为留意即将出现的信息。",
+     "focus": [
+      {
+       "text": "Watch for more information",
+       "meaning": "留意更多信息",
+       "note": "常用于结尾提示后续关注点。"
+      },
+      {
+       "text": "real-world performance",
+       "meaning": "实际表现",
+       "note": "指现实使用中的效果。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Google unveil?",
+     "options": [
+      "Two Gemini 4 voice models",
+      "A new phone and tablet",
+      "A language-learning service",
+      "A faster internet network"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，谷歌推出了 Gemini 4 Live 和 Gemini 4 Live Translate 两款语音模型。"
+    },
+    {
+     "q": "What key improvement does the headline mention?",
+     "options": [
+      "Lower prices",
+      "A major speed boost",
+      "More storage",
+      "Longer battery life"
+     ],
+     "answer": 1,
+     "explainZh": "标题明确提到这两款模型有显著的速度提升。"
+    }
+   ]
+  },
+  {
+   "id": "h347h5",
+   "category": "ai",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "publishedAt": "2026-12-03T12:00:00.000Z",
+   "title": "How OpenAI Measures Alignment",
+   "titleZh": "OpenAI 如何衡量对齐",
+   "summaryZh": "OpenAI介绍了衡量模型对齐的方法，包括静态评估、训练与部署期间的监测，以及对抗性审计。了解这些方法各自能揭示什么、又有哪些不足，有助于更全面地评估模型行为。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI has described several ways it measures whether its systems behave in alignment with intended goals.",
+     "zh": "OpenAI介绍了几种衡量其系统行为是否符合预期目标的方法。",
+     "tip": "主干是 OpenAI has described ways；听：whether 后注意弱读。",
+     "focus": [
+      {
+       "text": "measures whether",
+       "meaning": "衡量是否",
+       "note": "常用于介绍评估方法。"
+      },
+      {
+       "text": "intended goals",
+       "meaning": "预期目标",
+       "note": "指设计或设定的目标。"
+      }
+     ]
+    },
+    {
+     "en": "The approaches include static evaluations, monitoring during training and deployment, and adversarial auditing.",
+     "zh": "这些方法包括静态评估、训练与部署期间的监测，以及对抗性审计。",
+     "tip": "主干是 The approaches include；听：列举内容之间有停顿。",
+     "focus": [
+      {
+       "text": "static evaluations",
+       "meaning": "静态评估",
+       "note": "名词短语，指固定形式的评测。"
+      },
+      {
+       "text": "adversarial auditing",
+       "meaning": "对抗性审计",
+       "note": "指用挑战性测试检查系统。"
+      }
+     ]
+    },
+    {
+     "en": "Each method can reveal different aspects of how a system responds and behaves.",
+     "zh": "每种方法都能揭示系统回应和行动方式的不同方面。",
+     "tip": "主干是 Each method can reveal；听：how 引导的部分连读。",
+     "focus": [
+      {
+       "text": "reveal different aspects",
+       "meaning": "揭示不同方面",
+       "note": "常用于说明评估能提供什么信息。"
+      }
+     ]
+    },
+    {
+     "en": "Static evaluations test systems using set tasks, rather than observing every real-world interaction.",
+     "zh": "静态评估通过预设任务测试系统，而不是观察每一次现实互动。",
+     "tip": "主干是 Static evaluations test systems；听：rather than 前后形成对比。",
+     "focus": [
+      {
+       "text": "set tasks",
+       "meaning": "预设任务",
+       "note": "set 在此表示事先设定的。"
+      },
+      {
+       "text": "real-world interaction",
+       "meaning": "现实互动",
+       "note": "常指实际使用中的交流。"
+      }
+     ]
+    },
+    {
+     "en": "Monitoring during training and deployment can track behavior as systems are developed and used.",
+     "zh": "在训练和部署期间进行监测，可以跟踪系统在开发和使用过程中的行为。",
+     "tip": "主干是 Monitoring can track behavior；听：during training 可一口气连读。",
+     "focus": [
+      {
+       "text": "track behavior",
+       "meaning": "跟踪行为",
+       "note": "常用于持续观察系统表现。"
+      },
+      {
+       "text": "during training and deployment",
+       "meaning": "在训练和部署期间",
+       "note": "说明监测发生的阶段。"
+      }
+     ]
+    },
+    {
+     "en": "Adversarial auditing examines systems with challenging tests designed to expose possible weaknesses.",
+     "zh": "对抗性审计通过旨在暴露潜在弱点的挑战性测试来检查系统。",
+     "tip": "主干是 Adversarial auditing examines systems；听：过去分词短语修饰 tests。",
+     "focus": [
+      {
+       "text": "challenging tests",
+       "meaning": "挑战性测试",
+       "note": "指难度较高或有针对性的测试。"
+      },
+      {
+       "text": "expose possible weaknesses",
+       "meaning": "暴露潜在弱点",
+       "note": "expose 常表示揭示问题。"
+      }
+     ]
+    },
+    {
+     "en": "Together, these methods offer several views of alignment, but none tells the whole story.",
+     "zh": "这些方法结合起来能从多个角度观察对齐情况，但没有一种能说明全部情况。",
+     "tip": "主干是 these methods offer views；听：but 标出转折。",
+     "focus": [
+      {
+       "text": "several views",
+       "meaning": "多个角度",
+       "note": "用于表示不同观察方式。"
+      },
+      {
+       "text": "the whole story",
+       "meaning": "全部情况",
+       "note": "常用表达，表示完整真相或全貌。"
+      }
+     ]
+    },
+    {
+     "en": "The discussion matters because each approach has limits as well as strengths.",
+     "zh": "这番讨论很重要，因为每种方法都有优势，也有局限。",
+     "tip": "主干是 The discussion matters；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "has limits",
+       "meaning": "有局限",
+       "note": "简洁表达方法并非完美。"
+      },
+      {
+       "text": "as well as strengths",
+       "meaning": "也有优势",
+       "note": "用于补充另一面。"
+      }
+     ]
+    },
+    {
+     "en": "The key question is how these methods can work together and what they may still miss.",
+     "zh": "关键问题是这些方法如何相互配合，以及它们仍可能遗漏什么。",
+     "tip": "主干是 The key question is；听：how 与 what 引导两个并列问题。",
+     "focus": [
+      {
+       "text": "work together",
+       "meaning": "相互配合",
+       "note": "常用于描述方法之间的协作。"
+      },
+      {
+       "text": "may still miss",
+       "meaning": "仍可能遗漏",
+       "note": "强调评估存在盲点。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which approaches are included in OpenAI's alignment measurements?",
+     "options": [
+      "Static evaluations, monitoring, and adversarial auditing",
+      "User surveys, market research, and interviews",
+      "Hardware checks, code reviews, and financial audits",
+      "Public votes, expert panels, and product ratings"
+     ],
+     "answer": 0,
+     "explainZh": "材料列出静态评估、训练与部署期间的监测，以及对抗性审计。"
+    },
+    {
+     "q": "What does the discussion explain about the approaches?",
+     "options": [
+      "Their costs and launch dates",
+      "What each can reveal and where it falls short",
+      "Who designed each approach",
+      "How quickly each approach can be completed"
+     ],
+     "answer": 1,
+     "explainZh": "材料说明每种方法能揭示什么，以及各自有哪些不足。"
+    }
+   ]
+  },
+  {
+   "id": "135y9x9",
+   "category": "ai",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "publishedAt": "2026-12-02T08:00:00.000Z",
+   "title": "Major Tech Companies Back Faster Adoption of Post-Quantum Standards",
+   "titleZh": "大型科技公司支持加快采用后量子标准",
+   "summaryZh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文支持美国加快采用NIST的后量子密码标准。这项联合声明强调尽早转向新的密码标准，有助于为应对未来量子计算带来的安全风险做好准备。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Eight major technology companies have backed a U.S. call to adopt post-quantum cryptography standards faster.",
+     "zh": "八家大型科技公司支持美国加快采用后量子密码标准的呼吁。",
+     "tip": "主干是 companies have backed a call；听：连读 backed a。",
+     "focus": [
+      {
+       "text": "backed a U.S. call",
+       "meaning": "支持美国的呼吁",
+       "note": "back a call 表示支持一项倡议。"
+      }
+     ]
+    },
+    {
+     "en": "The joint statement is backed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.",
+     "zh": "这份联合声明得到亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文的支持。",
+     "tip": "主干是 The statement is backed；听：被动结构 is backed。",
+     "focus": [
+      {
+       "text": "joint statement",
+       "meaning": "联合声明",
+       "note": "指多个组织共同发布或支持的声明。"
+      },
+      {
+       "text": "is backed by",
+       "meaning": "得到……支持",
+       "note": "常用于说明某项行动的支持者。"
+      }
+     ]
+    },
+    {
+     "en": "Their support concerns standards developed by the U.S. National Institute of Standards and Technology, known as NIST.",
+     "zh": "他们支持的是由美国国家标准与技术研究院制定的标准，该机构简称NIST。",
+     "tip": "主干是 Their support concerns standards；听：known as 引出简称。",
+     "focus": [
+      {
+       "text": "concerns standards",
+       "meaning": "涉及这些标准",
+       "note": "concern 在此表示与……有关。"
+      },
+      {
+       "text": "known as NIST",
+       "meaning": "简称NIST",
+       "note": "known as 用来介绍名称或称呼。"
+      }
+     ]
+    },
+    {
+     "en": "The standards are designed to protect digital information against risks from future quantum computers.",
+     "zh": "这些标准旨在保护数字信息，防范未来量子计算机带来的风险。",
+     "tip": "主干是 The standards are designed；听：重读 protect 和 risks。",
+     "focus": [
+      {
+       "text": "are designed to protect",
+       "meaning": "旨在保护",
+       "note": "常用来说明设计目标。"
+      },
+      {
+       "text": "digital information",
+       "meaning": "数字信息",
+       "note": "指以数字形式存储或传输的信息。"
+      }
+     ]
+    },
+    {
+     "en": "Post-quantum cryptography refers to methods intended to remain secure as quantum computing develops.",
+     "zh": "后量子密码学指的是旨在随着量子计算发展而继续保持安全的方法。",
+     "tip": "主干是 Post-quantum cryptography refers to methods；听：弱读 to。",
+     "focus": [
+      {
+       "text": "refers to methods",
+       "meaning": "指的是一些方法",
+       "note": "refers to 用于解释术语含义。"
+      },
+      {
+       "text": "remain secure",
+       "meaning": "继续保持安全",
+       "note": "remain 后接形容词表示状态持续。"
+      }
+     ]
+    },
+    {
+     "en": "The companies are supporting the U.S. call for faster adoption, rather than announcing a separate standard.",
+     "zh": "这些公司支持美国加快采用标准的呼吁，而不是宣布另立一套标准。",
+     "tip": "主干是 The companies are supporting the call；听：rather than 后接对比内容。",
+     "focus": [
+      {
+       "text": "faster adoption",
+       "meaning": "更快采用",
+       "note": "名词短语，表示加快采纳过程。"
+      },
+      {
+       "text": "rather than announcing",
+       "meaning": "而不是宣布",
+       "note": "用于突出两种做法的区别。"
+      }
+     ]
+    },
+    {
+     "en": "Their joint backing brings several major technology firms behind the same effort.",
+     "zh": "他们共同支持，使多家大型科技公司站在同一项努力的一边。",
+     "tip": "主干是 Their backing brings firms；听：重读 several 和 same。",
+     "focus": [
+      {
+       "text": "joint backing",
+       "meaning": "共同支持",
+       "note": "backing 是名词，表示支持。"
+      },
+      {
+       "text": "behind the same effort",
+       "meaning": "支持同一项努力",
+       "note": "behind 在此表示支持某项行动。"
+      }
+     ]
+    },
+    {
+     "en": "A coordinated transition matters because digital services depend on secure methods to protect information.",
+     "zh": "协调一致的转型十分重要，因为数字服务依赖安全方法来保护信息。",
+     "tip": "主干是 A transition matters because services depend；听：because 后留意原因。",
+     "focus": [
+      {
+       "text": "coordinated transition",
+       "meaning": "协调一致的转型",
+       "note": "coordinated 强调各方步调一致。"
+      },
+      {
+       "text": "depend on secure methods",
+       "meaning": "依赖安全方法",
+       "note": "depend on 表示依赖或取决于。"
+      }
+     ]
+    },
+    {
+     "en": "The statement calls for faster adoption, but it does not specify a deadline or a rollout plan.",
+     "zh": "声明呼吁加快采用，但没有说明期限或实施计划。",
+     "tip": "主干是 The statement calls for adoption；听：but 后是转折重点。",
+     "focus": [
+      {
+       "text": "calls for faster adoption",
+       "meaning": "呼吁加快采用",
+       "note": "call for 表示要求或呼吁。"
+      },
+      {
+       "text": "a rollout plan",
+       "meaning": "实施计划",
+       "note": "rollout 指逐步推出或实施。"
+      }
+     ]
+    },
+    {
+     "en": "The next step is to watch how organizations move from support to putting the standards into practice.",
+     "zh": "接下来要关注各组织如何从表达支持转向实际采用这些标准。",
+     "tip": "主干是 The next step is to watch；听：move from A to B 的对比。",
+     "focus": [
+      {
+       "text": "the next step",
+       "meaning": "下一步",
+       "note": "常用于引出后续发展。"
+      },
+      {
+       "text": "putting the standards into practice",
+       "meaning": "将标准付诸实施",
+       "note": "put into practice 表示实际应用。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are the eight companies supporting?",
+     "options": [
+      "A U.S. call for faster adoption of NIST post-quantum standards",
+      "A new international technology company",
+      "A separate set of standards created by the companies",
+      "A plan to stop using digital services"
+     ],
+     "answer": 0,
+     "explainZh": "材料说明八家公司支持美国加快采用NIST后量子密码标准的呼吁。"
+    },
+    {
+     "q": "What does the statement say about a deadline or rollout plan?",
+     "options": [
+      "It gives a detailed deadline and rollout plan.",
+      "It names a deadline but not a plan.",
+      "It does not specify a deadline or a rollout plan.",
+      "It says organizations should wait before adopting the standards."
+     ],
+     "answer": 2,
+     "explainZh": "简报指出，声明呼吁加快采用，但没有说明期限或实施计划。"
+    }
+   ]
+  },
+  {
+   "id": "blk8jr",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "publishedAt": "2026-12-03T19:59:55.000Z",
+   "title": "GPU Rental Prices Remain Steady as AI’s Key Indicator Stays Calm",
+   "titleZh": "AI关键指标尚未转红，GPU租赁价格保持稳定",
+   "summaryZh": "备受关注的GPU租赁价格保持稳定，计算市场正在评估英伟达的状况。这个指标目前还没有转红，市场接下来会继续关注其变化。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Closely watched GPU rental prices are holding steady.",
+     "zh": "备受关注的GPU租赁价格保持稳定。",
+     "tip": "主干：prices are holding steady；听：closely watched连读。",
+     "focus": [
+      {
+       "text": "holding steady",
+       "meaning": "保持稳定",
+       "note": "常用于描述价格或局势没有明显变化。"
+      },
+      {
+       "text": "Closely watched",
+       "meaning": "备受关注的",
+       "note": "用于说明某件事受到密切关注。"
+      }
+     ]
+    },
+    {
+     "en": "The compute market is assessing the state of Nvidia.",
+     "zh": "计算市场正在评估英伟达的状况。",
+     "tip": "主干：market is assessing；听：is常弱读为/əz/。",
+     "focus": [
+      {
+       "text": "compute market",
+       "meaning": "计算市场",
+       "note": "指计算资源相关的市场。"
+      },
+      {
+       "text": "assessing the state",
+       "meaning": "评估……的状况",
+       "note": "assess后常接需要判断的对象。"
+      }
+     ]
+    },
+    {
+     "en": "For now, the most important indicator in AI has not turned red.",
+     "zh": "目前，AI领域最重要的指标还没有转红。",
+     "tip": "主干：indicator has not turned red；听：for now后稍作停顿。",
+     "focus": [
+      {
+       "text": "For now",
+       "meaning": "目前；暂时",
+       "note": "用于说明当前情况，暗示之后可能变化。"
+      },
+      {
+       "text": "turned red",
+       "meaning": "转红；变为警示状态",
+       "note": "这里用颜色形象地表示指标变化。"
+      }
+     ]
+    },
+    {
+     "en": "That indicator is closely linked to GPU rental prices.",
+     "zh": "这个指标与GPU租赁价格密切相关。",
+     "tip": "主干：indicator is linked；听：linked to中的d与to相连。",
+     "focus": [
+      {
+       "text": "closely linked to",
+       "meaning": "与……密切相关",
+       "note": "用于表达两者之间联系紧密。"
+      },
+      {
+       "text": "GPU rental prices",
+       "meaning": "GPU租赁价格",
+       "note": "指租用GPU计算资源的价格。"
+      }
+     ]
+    },
+    {
+     "en": "Those prices are holding steady while the market evaluates Nvidia.",
+     "zh": "在市场评估英伟达之际，这些价格保持稳定。",
+     "tip": "主干：prices are holding steady；听：while引出同时发生的事。",
+     "focus": [
+      {
+       "text": "holding steady",
+       "meaning": "保持稳定",
+       "note": "描述价格在一段时间内维持不变。"
+      },
+      {
+       "text": "evaluates Nvidia",
+       "meaning": "评估英伟达",
+       "note": "evaluate表示衡量或判断状况。"
+      }
+     ]
+    },
+    {
+     "en": "GPU rental prices offer a closely watched signal for the compute market.",
+     "zh": "GPU租赁价格为计算市场提供了一个备受关注的信号。",
+     "tip": "主干：prices offer a signal；听：closely watched修饰signal。",
+     "focus": [
+      {
+       "text": "compute market",
+       "meaning": "计算市场",
+       "note": "这里指计算资源相关的市场。"
+      }
+     ]
+    },
+    {
+     "en": "Stable prices suggest that this key indicator has not yet turned red.",
+     "zh": "价格稳定表明，这个关键指标尚未转红。",
+     "tip": "主干：prices suggest；听：that后接suggest的内容。",
+     "focus": [
+      {
+       "text": "Stable prices",
+       "meaning": "稳定的价格",
+       "note": "形容价格没有明显起伏。"
+      },
+      {
+       "text": "key indicator",
+       "meaning": "关键指标",
+       "note": "指能帮助判断整体状况的重要数据。"
+      }
+     ]
+    },
+    {
+     "en": "The market is watching both Nvidia’s state and rental prices for changes.",
+     "zh": "市场正在关注英伟达的状况和租赁价格是否出现变化。",
+     "tip": "主干：market is watching；听：both连接两个关注对象。",
+     "focus": [
+      {
+       "text": "watching both",
+       "meaning": "同时关注",
+       "note": "both用于强调两个对象都受到关注。"
+      },
+      {
+       "text": "for changes",
+       "meaning": "留意是否有变化",
+       "note": "watch for表示留意可能出现的情况。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is happening to closely watched GPU rental prices?",
+     "options": [
+      "They are holding steady.",
+      "They are rising quickly.",
+      "They have turned red.",
+      "They are no longer being watched."
+     ],
+     "answer": 0,
+     "explainZh": "简报说，备受关注的GPU租赁价格保持稳定。"
+    },
+    {
+     "q": "What is the compute market assessing?",
+     "options": [
+      "The future of cloud gaming",
+      "The state of Nvidia",
+      "A new GPU rental price",
+      "A change in AI software"
+     ],
+     "answer": 1,
+     "explainZh": "简报指出，计算市场正在评估英伟达的状况。"
+    }
+   ]
+  },
+  {
+   "id": "dfvxz5",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+   "publishedAt": "2026-12-02T10:22:26.000Z",
+   "title": "China and North Korea Agree to Deepen Cooperation",
+   "titleZh": "中国与朝鲜同意深化合作",
+   "summaryZh": "朝鲜领导人金正恩访问中国期间，中朝双方称赞两国合作不断加深。此次访问进入第二天，两国关系进一步拉近，值得关注后续合作发展。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "China and North Korea have praised their growing cooperation during a visit by Kim Jong Un.",
+     "zh": "金正恩访问期间，中国和朝鲜称赞两国日益增长的合作。",
+     "tip": "主干是 China and North Korea have praised；听：注意 growing cooperation 的重音。",
+     "focus": [
+      {
+       "text": "praised their growing cooperation",
+       "meaning": "称赞双方日益增长的合作",
+       "note": "praised 后可接具体受到称赞的事物。"
+      }
+     ]
+    },
+    {
+     "en": "The North Korean leader is making his first state visit to China.",
+     "zh": "这位朝鲜领导人正在对中国进行首次国事访问。",
+     "tip": "主干是 The leader is making a visit；听：注意 is making 的连读。",
+     "focus": [
+      {
+       "text": "first state visit",
+       "meaning": "首次国事访问",
+       "note": "state visit 指正式的国家访问。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement came on the visit’s second day, Wednesday.",
+     "zh": "这一消息发布于此次访问的第二天，也就是星期三。",
+     "tip": "主干是 The announcement came；听：注意 second day 的重音。",
+     "focus": [
+      {
+       "text": "on the visit’s second day",
+       "meaning": "在访问的第二天",
+       "note": "on 用于表示具体某一天或某一天内。"
+      }
+     ]
+    },
+    {
+     "en": "China and North Korea are also known as Beijing and Pyongyang in reports.",
+     "zh": "在新闻报道中，中国和朝鲜也常分别被称为北京和“平壤”。",
+     "tip": "主干是 China and North Korea are known；听：注意 are 的弱读。",
+     "focus": [
+      {
+       "text": "known as Beijing and Pyongyang",
+       "meaning": "被称为北京和“平壤”",
+       "note": "新闻中常用首都代指国家或政府。"
+      }
+     ]
+    },
+    {
+     "en": "The two countries say their cooperation is deepening as their ties grow closer.",
+     "zh": "两国表示，随着关系日益密切，双方合作也在不断深化。",
+     "tip": "主干是 The two countries say；听：留意 as 引出的背景信息。",
+     "focus": [
+      {
+       "text": "cooperation is deepening",
+       "meaning": "合作正在深化",
+       "note": "现在进行时表示正在发展的变化。"
+      },
+      {
+       "text": "ties grow closer",
+       "meaning": "关系变得更加密切",
+       "note": "ties 常指国家之间的关系。"
+      }
+     ]
+    },
+    {
+     "en": "Their leaders’ meeting reflects closer relations between the neighboring countries.",
+     "zh": "两国领导人的会晤反映出这两个邻国的关系更加密切。",
+     "tip": "主干是 meeting reflects relations；听：注意 reflects 后接名词。",
+     "focus": [
+      {
+       "text": "reflects closer relations",
+       "meaning": "反映出更加密切的关系",
+       "note": "reflect 可表示体现或反映某种情况。"
+      }
+     ]
+    },
+    {
+     "en": "The visit offers a moment to highlight cooperation between China and North Korea.",
+     "zh": "此次访问为强调中国与朝鲜之间的合作提供了契机。",
+     "tip": "主干是 The visit offers a moment；听：注意 offers 的重音。",
+     "focus": [
+      {
+       "text": "a moment to highlight",
+       "meaning": "一个强调……的契机",
+       "note": "to highlight 说明这个契机的用途。"
+      }
+     ]
+    },
+    {
+     "en": "Closer ties matter because the two countries share a border.",
+     "zh": "关系更加密切很重要，因为两国接壤。",
+     "tip": "主干是 Closer ties matter；听：because 后是原因，注意重读 border。",
+     "focus": [
+      {
+       "text": "share a border",
+       "meaning": "接壤",
+       "note": "常用于描述相邻国家或地区。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further signs of cooperation as the visit continues.",
+     "zh": "随着访问继续，关注双方是否展现出更多合作迹象。",
+     "tip": "主干是 Watch for signs；听：注意祈使句开头没有主语。",
+     "focus": [
+      {
+       "text": "further signs of cooperation",
+       "meaning": "更多合作迹象",
+       "note": "further 表示进一步的或更多的。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "When did China and North Korea praise their deepening cooperation?",
+     "options": [
+      "On the second day of Kim Jong Un’s visit",
+      "Before the visit began",
+      "At the end of the visit",
+      "During a meeting in Pyongyang"
+     ],
+     "answer": 0,
+     "explainZh": "消息是在金正恩访问中国的第二天发布的。"
+    },
+    {
+     "q": "What was notable about Kim Jong Un’s visit to China?",
+     "options": [
+      "It was his first state visit to China",
+      "It was a visit to sign a trade deal",
+      "It was his first visit to Pyongyang",
+      "It was a visit with a published schedule"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，这是金正恩首次对中国进行国事访问。"
+    }
+   ]
+  },
+  {
+   "id": "116xt5t",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T10:41:17.000Z",
+   "title": "Indian Lawmakers Approve Modi’s Bill to Expand Parliament",
+   "titleZh": "印度议员通过莫迪扩大议会规模的法案",
+   "summaryZh": "印度议员通过了莫迪提出的议会扩员法案，该法案涉及选区划分。此举被视为印度数十年来最重要的选举改革之一。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Indian lawmakers have approved bills proposed by Prime Minister Narendra Modi to dramatically expand parliament.",
+     "zh": "印度议员已通过总理纳伦德拉·莫迪提出的法案，这些法案将大幅扩大议会规模。",
+     "tip": "主干是 lawmakers have approved bills；听：注意 proposed by 后的弱读。",
+     "focus": [
+      {
+       "text": "approved bills",
+       "meaning": "通过法案",
+       "note": "常用于报道立法进展。"
+      },
+      {
+       "text": "dramatically expand parliament",
+       "meaning": "大幅扩大议会规模",
+       "note": "dramatically 强调变化幅度很大。"
+      }
+     ]
+    },
+    {
+     "en": "The legislation includes a delimitation bill, which concerns how electoral constituencies are arranged.",
+     "zh": "这项立法包括一项选区划分法案，该法案涉及选举选区如何安排。",
+     "tip": "主干是 legislation includes a bill；听：which 后是补充说明。",
+     "focus": [
+      {
+       "text": "includes a delimitation bill",
+       "meaning": "包括一项选区划分法案",
+       "note": "includes 后接所包含的内容。"
+      },
+      {
+       "text": "electoral constituencies",
+       "meaning": "选举选区",
+       "note": "正式表达，指选举产生代表的区域。"
+      }
+     ]
+    },
+    {
+     "en": "The bills were cleared by lawmakers, marking an important step in the proposed expansion.",
+     "zh": "这些法案已获议员通过，标志着拟议中的扩员计划迈出重要一步。",
+     "tip": "主干是 The bills were cleared；听：注意被动语态 were cleared。",
+     "focus": [
+      {
+       "text": "cleared by lawmakers",
+       "meaning": "获议员通过",
+       "note": "clear 在此表示批准或通过。"
+      },
+      {
+       "text": "an important step",
+       "meaning": "重要的一步",
+       "note": "常用于描述进展。"
+      }
+     ]
+    },
+    {
+     "en": "The summary describes the delimitation bill as one of India’s most significant electoral reforms in decades.",
+     "zh": "摘要称，选区划分法案是印度数十年来最重要的选举改革之一。",
+     "tip": "主干是 the summary describes the bill；听：注意 one of 后的复数名词。",
+     "focus": [
+      {
+       "text": "most significant electoral reforms",
+       "meaning": "最重要的选举改革",
+       "note": "significant 表示重要的、有重大影响的。"
+      },
+      {
+       "text": "in decades",
+       "meaning": "数十年来",
+       "note": "用于表示很长一段时期以来。"
+      }
+     ]
+    },
+    {
+     "en": "That description places the proposal among major changes to India’s electoral system.",
+     "zh": "这一评价使该提案成为印度选举制度重大变革之一。",
+     "tip": "主干是 description places the proposal；听：注意 places 后的宾语补足语。",
+     "focus": [
+      {
+       "text": "places the proposal among",
+       "meaning": "将该提案列为……之一",
+       "note": "place A among B 表示把A归入B。"
+      },
+      {
+       "text": "electoral system",
+       "meaning": "选举制度",
+       "note": "指组织选举的制度和规则。"
+      }
+     ]
+    },
+    {
+     "en": "The bills connect a larger parliament with changes to electoral constituencies.",
+     "zh": "这些法案将扩大议会与选举选区的调整联系起来。",
+     "tip": "主干是 The bills connect A with B；听：留意 connect 后的两个部分。",
+     "focus": [
+      {
+       "text": "a larger parliament",
+       "meaning": "规模更大的议会",
+       "note": "larger 表示规模或数量更大。"
+      },
+      {
+       "text": "changes to electoral constituencies",
+       "meaning": "对选举选区的调整",
+       "note": "changes to 表示对某事的改变。"
+      }
+     ]
+    },
+    {
+     "en": "Parliament represents people through elected lawmakers, while constituencies shape how those representatives are chosen.",
+     "zh": "议会由民选议员代表民众，而选区划分会影响这些代表如何产生。",
+     "tip": "主干是 Parliament represents people；听：while 用来连接对比或补充信息。",
+     "focus": [
+      {
+       "text": "elected lawmakers",
+       "meaning": "民选议员",
+       "note": "elected 表示由投票选出的。"
+      },
+      {
+       "text": "how those representatives are chosen",
+       "meaning": "这些代表如何产生",
+       "note": "how 引导间接疑问从句。"
+      }
+     ]
+    },
+    {
+     "en": "The change matters because electoral reforms can affect how political representation is organised.",
+     "zh": "这项变化很重要，因为选举改革可能影响政治代表制度的组织方式。",
+     "tip": "主干是 The change matters；听：because 后说明原因，重读 affect。",
+     "focus": [
+      {
+       "text": "electoral reforms",
+       "meaning": "选举改革",
+       "note": "指对选举制度或规则作出的改革。"
+      },
+      {
+       "text": "political representation",
+       "meaning": "政治代表制度",
+       "note": "指民众如何通过代表参与政治。"
+      }
+     ]
+    },
+    {
+     "en": "The next point to watch is how the proposed expansion and constituency changes move forward.",
+     "zh": "接下来值得关注的是，拟议中的扩员和选区调整将如何推进。",
+     "tip": "主干是 The next point is how changes move forward；听：注意 how 引导的从句。",
+     "focus": [
+      {
+       "text": "the next point to watch",
+       "meaning": "接下来值得关注的方面",
+       "note": "常用于新闻结尾提示后续重点。"
+      },
+      {
+       "text": "move forward",
+       "meaning": "继续推进",
+       "note": "表示计划或进程继续发展。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What have Indian lawmakers approved?",
+     "options": [
+      "Bills proposed by Narendra Modi to expand parliament",
+      "A new election date",
+      "A plan to reduce the number of constituencies",
+      "A report on political parties"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，议员通过了莫迪提出的、旨在大幅扩大议会规模的法案。"
+    },
+    {
+     "q": "How is the delimitation bill described?",
+     "options": [
+      "A minor administrative change",
+      "One of India’s most significant electoral reforms in decades",
+      "A proposal to end elections",
+      "A reform already used in every country"
+     ],
+     "answer": 1,
+     "explainZh": "摘要称，选区划分法案被视为印度数十年来最重要的选举改革之一。"
+    }
+   ]
+  },
+  {
+   "id": "16o5xqt",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T21:35:35.000Z",
+   "title": "Nvidia Chief Faces Senate Questions Over Chip Smuggling",
+   "titleZh": "英伟达首席执行官在参议院接受有关芯片走私的质询",
+   "summaryZh": "英伟达首席执行官黄仁勋在一场激烈的参议院听证会上，面对美国议员有关人工智能芯片走私、与一名被指为中国间谍者的关系以及国家安全的质询。这场听证会凸显了人工智能芯片走私引发的安全关切。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia chief Jensen Huang faced intense questioning from US lawmakers at a Senate hearing.",
+     "zh": "英伟达首席执行官黄仁勋在一场参议院听证会上接受了美国议员的激烈质询。",
+     "tip": "主干是 Huang faced questioning；听：注意 faced 与 intense 的衔接。",
+     "focus": [
+      {
+       "text": "intense questioning",
+       "meaning": "激烈质询",
+       "note": "形容强烈、严肃的提问。"
+      },
+      {
+       "text": "Senate hearing",
+       "meaning": "参议院听证会",
+       "note": "指参议院举行的正式听证活动。"
+      }
+     ]
+    },
+    {
+     "en": "The hearing focused on claims that AI chips had been smuggled into China.",
+     "zh": "听证会聚焦于人工智能芯片被走私进入中国的说法。",
+     "tip": "主干是 The hearing focused；听：留意 that 引导的内容。",
+     "focus": [
+      {
+       "text": "focused on claims",
+       "meaning": "聚焦于相关说法",
+       "note": "常用于概括讨论重点。"
+      },
+      {
+       "text": "smuggled into China",
+       "meaning": "走私进入中国",
+       "note": "smuggle into 表示走私进入某地。"
+      }
+     ]
+    },
+    {
+     "en": "Huang told lawmakers that AI chips had been smuggled into the country.",
+     "zh": "黄仁勋告诉议员，人工智能芯片曾被走私进入中国。",
+     "tip": "主干是 Huang told lawmakers；听：注意 that 后的句子。",
+     "focus": [
+      {
+       "text": "told lawmakers",
+       "meaning": "告诉议员",
+       "note": "常用于报道听证会中的陈述。"
+      },
+      {
+       "text": "AI chips",
+       "meaning": "人工智能芯片",
+       "note": "AI 是 artificial intelligence 的缩写。"
+      }
+     ]
+    },
+    {
+     "en": "Lawmakers also pressed him about an alleged affair with a Chinese spy.",
+     "zh": "议员还就他与一名据称是中国间谍者的关系向他施压提问。",
+     "tip": "主干是 Lawmakers pressed him；听：注意 alleged 表示“据称”。",
+     "focus": [
+      {
+       "text": "pressed him about",
+       "meaning": "就……向他施压提问",
+       "note": "press someone about 表示追问某事。"
+      },
+      {
+       "text": "an alleged affair",
+       "meaning": "一段据称存在的关系",
+       "note": "alleged 表示尚未证实的指称。"
+      }
+     ]
+    },
+    {
+     "en": "The summary describes the person as an alleged Chinese spy.",
+     "zh": "报道摘要将此人描述为一名据称是中国间谍的人。",
+     "tip": "主干是 The summary describes the person；听：注意 as 后的身份描述。",
+     "focus": [
+      {
+       "text": "describes the person as",
+       "meaning": "将此人描述为",
+       "note": "describe A as B 表示把A说成B。"
+      },
+      {
+       "text": "alleged Chinese spy",
+       "meaning": "据称是中国间谍的人",
+       "note": "alleged 表示说法尚未证实。"
+      }
+     ]
+    },
+    {
+     "en": "The questioning also raised concerns about national security.",
+     "zh": "这场质询还引发了对国家安全的担忧。",
+     "tip": "主干是 The questioning raised concerns；听：注意 raised 与 concerns 的重读。",
+     "focus": [
+      {
+       "text": "raised concerns",
+       "meaning": "引发担忧",
+       "note": "常用于描述某事带来的忧虑。"
+      },
+      {
+       "text": "national security",
+       "meaning": "国家安全",
+       "note": "指国家的安全与防护。"
+      }
+     ]
+    },
+    {
+     "en": "The hearing was described as intense, with several serious issues under discussion.",
+     "zh": "这场听证会被描述为气氛激烈，讨论了若干严肃问题。",
+     "tip": "主干是 The hearing was described；听：注意 with 引出的补充信息。",
+     "focus": [
+      {
+       "text": "described as intense",
+       "meaning": "被描述为气氛激烈",
+       "note": "describe as 用于转述评价。"
+      },
+      {
+       "text": "under discussion",
+       "meaning": "正在讨论",
+       "note": "表示某事是讨论的主题。"
+      }
+     ]
+    },
+    {
+     "en": "The case highlights how AI technology can raise difficult security questions.",
+     "zh": "这一事件凸显了人工智能技术可能带来的复杂安全问题。",
+     "tip": "主干是 The case highlights；听：注意 how 引导的内容。",
+     "focus": [
+      {
+       "text": "highlights how",
+       "meaning": "凸显……如何",
+       "note": "用于引出值得关注的情况。"
+      },
+      {
+       "text": "security questions",
+       "meaning": "安全问题",
+       "note": "可指需要认真审视的安全议题。"
+      }
+     ]
+    },
+    {
+     "en": "Attention will now turn to the issues raised during the Senate hearing.",
+     "zh": "接下来，人们将关注参议院听证会上提出的问题。",
+     "tip": "主干是 Attention will turn；听：注意 now 与 turn 的连读。",
+     "focus": [
+      {
+       "text": "Attention will now turn",
+       "meaning": "关注点接下来将转向",
+       "note": "常用于新闻结尾展望后续关注点。"
+      },
+      {
+       "text": "issues raised",
+       "meaning": "提出的问题",
+       "note": "raised 表示在讨论中提出。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the Senate hearing focus on?",
+     "options": [
+      "Claims that AI chips were smuggled into China",
+      "A new Nvidia product launch",
+      "US lawmakers visiting China",
+      "A company earnings report"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，听证会涉及人工智能芯片被走私进入中国的说法。"
+    },
+    {
+     "q": "Which other concern did lawmakers raise with Huang?",
+     "options": [
+      "His plans to leave Nvidia",
+      "An alleged affair with a Chinese spy",
+      "A dispute over product prices",
+      "A new government contract"
+     ],
+     "answer": 1,
+     "explainZh": "摘要提到，议员还就黄仁勋与一名被指为中国间谍者的关系向他质询。"
+    }
+   ]
+  },
+  {
+   "id": "1bygvtv",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+   "publishedAt": "2026-12-03T20:07:38.000Z",
+   "title": "Canadian Human Rights Museum Chief Resigns Amid Palestine Exhibit Controversy",
+   "titleZh": "加拿大人权博物馆负责人因巴勒斯坦展览争议辞职",
+   "summaryZh": "加拿大人权博物馆首席执行官伊莎·汗宣布离职，此前一场探讨巴勒斯坦人历史性流离失所的展览引发争议。展览遭到加拿大犹太团体强烈批评，这一事件引发对博物馆如何呈现人权议题的关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The head of Canada’s human rights museum has resigned amid controversy over a Palestine exhibition.",
+     "zh": "加拿大人权博物馆负责人因一场巴勒斯坦主题展览引发的争议而辞职。",
+     "tip": "主干：负责人 has resigned；听：注意 has 与 resigned 的连读。",
+     "focus": [
+      {
+       "text": "has resigned",
+       "meaning": "已经辞职",
+       "note": "现在完成时，表示近期发生且影响延续。"
+      },
+      {
+       "text": "amid controversy",
+       "meaning": "在争议之中",
+       "note": "常用于新闻，说明事件发生时的背景。"
+      }
+     ]
+    },
+    {
+     "en": "Isha Khan told staff she would leave the Winnipeg-based Canadian Museum for Human Rights.",
+     "zh": "伊莎·汗告诉员工，她将离开位于温尼伯的加拿大人权博物馆。",
+     "tip": "主干：Khan told staff；听：留意 told staff 后接省略 that 的宾语从句。",
+     "focus": [
+      {
+       "text": "told staff",
+       "meaning": "告诉员工",
+       "note": "新闻中常用来描述负责人向员工宣布消息。"
+      },
+      {
+       "text": "would leave",
+       "meaning": "将要离开",
+       "note": "间接引语中常用 would 表示原话中的未来。"
+      }
+     ]
+    },
+    {
+     "en": "The departure follows heavy criticism of an exhibition exploring the historical displacement of Palestinians.",
+     "zh": "此次离职发生在一场探讨巴勒斯坦人历史性流离失所的展览遭到强烈批评之后。",
+     "tip": "主干：The departure follows criticism；听：重读 heavy criticism 和 historical displacement。",
+     "focus": [
+      {
+       "text": "heavy criticism",
+       "meaning": "强烈批评",
+       "note": "常见搭配，表示严厉或广泛的批评。"
+      },
+      {
+       "text": "historical displacement",
+       "meaning": "历史性流离失所",
+       "note": "用于描述人群被迫离开原居地的历史过程。"
+      }
+     ]
+    },
+    {
+     "en": "Jewish Canadian groups were among those criticizing the Nakba exhibition.",
+     "zh": "加拿大犹太团体是批评这场“灾难”展览的群体之一。",
+     "tip": "主干：groups were among those；听：注意 criticizing 以-ing 形式修饰 those。",
+     "focus": [
+      {
+       "text": "Jewish Canadian groups",
+       "meaning": "加拿大犹太团体",
+       "note": "用作群体称谓，说明批评者的身份。"
+      },
+      {
+       "text": "criticizing the Nakba exhibition",
+       "meaning": "批评“灾难”展览",
+       "note": "现在分词短语说明这些团体的行动。"
+      }
+     ]
+    },
+    {
+     "en": "Khan is a former human rights lawyer and had led the national museum for six years.",
+     "zh": "汗曾是一名人权律师，并领导这家国家级博物馆六年。",
+     "tip": "主干：Khan is... and had led...；听：注意并列信息中的时态变化。",
+     "focus": [
+      {
+       "text": "former human rights lawyer",
+       "meaning": "前人权律师",
+       "note": "former 表示过去担任某职务或身份。"
+      },
+      {
+       "text": "for six years",
+       "meaning": "六年之久",
+       "note": "for 加时间段，表示持续时长。"
+      }
+     ]
+    },
+    {
+     "en": "The museum is based in Winnipeg and is Canada’s national museum devoted to human rights.",
+     "zh": "这家博物馆位于温尼伯，是加拿大专门介绍人权的国家级博物馆。",
+     "tip": "主干：The museum is based... and is...；听：注意两个 is 构成并列谓语。",
+     "focus": [
+      {
+       "text": "based in Winnipeg",
+       "meaning": "位于温尼伯",
+       "note": "常用来介绍机构所在地。"
+      },
+      {
+       "text": "devoted to human rights",
+       "meaning": "专注于人权",
+       "note": "be devoted to 后接名词或动名词。"
+      }
+     ]
+    },
+    {
+     "en": "The exhibit brought attention to the historical displacement of Palestinians.",
+     "zh": "这场展览让人们关注到巴勒斯坦人的历史性流离失所。",
+     "tip": "主干：The exhibit brought attention；听：注意 brought attention to 的连读。",
+     "focus": [
+      {
+       "text": "brought attention to",
+       "meaning": "引起对……的关注",
+       "note": "常用于说明某事让公众注意到一个议题。"
+      },
+      {
+       "text": "historical displacement",
+       "meaning": "历史性流离失所",
+       "note": "概括展览所探讨的历史主题。"
+      }
+     ]
+    },
+    {
+     "en": "The dispute raises questions about how human rights museums present sensitive history.",
+     "zh": "这场争议引发了人们对人权博物馆如何呈现敏感历史的思考。",
+     "tip": "主干：The dispute raises questions；听：重读 questions 和 sensitive history。",
+     "focus": [
+      {
+       "text": "raises questions about",
+       "meaning": "引发对……的疑问",
+       "note": "常用于介绍事件带来的讨论或质疑。"
+      },
+      {
+       "text": "sensitive history",
+       "meaning": "敏感历史",
+       "note": "指容易引发分歧或强烈情绪的历史内容。"
+      }
+     ]
+    },
+    {
+     "en": "The museum’s response and the exhibition’s future will be worth watching.",
+     "zh": "博物馆如何回应，以及展览未来将何去何从，值得继续关注。",
+     "tip": "主干：The response and future will be worth watching；听：注意 will be 的弱读。",
+     "focus": [
+      {
+       "text": "will be worth watching",
+       "meaning": "值得关注",
+       "note": "常用于新闻结尾，提示后续发展。"
+      },
+      {
+       "text": "the exhibition’s future",
+       "meaning": "展览的未来",
+       "note": "所有格结构，说明展览接下来的安排。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why has the head of the Canadian Museum for Human Rights resigned?",
+     "options": [
+      "Because of controversy over a Palestine exhibition",
+      "Because the museum is moving to another city",
+      "Because the museum has closed permanently",
+      "Because she was appointed to a new government role"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，围绕一场探讨巴勒斯坦人历史性流离失所的展览，争议不断。"
+    },
+    {
+     "q": "How long had Isha Khan led the museum?",
+     "options": [
+      "Two years",
+      "Four years",
+      "Six years",
+      "Ten years"
+     ],
+     "answer": 2,
+     "explainZh": "报道提到，伊莎·汗担任博物馆首席执行官六年。"
+    }
+   ]
+  }
+ ]
+}
