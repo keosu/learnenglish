@@ -1,14 +1,14 @@
 {
  "latest": "2026-12-04",
- "updatedAt": "2026-12-03T21:54:58.051Z",
+ "updatedAt": "2026-12-04T11:16:22.869Z",
  "days": [
   {
    "date": "2026-12-04",
-   "count": 10,
+   "count": 7,
    "ai": 6,
-   "world": 4,
-   "sentences": 91,
-   "headline": "Molmo 3 为开放模型加入三维理解能力"
+   "world": 1,
+   "sentences": 63,
+   "headline": "Hugging Face迎来Qwen 4：端侧人工智能新进展"
   },
   {
    "date": "2026-12-03",
