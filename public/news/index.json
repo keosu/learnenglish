@@ -1,7 +1,15 @@
 {
- "latest": "2026-12-05",
- "updatedAt": "2026-12-05T03:53:46.785Z",
+ "latest": "2026-12-06",
+ "updatedAt": "2026-12-06T03:28:20.527Z",
  "days": [
+  {
+   "date": "2026-12-06",
+   "count": 10,
+   "ai": 6,
+   "world": 4,
+   "sentences": 89,
+   "headline": "OpenAI与Anthropic发现互联网加密技术存在弱点"
+  },
   {
    "date": "2026-12-05",
    "count": 10,

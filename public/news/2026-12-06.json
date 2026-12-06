@@ -1,0 +1,1877 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T03:28:20.526Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1eoe0m7",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "publishedAt": "2026-12-05T19:49:32.000Z",
+   "title": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
+   "titleZh": "OpenAI与Anthropic发现互联网加密技术存在弱点",
+   "summaryZh": "OpenAI和Anthropic表示，它们分别发现了支撑互联网安全的加密技术存在弱点，并已立即向美国政府披露。相关问题源自当前加密系统的数学基础，可能影响互联网安全，因此后续处理值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and Anthropic have separately identified weaknesses in the cryptography behind internet security.",
+     "zh": "OpenAI和Anthropic分别发现了互联网安全背后的加密技术存在弱点。",
+     "tip": "主干是两家公司发现了弱点；听：注意分别强调两个独立发现。",
+     "focus": [
+      {
+       "text": "identified weaknesses",
+       "meaning": "发现弱点",
+       "note": "identify后常接问题或风险。"
+      },
+      {
+       "text": "behind internet security",
+       "meaning": "支撑互联网安全",
+       "note": "behind表示构成基础或提供支撑。"
+      }
+     ]
+    },
+    {
+     "en": "The two companies announced their findings in a joint statement.",
+     "zh": "两家公司在一份联合声明中公布了这一发现。",
+     "tip": "主干是公司公布发现；听：注意findings的词尾连读。",
+     "focus": [
+      {
+       "text": "announced their findings",
+       "meaning": "公布了发现",
+       "note": "正式报道中常用的表达。"
+      },
+      {
+       "text": "joint statement",
+       "meaning": "联合声明",
+       "note": "指多个方面共同发布的声明。"
+      }
+     ]
+    },
+    {
+     "en": "They say the weaknesses are built into the mathematics of current cryptographic systems.",
+     "zh": "两家公司表示，这些弱点存在于当前加密系统的数学基础之中。",
+     "tip": "主干是弱点内置于数学基础；听：built into表示“内置于”。",
+     "focus": [
+      {
+       "text": "built into the mathematics",
+       "meaning": "存在于数学基础之中",
+       "note": "built into表示某问题属于系统内在设计。"
+      },
+      {
+       "text": "current cryptographic systems",
+       "meaning": "当前的加密系统",
+       "note": "cryptographic是“加密的”。"
+      }
+     ]
+    },
+    {
+     "en": "In other words, the problems are not simply flaws in a single product or service.",
+     "zh": "换句话说，这些问题并非只是某个单一产品或服务的缺陷。",
+     "tip": "主干是问题不只是单一产品的缺陷；听：注意not simply的重音。",
+     "focus": [
+      {
+       "text": "In other words",
+       "meaning": "换句话说",
+       "note": "用于解释或改述前文。"
+      },
+      {
+       "text": "a single product or service",
+       "meaning": "某个单一产品或服务",
+       "note": "single强调只有一个。"
+      }
+     ]
+    },
+    {
+     "en": "The companies say they disclosed the weaknesses to the US government immediately.",
+     "zh": "两家公司表示，它们已立即向美国政府披露这些弱点。",
+     "tip": "主干是公司立即披露弱点；听：句末immediately修饰disclosed。",
+     "focus": [
+      {
+       "text": "disclosed the weaknesses",
+       "meaning": "披露了这些弱点",
+       "note": "disclose常用于正式报告问题或信息。"
+      },
+      {
+       "text": "to the US government",
+       "meaning": "向美国政府",
+       "note": "disclose information to someone。"
+      }
+     ]
+    },
+    {
+     "en": "They also acknowledged being the “frontier SI companies” mentioned in the statement.",
+     "zh": "它们还承认，自己就是声明中提到的“前沿SI公司”。",
+     "tip": "主干是它们承认身份；听：being后接身份说明，SI保留字母读法。",
+     "focus": [
+      {
+       "text": "also acknowledged",
+       "meaning": "还承认",
+       "note": "acknowledge表示承认某事属实。"
+      },
+      {
+       "text": "mentioned in the statement",
+       "meaning": "在声明中提到",
+       "note": "过去分词短语修饰companies。"
+      }
+     ]
+    },
+    {
+     "en": "Cryptography uses mathematical methods to help protect information and online communication.",
+     "zh": "密码学利用数学方法帮助保护信息和在线通信。",
+     "tip": "主干是密码学利用数学方法；听：to help表示目的或作用。",
+     "focus": [
+      {
+       "text": "mathematical methods",
+       "meaning": "数学方法",
+       "note": "描述密码学所使用的工具。"
+      },
+      {
+       "text": "protect information",
+       "meaning": "保护信息",
+       "note": "protect后直接接受保护的对象。"
+      }
+     ]
+    },
+    {
+     "en": "Because these weaknesses affect underlying systems, they could matter beyond the companies themselves.",
+     "zh": "由于这些弱点涉及底层系统，它们的影响可能不止于这两家公司。",
+     "tip": "主干是弱点的影响可能超出公司；听：Because引导原因从句。",
+     "focus": [
+      {
+       "text": "underlying systems",
+       "meaning": "底层系统",
+       "note": "underlying表示基础层面的。"
+      },
+      {
+       "text": "beyond the companies themselves",
+       "meaning": "超出公司自身范围",
+       "note": "beyond表示超越某个范围。"
+      }
+     ]
+    },
+    {
+     "en": "The next question is how the weaknesses will be addressed after disclosure to the government.",
+     "zh": "接下来需要关注的是，向政府披露后，这些弱点将如何得到处理。",
+     "tip": "主干是接下来要看如何处理；听：注意how引导的嵌入式疑问句。",
+     "focus": [
+      {
+       "text": "The next question",
+       "meaning": "接下来的问题",
+       "note": "常用于引出后续关注点。"
+      },
+      {
+       "text": "after disclosure to the government",
+       "meaning": "向政府披露之后",
+       "note": "after后接名词短语。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did OpenAI and Anthropic say they had found?",
+     "options": [
+      "Weaknesses in internet cryptography",
+      "A new online communication service",
+      "A flaw in one named product",
+      "A change in government policy"
+     ],
+     "answer": 0,
+     "explainZh": "声明称，两家公司分别发现了支撑互联网安全的加密技术存在弱点。"
+    },
+    {
+     "q": "Who did the companies say they immediately told about the weaknesses?",
+     "options": [
+      "Internet users",
+      "The US government",
+      "A product manufacturer",
+      "The general public"
+     ],
+     "answer": 1,
+     "explainZh": "两家公司表示，它们立即向美国政府披露了这些弱点。"
+    }
+   ]
+  },
+  {
+   "id": "cspktk",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "publishedAt": "2026-12-04T21:02:42.000Z",
+   "title": "OpenAI Faces Complaints Over Independent Evaluator Pilot",
+   "titleZh": "OpenAI的独立评估员试点项目遭遇批评",
+   "summaryZh": "OpenAI在实验室接待独立评估员的试点项目已经遭遇投诉。Apollo Research的一位高管称，OpenAI正在限制这些评估员；接下来值得关注的是这些限制将如何影响评估工作。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints.",
+     "zh": "OpenAI在实验室接待独立评估员的试点项目已经引来投诉。",
+     "tip": "主干是 pilot is drawing complaints；听：注意 hosting 后的连读。",
+     "focus": [
+      {
+       "text": "hosting independent evaluators",
+       "meaning": "接待独立评估员",
+       "note": "hosting 表示为来访者提供场所或接待服务。"
+      },
+      {
+       "text": "drawing complaints",
+       "meaning": "引来投诉",
+       "note": "draw complaints 表示招致不满或投诉。"
+      }
+     ]
+    },
+    {
+     "en": "An executive at Apollo Research says OpenAI is restricting those evaluators.",
+     "zh": "Apollo Research的一位高管表示，OpenAI正在限制这些评估员。",
+     "tip": "主干是 executive says；听：重读 restricting 和 evaluators。",
+     "focus": [
+      {
+       "text": "at Apollo Research",
+       "meaning": "在Apollo Research任职",
+       "note": "at 常用于说明某人的工作机构。"
+      },
+      {
+       "text": "restricting those evaluators",
+       "meaning": "限制这些评估员",
+       "note": "restricting 后接受影响的人或事物。"
+      }
+     ]
+    },
+    {
+     "en": "The pilot brings outside evaluators into OpenAI's own lab.",
+     "zh": "这项试点将外部评估员带入OpenAI自己的实验室。",
+     "tip": "主干是 pilot brings evaluators；听：注意 outside 与 evaluators 之间的停顿。",
+     "focus": [
+      {
+       "text": "outside evaluators",
+       "meaning": "外部评估员",
+       "note": "outside 在此表示来自机构之外。"
+      },
+      {
+       "text": "OpenAI's own lab",
+       "meaning": "OpenAI自己的实验室",
+       "note": "own 用来强调归属。"
+      }
+     ]
+    },
+    {
+     "en": "Its purpose is to host independent evaluators, according to the reported summary.",
+     "zh": "根据报道摘要，这项试点的目的是接待独立评估员。",
+     "tip": "主干是 Its purpose is to host；听：注意 to 弱读为 /tə/。",
+     "focus": [
+      {
+       "text": "Its purpose is to host",
+       "meaning": "其目的是接待",
+       "note": "purpose is to 后接动词原形，说明目的。"
+      },
+      {
+       "text": "independent evaluators",
+       "meaning": "独立评估员",
+       "note": "independent 强调不受相关机构控制。"
+      }
+     ]
+    },
+    {
+     "en": "The reported complaints suggest the arrangement is already facing difficulties.",
+     "zh": "报道提到的投诉表明，这项安排已经遇到了困难。",
+     "tip": "主干是 complaints suggest；听：重读 already 和 difficulties。",
+     "focus": [
+      {
+       "text": "reported complaints",
+       "meaning": "报道提到的投诉",
+       "note": "reported 在此表示已被报道的。"
+      },
+      {
+       "text": "facing difficulties",
+       "meaning": "遇到困难",
+       "note": "常用于描述计划或安排面临阻碍。"
+      }
+     ]
+    },
+    {
+     "en": "The dispute concerns how much freedom outside reviewers have inside the lab.",
+     "zh": "这场争议涉及外部评审人员在实验室内拥有多少自由。",
+     "tip": "主干是 dispute concerns；听：注意 how much 引出的间接疑问语序。",
+     "focus": [
+      {
+       "text": "outside reviewers",
+       "meaning": "外部评审人员",
+       "note": "reviewers 指负责审查或评估的人。"
+      },
+      {
+       "text": "inside the lab",
+       "meaning": "在实验室内",
+       "note": "inside 表示处于某个空间之中。"
+      }
+     ]
+    },
+    {
+     "en": "Independent evaluation can help examine systems from beyond the company itself.",
+     "zh": "独立评估有助于从公司之外审视系统。",
+     "tip": "主干是 evaluation can help examine；听：注意 can 的弱读。",
+     "focus": [
+      {
+       "text": "Independent evaluation",
+       "meaning": "独立评估",
+       "note": "evaluation 是对质量或表现的评估。"
+      },
+      {
+       "text": "beyond the company itself",
+       "meaning": "在公司本身之外",
+       "note": "beyond 表示超出某个范围。"
+      }
+     ]
+    },
+    {
+     "en": "That makes the pilot important for understanding how outside checks work in practice.",
+     "zh": "因此，这项试点对于了解外部检查在实践中如何运作很重要。",
+     "tip": "主干是 That makes the pilot important；听：重读 important 和 practice。",
+     "focus": [
+      {
+       "text": "outside checks",
+       "meaning": "外部检查",
+       "note": "checks 在此指检查或核查。"
+      },
+      {
+       "text": "work in practice",
+       "meaning": "在实践中运作",
+       "note": "用于讨论方法在真实情境中的效果。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about the complaints and the evaluators' access.",
+     "zh": "请关注有关投诉以及评估员访问权限的更多细节。",
+     "tip": "主干是 Watch for details；听：注意 evaluators' 中所有格的 /z/ 音。",
+     "focus": [
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "常用于提示后续信息。"
+      },
+      {
+       "text": "evaluators' access",
+       "meaning": "评估员的访问权限",
+       "note": "所有格说明权限属于评估员。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is OpenAI's pilot about?",
+     "options": [
+      "Hosting independent evaluators in its lab",
+      "Hiring Apollo Research executives",
+      "Building a new research lab",
+      "Publishing evaluation results"
+     ],
+     "answer": 0,
+     "explainZh": "报道摘要说明，试点项目是在OpenAI实验室接待独立评估员。"
+    },
+    {
+     "q": "What does an Apollo Research executive say OpenAI is doing?",
+     "options": [
+      "Ending the pilot",
+      "Restricting the evaluators",
+      "Moving the lab",
+      "Hiring more reviewers"
+     ],
+     "answer": 1,
+     "explainZh": "标题指出，Apollo Research的一位高管称OpenAI正在限制独立评估员。"
+    }
+   ]
+  },
+  {
+   "id": "1jjniaq",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "publishedAt": "2026-12-04T22:07:35.000Z",
+   "title": "TSMC Adds $100 Billion to Its Arizona Chip Factory",
+   "titleZh": "台积电为亚利桑那州芯片工厂追加投资1000亿美元",
+   "summaryZh": "台积电将再向其位于亚利桑那州的新芯片工厂投入1000亿美元。此举反映出芯片需求旺盛，后续值得关注的是工厂建设进展。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "TSMC plans to invest another $100 billion in its new chip factory in Arizona.",
+     "zh": "台积电计划再向其位于亚利桑那州的新芯片工厂投资1000亿美元。",
+     "tip": "主干是TSMC plans to invest；听：注意another与金额相连。",
+     "focus": [
+      {
+       "text": "plans to invest",
+       "meaning": "计划投资",
+       "note": "常用于介绍投资计划。"
+      },
+      {
+       "text": "chip factory",
+       "meaning": "芯片工厂",
+       "note": "表示生产芯片的工厂。"
+      }
+     ]
+    },
+    {
+     "en": "The company is adding this money to its existing plans for the Arizona site.",
+     "zh": "该公司正把这笔资金追加到亚利桑那州工厂的现有计划中。",
+     "tip": "主干是The company is adding this money；听：this和money之间自然连读。",
+     "focus": [
+      {
+       "text": "adding this money",
+       "meaning": "追加这笔资金",
+       "note": "说明增加投入。"
+      },
+      {
+       "text": "Arizona site",
+       "meaning": "亚利桑那州的厂址",
+       "note": "site在此指工厂所在地。"
+      }
+     ]
+    },
+    {
+     "en": "The new investment is intended for a factory that will make computer chips.",
+     "zh": "这项新增投资将用于一座生产计算机芯片的工厂。",
+     "tip": "主干是The investment is intended；听：注意that引导的定语从句。",
+     "focus": [
+      {
+       "text": "new investment",
+       "meaning": "新增投资",
+       "note": "指新加入的资金投入。"
+      },
+      {
+       "text": "make computer chips",
+       "meaning": "生产计算机芯片",
+       "note": "make在此表示制造。"
+      }
+     ]
+    },
+    {
+     "en": "TSMC is a major chipmaker, and its Arizona project is part of its manufacturing plans.",
+     "zh": "台积电是一家大型芯片制造商，其亚利桑那州项目是制造计划的一部分。",
+     "tip": "主干由and连接两个分句；听：重读major、Arizona和plans。",
+     "focus": [
+      {
+       "text": "major chipmaker",
+       "meaning": "大型芯片制造商",
+       "note": "简洁介绍企业身份。"
+      },
+      {
+       "text": "part of its manufacturing plans",
+       "meaning": "其制造计划的一部分",
+       "note": "用于说明项目归属。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement comes as demand for chips remains strong across many industries.",
+     "zh": "这项宣布发布之际，许多行业对芯片的需求依然强劲。",
+     "tip": "主干是demand remains strong；听：注意comes as后接背景。",
+     "focus": [
+      {
+       "text": "demand for chips",
+       "meaning": "对芯片的需求",
+       "note": "demand for表示对某物的需求。"
+      },
+      {
+       "text": "remains strong",
+       "meaning": "依然强劲",
+       "note": "描述持续保持的状态。"
+      }
+     ]
+    },
+    {
+     "en": "More spending may help TSMC expand chip production in the United States.",
+     "zh": "增加投资可能有助于台积电扩大在美国的芯片生产。",
+     "tip": "主干是spending may help；听：may是弱读词，注意后接动词原形。",
+     "focus": [
+      {
+       "text": "help TSMC expand",
+       "meaning": "帮助台积电扩大",
+       "note": "help后可接动词原形。"
+      },
+      {
+       "text": "chip production",
+       "meaning": "芯片生产",
+       "note": "常见产业表达。"
+      }
+     ]
+    },
+    {
+     "en": "The added investment also highlights how important chips have become to modern technology.",
+     "zh": "这笔追加投资也凸显了芯片对现代技术的重要性。",
+     "tip": "主干是investment highlights；听：重读important和modern technology。",
+     "focus": [
+      {
+       "text": "highlights how important",
+       "meaning": "凸显……有多重要",
+       "note": "how引导程度内容。"
+      },
+      {
+       "text": "modern technology",
+       "meaning": "现代技术",
+       "note": "概括当代科技领域。"
+      }
+     ]
+    },
+    {
+     "en": "The source summary gives no construction schedule or further details about the project.",
+     "zh": "来源摘要没有提供建设时间表或该项目的更多细节。",
+     "tip": "主干是The summary gives no schedule；听：注意no后的并列信息。",
+     "focus": [
+      {
+       "text": "construction schedule",
+       "meaning": "建设时间表",
+       "note": "schedule指计划安排。"
+      },
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "further表示额外的、进一步的。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for updates on how the Arizona factory plans develop and what the investment supports.",
+     "zh": "请关注亚利桑那州工厂计划如何推进，以及这笔投资将支持哪些内容。",
+     "tip": "主干是Watch for updates；听：how和what引导两个关注点。",
+     "focus": [
+      {
+       "text": "Watch for updates",
+       "meaning": "关注后续消息",
+       "note": "常用于新闻结尾提示。"
+      },
+      {
+       "text": "the investment supports",
+       "meaning": "这笔投资所支持的内容",
+       "note": "supports后接受益项目。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How much additional money does TSMC plan to invest?",
+     "options": [
+      "$10 billion",
+      "$50 billion",
+      "$100 billion",
+      "$500 billion"
+     ],
+     "answer": 2,
+     "explainZh": "摘要说明，台积电将再投入1000亿美元。"
+    },
+    {
+     "q": "Where is the new chip factory located?",
+     "options": [
+      "Arizona",
+      "Texas",
+      "California",
+      "New York"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，这座新芯片工厂位于亚利桑那州。"
+    }
+   ]
+  },
+  {
+   "id": "1xnuyfh",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "publishedAt": "2026-12-05T00:14:47.000Z",
+   "title": "OpenAI’s Annualized Revenue Reportedly Nears $50 Billion",
+   "titleZh": "据报道，OpenAI 年化收入接近 500 亿美元",
+   "summaryZh": "据报道，OpenAI 的年化收入徘徊在 500 亿美元左右，但该季度收入没有增长。公司表示，两款新前沿模型存在计费问题，广告收入则可能有所改善。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI’s annualized revenue reportedly hovered around $50 billion.",
+     "zh": "据报道，OpenAI 的年化收入徘徊在 500 亿美元左右。",
+     "tip": "主干是收入徘徊在某个水平；听：reportedly 与 hovered 连读。",
+     "focus": [
+      {
+       "text": "annualized revenue",
+       "meaning": "年化收入",
+       "note": "指按当前收入速度估算的全年收入。"
+      },
+      {
+       "text": "hovered around",
+       "meaning": "徘徊在……左右",
+       "note": "用于描述数值在某个范围附近变化。"
+      }
+     ]
+    },
+    {
+     "en": "The company’s revenue was reportedly stagnant during the quarter.",
+     "zh": "据报道，该公司本季度的收入停滞不前。",
+     "tip": "主干是 revenue was stagnant；听：弱读 during the。",
+     "focus": [
+      {
+       "text": "reportedly stagnant",
+       "meaning": "据报道停滞不前",
+       "note": "reportedly 表示消息来自报道。"
+      },
+      {
+       "text": "during the quarter",
+       "meaning": "在本季度期间",
+       "note": "常用来说明业绩所属的季度。"
+      }
+     ]
+    },
+    {
+     "en": "The report also noted a billing issue involving two new frontier models.",
+     "zh": "报道还提到，两款新的前沿模型涉及一个计费问题。",
+     "tip": "主干是 report noted an issue；听：billing issue 重读名词。",
+     "focus": [
+      {
+       "text": "billing issue",
+       "meaning": "计费问题",
+       "note": "可用于描述收费或账单方面的问题。"
+      },
+      {
+       "text": "frontier models",
+       "meaning": "前沿模型",
+       "note": "指处于技术前沿的模型。"
+      }
+     ]
+    },
+    {
+     "en": "OpenAI said the issue affected its two new models.",
+     "zh": "OpenAI 表示，这个问题影响了它的两款新模型。",
+     "tip": "主干是 OpenAI said；听：said 后留意 that 的省略。",
+     "focus": [
+      {
+       "text": "said the issue affected",
+       "meaning": "表示问题影响了",
+       "note": "said 后可直接接完整陈述。"
+      },
+      {
+       "text": "two new models",
+       "meaning": "两款新模型",
+       "note": "清楚表达涉及的模型数量。"
+      }
+     ]
+    },
+    {
+     "en": "At the same time, advertising revenue may be improving.",
+     "zh": "与此同时，广告收入可能正在改善。",
+     "tip": "主干是 revenue may be improving；听：may be 连读，重读 improving。",
+     "focus": [
+      {
+       "text": "At the same time",
+       "meaning": "与此同时",
+       "note": "用于引出同时发生或相反方向的信息。"
+      },
+      {
+       "text": "may be improving",
+       "meaning": "可能正在改善",
+       "note": "may 表示不确定，be improving 表示趋势。"
+      }
+     ]
+    },
+    {
+     "en": "The update presents a mixed picture of the company’s business.",
+     "zh": "这则消息呈现了该公司业务喜忧参半的局面。",
+     "tip": "主干是 update presents a picture；听：mixed picture 连读。",
+     "focus": [
+      {
+       "text": "a mixed picture",
+       "meaning": "喜忧参半的局面",
+       "note": "用于描述同时存在好坏因素的情况。"
+      },
+      {
+       "text": "the company’s business",
+       "meaning": "该公司的业务",
+       "note": "概括公司的整体经营情况。"
+      }
+     ]
+    },
+    {
+     "en": "Stagnant quarterly revenue contrasts with possible growth in advertising.",
+     "zh": "季度收入停滞，与广告业务可能增长形成对比。",
+     "tip": "主干是 revenue contrasts with growth；听：重读 contrasts 和 growth。",
+     "focus": [
+      {
+       "text": "quarterly revenue",
+       "meaning": "季度收入",
+       "note": "指一个季度内获得的收入。"
+      },
+      {
+       "text": "possible growth",
+       "meaning": "可能的增长",
+       "note": "possible 表示增长尚未确定。"
+      }
+     ]
+    },
+    {
+     "en": "The billing issue may also complicate efforts to assess model performance.",
+     "zh": "计费问题也可能使评估模型表现变得更复杂。",
+     "tip": "主干是 issue may complicate efforts；听：may 弱读，重读 complicate。",
+     "focus": [
+      {
+       "text": "billing issue",
+       "meaning": "计费问题",
+       "note": "此处指公司提到的计费相关问题。"
+      },
+      {
+       "text": "assess model performance",
+       "meaning": "评估模型表现",
+       "note": "assess 常与表现、风险等名词搭配。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further information about revenue trends and the billing issue.",
+     "zh": "接下来可关注收入趋势和计费问题的更多信息。",
+     "tip": "主干是 watch for information；听：watch for 连读，重读 revenue trends。",
+     "focus": [
+      {
+       "text": "Watch for further information",
+       "meaning": "留意更多信息",
+       "note": "常用于提示后续值得关注的消息。"
+      },
+      {
+       "text": "revenue trends",
+       "meaning": "收入趋势",
+       "note": "指收入随时间变化的方向。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What was reportedly true of OpenAI’s revenue during the quarter?",
+     "options": [
+      "It was stagnant.",
+      "It doubled.",
+      "It fell to zero.",
+      "It was not reported."
+     ],
+     "answer": 0,
+     "explainZh": "摘要称，该季度收入据报道停滞不前。"
+    },
+    {
+     "q": "What may be improving, according to the summary?",
+     "options": [
+      "Revenue from advertising",
+      "Billing for all models",
+      "Quarterly revenue",
+      "Model performance"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，广告收入可能正在改善。"
+    }
+   ]
+  },
+  {
+   "id": "1x0cipp",
+   "category": "ai",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "publishedAt": "2026-12-04T15:30:06.000Z",
+   "title": "Hugging Face Introduces Ash, a Physical AI Model for Edge Devices",
+   "titleZh": "Hugging Face推出面向边缘设备的Physical AI模型Ash",
+   "summaryZh": "Hugging Face推出了名为Ash的Physical AI模型，并称其为领先模型，专为边缘设备打造。标题没有提供更多技术细节，因此后续值得关注的是模型的功能与实际应用。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Hugging Face has introduced Ash, a model designed for Physical AI at the edge.",
+     "zh": "Hugging Face推出了Ash，这是一个为边缘端Physical AI设计的模型。",
+     "tip": "主干：Hugging Face has introduced Ash；听：has introduced中的词间连读。",
+     "focus": [
+      {
+       "text": "designed for",
+       "meaning": "为……设计",
+       "note": "常用于说明产品的用途。"
+      },
+      {
+       "text": "at the edge",
+       "meaning": "在边缘端",
+       "note": "指靠近设备或数据来源的一端。"
+      }
+     ]
+    },
+    {
+     "en": "The headline describes Ash as a leading Physical AI model.",
+     "zh": "标题将Ash描述为一款领先的Physical AI模型。",
+     "tip": "主干：The headline describes Ash；听：重读leading和model。",
+     "focus": [
+      {
+       "text": "describes Ash as",
+       "meaning": "将Ash描述为",
+       "note": "describe A as B表示把A说成B。"
+      }
+     ]
+    },
+    {
+     "en": "Hugging Face is the organization associated with the announcement.",
+     "zh": "这项发布消息与Hugging Face有关。",
+     "tip": "主干：Hugging Face is the organization；听：注意associated with的弱读。",
+     "focus": [
+      {
+       "text": "associated with",
+       "meaning": "与……有关",
+       "note": "常用于说明关联关系。"
+      },
+      {
+       "text": "the announcement",
+       "meaning": "这项发布消息",
+       "note": "指被宣布或发布的内容。"
+      }
+     ]
+    },
+    {
+     "en": "The available summary gives no further details about Ash's design or capabilities.",
+     "zh": "现有摘要没有提供关于Ash设计或能力的更多细节。",
+     "tip": "主干：The summary gives no details；听：注意no进一步强调否定。",
+     "focus": [
+      {
+       "text": "available summary",
+       "meaning": "现有摘要",
+       "note": "available表示目前可获得的。"
+      },
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "常用于说明额外信息。"
+      }
+     ]
+    },
+    {
+     "en": "Its stated focus is Physical AI, a field linking artificial intelligence with physical systems.",
+     "zh": "其声明的重点是Physical AI，这一领域将人工智能与物理系统联系起来。",
+     "tip": "主干：Its focus is Physical AI；听：逗号后是补充说明。",
+     "focus": [
+      {
+       "text": "stated focus",
+       "meaning": "声明的重点",
+       "note": "stated表示明确说明的。"
+      },
+      {
+       "text": "physical systems",
+       "meaning": "物理系统",
+       "note": "指在现实世界中运行或发挥作用的系统。"
+      }
+     ]
+    },
+    {
+     "en": "The phrase “at the edge” points to computing close to devices or data sources.",
+     "zh": "“边缘端”这一说法指靠近设备或数据源的计算。",
+     "tip": "主干：The phrase points to computing；听：注意close to中的连读。",
+     "focus": [
+      {
+       "text": "points to",
+       "meaning": "指向；表示",
+       "note": "用于解释某个说法暗示什么。"
+      },
+      {
+       "text": "close to devices",
+       "meaning": "靠近设备",
+       "note": "close to表示距离或位置接近。"
+      }
+     ]
+    },
+    {
+     "en": "This focus matters because edge computing can bring processing closer to where information is produced.",
+     "zh": "这一重点很重要，因为边缘计算可以让处理过程更接近信息产生的地方。",
+     "tip": "主干：This focus matters；听：because引出原因，重读closer。",
+     "focus": [
+      {
+       "text": "This focus matters",
+       "meaning": "这一重点很重要",
+       "note": "用于引出重要性。"
+      },
+      {
+       "text": "information is produced",
+       "meaning": "信息被产生",
+       "note": "被动语态，强调信息本身。"
+      }
+     ]
+    },
+    {
+     "en": "The headline alone does not explain how Ash works or what tasks it can handle.",
+     "zh": "仅凭标题无法说明Ash如何工作，也无法说明它能处理哪些任务。",
+     "tip": "主干：The headline does not explain；听：注意does not的弱读。",
+     "focus": [
+      {
+       "text": "does not explain",
+       "meaning": "没有说明",
+       "note": "用于指出信息尚未提供。"
+      },
+      {
+       "text": "tasks it can handle",
+       "meaning": "它能处理的任务",
+       "note": "handle在此表示处理或完成。"
+      }
+     ]
+    },
+    {
+     "en": "Readers can watch for more information about Ash's features and possible uses.",
+     "zh": "读者可以关注有关Ash功能和潜在用途的更多信息。",
+     "tip": "主干：Readers can watch；听：watch for表示留意，注意features的重音。",
+     "focus": [
+      {
+       "text": "watch for",
+       "meaning": "留意；关注",
+       "note": "常用于提醒听众关注后续消息。"
+      },
+      {
+       "text": "possible uses",
+       "meaning": "潜在用途",
+       "note": "possible表示可能存在的。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the headline say Ash was built for?",
+     "options": [
+      "Physical AI at the edge",
+      "Online language lessons",
+      "Cloud storage systems",
+      "Mobile games"
+     ],
+     "answer": 0,
+     "explainZh": "标题称Ash是为边缘端Physical AI打造的模型。"
+    },
+    {
+     "q": "What detail does the available summary provide about Ash's capabilities?",
+     "options": [
+      "It lists several specific tasks.",
+      "It gives no further capability details.",
+      "It compares Ash with other models.",
+      "It explains how Ash was trained."
+     ],
+     "answer": 1,
+     "explainZh": "摘要没有提供Ash设计或能力方面的更多细节。"
+    }
+   ]
+  },
+  {
+   "id": "10nvfdj",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "publishedAt": "2026-12-05T20:22:40.000Z",
+   "title": "OpenAI and Anthropic Say Cryptography Flaws Pose No Immediate Threat",
+   "titleZh": "OpenAI和Anthropic称密码学漏洞目前不会构成立即威胁",
+   "summaryZh": "OpenAI和Anthropic发布联合声明，讨论近期一项引发联邦安全机构警觉的研究。两家公司表示，新发现的密码学漏洞目前并非迫在眉睫的威胁。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and Anthropic say newly found cryptography vulnerabilities are not an immediate threat.",
+     "zh": "OpenAI和Anthropic表示，新发现的密码学漏洞目前不会构成立即威胁。",
+     "tip": "主干：两家公司 say 漏洞不是即时威胁；听：重读 immediate threat。",
+     "focus": [
+      {
+       "text": "newly found",
+       "meaning": "新发现的",
+       "note": "常用于描述近期发现的问题。"
+      },
+      {
+       "text": "an immediate threat",
+       "meaning": "迫在眉睫的威胁",
+       "note": "表示危险可能马上发生。"
+      }
+     ]
+    },
+    {
+     "en": "The two artificial intelligence companies released a joint statement about the research.",
+     "zh": "这两家人工智能公司发布了一份关于该研究的联合声明。",
+     "tip": "主干：The companies released a statement；听：about 常弱读。",
+     "focus": [
+      {
+       "text": "artificial intelligence companies",
+       "meaning": "人工智能公司",
+       "note": "可简称为 AI companies。"
+      },
+      {
+       "text": "a joint statement",
+       "meaning": "一份联合声明",
+       "note": "joint 表示由多方共同发布。"
+      }
+     ]
+    },
+    {
+     "en": "The recent research apparently raised concerns among federal security agencies.",
+     "zh": "近期的研究显然引起了联邦安全机构的担忧。",
+     "tip": "主干：research raised concerns；听：重读 raised concerns。",
+     "focus": [
+      {
+       "text": "recent research",
+       "meaning": "近期研究",
+       "note": "recent 修饰 research。"
+      },
+      {
+       "text": "raised concerns",
+       "meaning": "引起担忧",
+       "note": "常用于描述某事带来忧虑。"
+      }
+     ]
+    },
+    {
+     "en": "The statement discussed vulnerabilities in cryptography, the methods used to protect information.",
+     "zh": "声明讨论了密码学中的漏洞；密码学是用于保护信息的方法。",
+     "tip": "主干：The statement discussed vulnerabilities；听：逗号后是补充解释。",
+     "focus": [
+      {
+       "text": "vulnerabilities in cryptography",
+       "meaning": "密码学中的漏洞",
+       "note": "in 表示漏洞所在的领域。"
+      },
+      {
+       "text": "protect information",
+       "meaning": "保护信息",
+       "note": "简洁常见的动词搭配。"
+      }
+     ]
+    },
+    {
+     "en": "The research apparently set off alarms at federal security agencies.",
+     "zh": "这项研究显然在联邦安全机构中引起了警觉。",
+     "tip": "主干：research set off alarms；听：set off 连读自然。",
+     "focus": [
+      {
+       "text": "set off alarms",
+       "meaning": "引起警觉",
+       "note": "比喻引发警惕或担忧。"
+      },
+      {
+       "text": "federal security agencies",
+       "meaning": "联邦安全机构",
+       "note": "说明关注此事的机构。"
+      }
+     ]
+    },
+    {
+     "en": "Still, OpenAI and Anthropic said the vulnerabilities do not pose an immediate threat.",
+     "zh": "不过，OpenAI和Anthropic表示，这些漏洞并不会构成立即威胁。",
+     "tip": "主干：两家公司 said 漏洞不构成威胁；听：重读 Still 和 threat。",
+     "focus": [
+      {
+       "text": "do not pose",
+       "meaning": "不会构成",
+       "note": "pose a threat 是常见搭配。"
+      },
+      {
+       "text": "an immediate threat",
+       "meaning": "即时威胁",
+       "note": "immediate 强调迫在眼前。"
+      }
+     ]
+    },
+    {
+     "en": "Their statement connects the technical findings with concerns about security.",
+     "zh": "他们的声明把技术发现与安全方面的担忧联系起来。",
+     "tip": "主干：statement connects A with B；听：connects 与 the 连读。",
+     "focus": [
+      {
+       "text": "technical findings",
+       "meaning": "技术发现",
+       "note": "findings 指研究得出的发现。"
+      },
+      {
+       "text": "concerns about security",
+       "meaning": "对安全的担忧",
+       "note": "about 引出担忧涉及的方面。"
+      }
+     ]
+    },
+    {
+     "en": "The issue matters because cryptography helps keep information secure.",
+     "zh": "这一问题很重要，因为密码学有助于保障信息安全。",
+     "tip": "主干：The issue matters because...；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "the issue matters",
+       "meaning": "这一问题很重要",
+       "note": "用于引出事件的重要性。"
+      },
+      {
+       "text": "keep information secure",
+       "meaning": "保障信息安全",
+       "note": "keep 加宾语和形容词表示保持某种状态。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about the research and any updates from the companies.",
+     "zh": "接下来应关注研究的更多细节，以及两家公司是否发布更新。",
+     "tip": "主干：Watch for details and updates；听：further 与 details 重读。",
+     "focus": [
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "further 表示额外或进一步的。"
+      },
+      {
+       "text": "updates from the companies",
+       "meaning": "公司发布的更新",
+       "note": "from 表示信息来源。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did OpenAI and Anthropic release?",
+     "options": [
+      "A joint statement",
+      "A new security agency",
+      "A cryptography textbook",
+      "A research schedule"
+     ],
+     "answer": 0,
+     "explainZh": "文中说，两家公司发布了一份关于近期研究的联合声明。"
+    },
+    {
+     "q": "How did the companies describe the vulnerabilities?",
+     "options": [
+      "They pose an immediate threat.",
+      "They are not an immediate threat.",
+      "They have already harmed users.",
+      "They were created by federal agencies."
+     ],
+     "answer": 1,
+     "explainZh": "两家公司称，新发现的漏洞目前并非迫在眉睫的威胁。"
+    }
+   ]
+  },
+  {
+   "id": "10ion15",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+   "publishedAt": "2026-12-04T11:40:42.000Z",
+   "title": "Senators Seek Nvidia Board Subpoenas as Iran War Risks Expansion",
+   "titleZh": "参议员要求传唤英伟达董事会成员，伊朗战争面临扩大风险",
+   "summaryZh": "参议员对英伟达首席执行官黄仁勋的证词不满意，决定加强调查公司知情情况。叙利亚军官遇难后，伊朗战争可能扩大，相关局势值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "U.S. senators are calling for subpoenas of Nvidia's board as they step up their investigation.",
+     "zh": "美国参议员要求传唤英伟达董事会成员，同时加大调查力度。",
+     "tip": "主干是 senators are calling；听：注意 calling for 的连读。",
+     "focus": [
+      {
+       "text": "calling for subpoenas",
+       "meaning": "要求发出传票",
+       "note": "call for 表示要求或呼吁。"
+      },
+      {
+       "text": "step up their investigation",
+       "meaning": "加强调查",
+       "note": "step up 表示加大力度。"
+      }
+     ]
+    },
+    {
+     "en": "The move follows testimony by Nvidia CEO Jensen Huang that left the senators unsatisfied.",
+     "zh": "此举发生在英伟达首席执行官黄仁勋作证之后，他的证词未能让参议员满意。",
+     "tip": "主干是 The move follows testimony；听：注意 follows 与 testimony 的重音。",
+     "focus": [
+      {
+       "text": "follows testimony",
+       "meaning": "在证词之后发生",
+       "note": "follow 在此表示接着发生。"
+      },
+      {
+       "text": "left the senators unsatisfied",
+       "meaning": "令参议员不满意",
+       "note": "leave someone + 形容词，表示使某人处于某种状态。"
+      }
+     ]
+    },
+    {
+     "en": "They want to learn what the company knew, though the details of their questions are not given.",
+     "zh": "他们希望了解公司当时知道什么，不过相关提问的具体内容并未公布。",
+     "tip": "主干是 They want to learn；听：what 引导的部分说明想了解的内容。",
+     "focus": [
+      {
+       "text": "what the company knew",
+       "meaning": "公司知道什么",
+       "note": "what 引导名词性从句，作 learn 的宾语。"
+      },
+      {
+       "text": "the details of their questions",
+       "meaning": "他们提问的细节",
+       "note": "details of 表示某事物的具体内容。"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia is at the center of the inquiry, with its board now facing possible subpoenas.",
+     "zh": "英伟达是此次调查的核心，其董事会现在可能面临传票。",
+     "tip": "主干是 Nvidia is at the center；听：注意 facing possible subpoenas 的重音。",
+     "focus": [
+      {
+       "text": "at the center of the inquiry",
+       "meaning": "处于调查的核心",
+       "note": "常用于说明事件中的关键对象。"
+      },
+      {
+       "text": "facing possible subpoenas",
+       "meaning": "可能面临传票",
+       "note": "face 在此表示面临某种情况。"
+      }
+     ]
+    },
+    {
+     "en": "The senators' next steps will show how far they plan to take the investigation.",
+     "zh": "参议员接下来的行动将显示，他们打算把调查推进到什么程度。",
+     "tip": "主干是 next steps will show；听：how far 后接计划的范围。",
+     "focus": [
+      {
+       "text": "next steps",
+       "meaning": "下一步行动",
+       "note": "常用于谈论后续安排。"
+      },
+      {
+       "text": "take the investigation",
+       "meaning": "推进调查",
+       "note": "take something 表示推动事情向前发展。"
+      }
+     ]
+    },
+    {
+     "en": "Separately, the Iran war could expand after Syrian officers were killed in recent strikes.",
+     "zh": "另一方面，叙利亚军官在近期袭击中遇难后，伊朗战争可能扩大。",
+     "tip": "主干是 the Iran war could expand；听：注意 after 引出的时间背景。",
+     "focus": [
+      {
+       "text": "could expand",
+       "meaning": "可能扩大",
+       "note": "could 表示可能性，不代表已经发生。"
+      },
+      {
+       "text": "in recent strikes",
+       "meaning": "在近期袭击中",
+       "note": "recent 表示最近发生的。"
+      }
+     ]
+    },
+    {
+     "en": "The reported deaths have raised concern about a wider conflict in the region.",
+     "zh": "据报道的军官遇难事件，引发了人们对地区冲突扩大的担忧。",
+     "tip": "主干是 deaths have raised concern；听：注意 have raised 的连读。",
+     "focus": [
+      {
+       "text": "raised concern",
+       "meaning": "引发担忧",
+       "note": "常用于描述事件造成的忧虑。"
+      },
+      {
+       "text": "a wider conflict",
+       "meaning": "范围更广的冲突",
+       "note": "wider 表示规模或影响范围更大。"
+      }
+     ]
+    },
+    {
+     "en": "The two developments involve different issues, but both could bring wider consequences.",
+     "zh": "这两项进展涉及不同问题，但都可能带来更广泛的后果。",
+     "tip": "主干是 both could bring consequences；听：but 后通常有轻微停顿。",
+     "focus": [
+      {
+       "text": "different issues",
+       "meaning": "不同的问题",
+       "note": "用于区分两件事的性质。"
+      },
+      {
+       "text": "wider consequences",
+       "meaning": "更广泛的后果",
+       "note": "consequences 指事情产生的影响或结果。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further steps in the Senate inquiry and any signs that the war is expanding.",
+     "zh": "请关注参议院调查的后续行动，以及战争是否出现扩大的迹象。",
+     "tip": "主干是 Watch for；听：注意 any signs that 后面的具体内容。",
+     "focus": [
+      {
+       "text": "further steps",
+       "meaning": "进一步行动",
+       "note": "用于表示后续进展。"
+      },
+      {
+       "text": "signs that the war is expanding",
+       "meaning": "战争正在扩大的迹象",
+       "note": "signs that 引出迹象所表明的内容。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why are senators seeking subpoenas of Nvidia's board?",
+     "options": [
+      "They were unsatisfied with CEO Jensen Huang's testimony.",
+      "The company announced a new board.",
+      "Syrian officers asked them to investigate.",
+      "Nvidia requested a Senate hearing."
+     ],
+     "answer": 0,
+     "explainZh": "报道说，参议员对黄仁勋的证词不满意，因此决定加强调查。"
+    },
+    {
+     "q": "What could happen after Syrian officers were killed?",
+     "options": [
+      "The Nvidia investigation could end.",
+      "The Iran war could expand.",
+      "The Senate could cancel its hearings.",
+      "The company could change its board."
+     ],
+     "answer": 1,
+     "explainZh": "摘要指出，叙利亚军官遇难后，伊朗战争可能扩大。"
+    }
+   ]
+  },
+  {
+   "id": "1nxprm5",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-05T19:04:15.000Z",
+   "title": "Pilot Rescued After US Fighter Jet Downed in Strait of Hormuz",
+   "titleZh": "美军战机在霍尔木兹海峡坠落后，飞行员获救",
+   "summaryZh": "一架美国战斗机在霍尔木兹海峡坠落，飞行员获救。特朗普称飞行员状态良好，但飞机究竟发生了什么仍不清楚。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A pilot has been rescued after a US fighter jet was downed in the Strait of Hormuz.",
+     "zh": "一架美国战斗机在霍尔木兹海峡被击落后，一名飞行员获救。",
+     "tip": "主干：A pilot has been rescued；听：注意 has been 的连读。",
+     "focus": [
+      {
+       "text": "has been rescued",
+       "meaning": "已经获救",
+       "note": "现在完成时的被动结构，强调结果。"
+      },
+      {
+       "text": "was downed",
+       "meaning": "被击落",
+       "note": "常用于描述飞机被击落。"
+      }
+     ]
+    },
+    {
+     "en": "The incident involved a US military aircraft and its pilot.",
+     "zh": "这起事件涉及一架美国军用飞机及其飞行员。",
+     "tip": "主干：The incident involved...；听：重读 US military aircraft。",
+     "focus": [
+      {
+       "text": "The incident involved",
+       "meaning": "这起事件涉及",
+       "note": "简洁地引出事件相关方。"
+      },
+      {
+       "text": "military aircraft",
+       "meaning": "军用飞机",
+       "note": "用于指军事用途的飞机。"
+      }
+     ]
+    },
+    {
+     "en": "Donald Trump said the pilot is in great shape.",
+     "zh": "唐纳德·特朗普表示，这名飞行员状态很好。",
+     "tip": "主干：Donald Trump said...；听：注意 said 后面的内容。",
+     "focus": [
+      {
+       "text": "is in great shape",
+       "meaning": "状态很好",
+       "note": "常用来描述身体状况良好。"
+      }
+     ]
+    },
+    {
+     "en": "His remarks offered reassurance about the pilot's condition after the rescue.",
+     "zh": "他的话让人对飞行员获救后的状况稍感安心。",
+     "tip": "主干：His remarks offered reassurance；听：注意 condition 的重音。",
+     "focus": [
+      {
+       "text": "offered reassurance",
+       "meaning": "让人感到安心",
+       "note": "表示提供安慰或使人放心。"
+      },
+      {
+       "text": "after the rescue",
+       "meaning": "获救之后",
+       "note": "用来说明事情发生的时间。"
+      }
+     ]
+    },
+    {
+     "en": "However, Trump said nobody knows exactly what happened to the plane.",
+     "zh": "不过，特朗普表示，没人确切知道飞机发生了什么。",
+     "tip": "主干：Trump said nobody knows...；听：注意 exactly 的重音。",
+     "focus": [
+      {
+       "text": "nobody knows exactly",
+       "meaning": "没人确切知道",
+       "note": "强调目前缺少确定的信息。"
+      },
+      {
+       "text": "what happened to the plane",
+       "meaning": "飞机发生了什么",
+       "note": "间接疑问句，语序为陈述语序。"
+      }
+     ]
+    },
+    {
+     "en": "The cause of the aircraft's loss has not been established in the available information.",
+     "zh": "现有信息尚未确认飞机坠落的原因。",
+     "tip": "主干：The cause has not been established；听：注意 has not 的弱读。",
+     "focus": [
+      {
+       "text": "has not been established",
+       "meaning": "尚未得到确认",
+       "note": "现在完成时被动结构，表示结果仍未确定。"
+      },
+      {
+       "text": "available information",
+       "meaning": "现有信息",
+       "note": "指目前能够获得的信息。"
+      }
+     ]
+    },
+    {
+     "en": "The Strait of Hormuz is a strategically important waterway in the Middle East.",
+     "zh": "霍尔木兹海峡是中东一条具有重要战略意义的水道。",
+     "tip": "主干：The Strait of Hormuz is...；听：注意 strategically 的重音。",
+     "focus": [
+      {
+       "text": "strategically important",
+       "meaning": "具有重要战略意义",
+       "note": "用于说明某地或事物的战略价值。"
+      },
+      {
+       "text": "waterway in the Middle East",
+       "meaning": "中东的水道",
+       "note": "描述地理位置和水域类型。"
+      }
+     ]
+    },
+    {
+     "en": "The rescue matters because it brought the pilot to safety, while questions about the aircraft remain.",
+     "zh": "这次救援很重要，因为飞行员已脱离危险，但飞机相关问题仍未解答。",
+     "tip": "主干：The rescue matters because...；听：注意 while 表示转折。",
+     "focus": [
+      {
+       "text": "brought the pilot to safety",
+       "meaning": "使飞行员脱离危险",
+       "note": "常用于描述救援成功。"
+      },
+      {
+       "text": "questions about the aircraft remain",
+       "meaning": "飞机相关问题仍未解答",
+       "note": "说明尚有疑问没有解决。"
+      }
+     ]
+    },
+    {
+     "en": "The next key point is whether further details explain what happened to the plane.",
+     "zh": "接下来关键是，是否会有更多细节解释飞机究竟发生了什么。",
+     "tip": "主干：The next key point is whether...；听：注意 whether 引导的从句。",
+     "focus": [
+      {
+       "text": "The next key point",
+       "meaning": "接下来的关键",
+       "note": "适合用于新闻报道的后续关注点。"
+      },
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "表示之后可能公布的补充信息。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Donald Trump say about the pilot?",
+     "options": [
+      "The pilot is in great shape.",
+      "The pilot has left the region.",
+      "The pilot explained what happened.",
+      "The pilot is still missing."
+     ],
+     "answer": 0,
+     "explainZh": "特朗普表示，飞行员状态很好。"
+    },
+    {
+     "q": "What remains unclear according to Trump?",
+     "options": [
+      "Where the Strait of Hormuz is.",
+      "Who rescued the pilot.",
+      "Exactly what happened to the plane.",
+      "Whether the pilot is safe."
+     ],
+     "answer": 2,
+     "explainZh": "特朗普表示，没人确切知道飞机发生了什么。"
+    }
+   ]
+  },
+  {
+   "id": "sczv7o",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+   "publishedAt": "2026-12-04T14:14:50.000Z",
+   "title": "Venezuelan Opposition Figure Edmundo González Returns from Exile",
+   "titleZh": "委内瑞拉反对派人物埃德蒙多·冈萨雷斯结束流亡回国",
+   "summaryZh": "埃德蒙多·冈萨雷斯在西班牙流亡两年多后返回委内瑞拉；他被广泛认为赢得了2024年总统选举。此前，他为躲避逮捕而离开，马杜罗政府当时正镇压要求其承认败选并下台的抗议活动。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Edmundo González has returned to Venezuela after more than two years in exile.",
+     "zh": "埃德蒙多·冈萨雷斯结束两年多的流亡，回到了委内瑞拉。",
+     "tip": "主干：González has returned；听：注意 has returned 的连读。",
+     "focus": [
+      {
+       "text": "returned to Venezuela",
+       "meaning": "返回委内瑞拉",
+       "note": "常用来表达回到某个国家或地点。"
+      },
+      {
+       "text": "more than two years",
+       "meaning": "两年多",
+       "note": "more than 表示“超过”。"
+      }
+     ]
+    },
+    {
+     "en": "The opposition figure had been living in Spain after fleeing his home country.",
+     "zh": "这位反对派人物逃离祖国后一直住在西班牙。",
+     "tip": "主干：The figure had been living；听：注意 had been 的弱读。",
+     "focus": [
+      {
+       "text": "opposition figure",
+       "meaning": "反对派人物",
+       "note": "新闻中描述反对派的重要人物。"
+      },
+      {
+       "text": "fleeing his home country",
+       "meaning": "逃离自己的祖国",
+       "note": "flee 常用于逃离危险或迫害。"
+      }
+     ]
+    },
+    {
+     "en": "González is widely believed to have won Venezuela’s 2024 presidential election.",
+     "zh": "人们普遍认为，冈萨雷斯赢得了委内瑞拉2024年总统选举。",
+     "tip": "主干：González is believed；听：注意 widely believed 的重音。",
+     "focus": [
+      {
+       "text": "widely believed",
+       "meaning": "被广泛认为",
+       "note": "用于描述普遍存在的看法。"
+      },
+      {
+       "text": "presidential election",
+       "meaning": "总统选举",
+       "note": "指选举国家总统的投票。"
+      }
+     ]
+    },
+    {
+     "en": "The summary describes that election as stolen, with Nicolás Maduro declared the winner.",
+     "zh": "摘要称那次选举遭到窃取，而尼古拉斯·马杜罗被宣布为胜选者。",
+     "tip": "主干：The summary describes；听：注意 stolen 与 winner 的对比重音。",
+     "focus": [
+      {
+       "text": "describes that election as stolen",
+       "meaning": "称那次选举遭到窃取",
+       "note": "describe A as B 表示“称A为B”。"
+      },
+      {
+       "text": "declared the winner",
+       "meaning": "被宣布为胜选者",
+       "note": "declare 常用于正式宣布结果。"
+      }
+     ]
+    },
+    {
+     "en": "The former diplomat left Venezuela in September 2024 to avoid arrest.",
+     "zh": "这位前外交官于2024年9月离开委内瑞拉，以避免被捕。",
+     "tip": "主干：The diplomat left；听：注意 to avoid 表示目的。",
+     "focus": [
+      {
+       "text": "former diplomat",
+       "meaning": "前外交官",
+       "note": "former 表示曾任某职务。"
+      },
+      {
+       "text": "avoid arrest",
+       "meaning": "避免被捕",
+       "note": "avoid 后接名词或动名词。"
+      }
+     ]
+    },
+    {
+     "en": "Maduro’s government had launched a severe crackdown as protests spread across the country.",
+     "zh": "抗议活动在全国蔓延之际，马杜罗政府已发起严厉镇压。",
+     "tip": "主干：the government had launched；听：注意 had launched 的辅音衔接。",
+     "focus": [
+      {
+       "text": "severe crackdown",
+       "meaning": "严厉镇压",
+       "note": "crackdown 指政府严厉打击或镇压。"
+      },
+      {
+       "text": "protests spread",
+       "meaning": "抗议活动蔓延",
+       "note": "spread 描述事件扩展到更多地方。"
+      }
+     ]
+    },
+    {
+     "en": "Protesters demanded that Maduro accept defeat and step down.",
+     "zh": "抗议者要求马杜罗承认败选并下台。",
+     "tip": "主干：Protesters demanded；听：注意 accept defeat 和 step down 的重音。",
+     "focus": [
+      {
+       "text": "accept defeat",
+       "meaning": "承认败选",
+       "note": "指接受自己在竞选中落败。"
+      },
+      {
+       "text": "step down",
+       "meaning": "下台",
+       "note": "常用于政治人物辞去职务。"
+      }
+     ]
+    },
+    {
+     "en": "González’s return brings the election dispute back into focus in Venezuela.",
+     "zh": "冈萨雷斯回国使委内瑞拉的选举争议再次成为焦点。",
+     "tip": "主干：González’s return brings；听：注意 brings the 连读。",
+     "focus": [
+      {
+       "text": "election dispute",
+       "meaning": "选举争议",
+       "note": "指围绕选举结果产生的分歧。"
+      }
+     ]
+    },
+    {
+     "en": "The next question is what his return will mean for the country’s political situation.",
+     "zh": "接下来的问题是，他的回国将对该国政治局势意味着什么。",
+     "tip": "主干：The next question is；听：注意 what 引导的从句。",
+     "focus": [
+      {
+       "text": "The next question",
+       "meaning": "接下来的问题",
+       "note": "新闻常用表达，引出后续关注点。"
+      },
+      {
+       "text": "political situation",
+       "meaning": "政治局势",
+       "note": "概括一个国家当前的政治形势。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where had González been living before returning to Venezuela?",
+     "options": [
+      "Spain",
+      "Brazil",
+      "Colombia",
+      "The United States"
+     ],
+     "answer": 0,
+     "explainZh": "材料指出，冈萨雷斯此前在西班牙流亡。"
+    },
+    {
+     "q": "Why did González leave Venezuela in September 2024?",
+     "options": [
+      "To avoid arrest",
+      "To take a diplomatic post",
+      "To attend an election",
+      "To escape a natural disaster"
+     ],
+     "answer": 0,
+     "explainZh": "材料称他离开委内瑞拉是为了避免被捕。"
+    }
+   ]
+  },
+  {
+   "id": "12qfclk",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-05T18:55:01.000Z",
+   "title": "Hezbollah Says It Is Launching a Political Movement",
+   "titleZh": "真主党称将发起政治运动",
+   "summaryZh": "真主党表示将发起一场政治运动，此前其支持者连续数日举行抗议活动。此举加剧了黎巴嫩的政治紧张局势，值得关注后续发展。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Hezbollah says it is launching a political movement to defend its existence.",
+     "zh": "真主党表示，将发起一场政治运动来捍卫自身的存在。",
+     "tip": "主干：Hezbollah says it is launching；听：注意 launching 后的连读。",
+     "focus": [
+      {
+       "text": "launching a political movement",
+       "meaning": "发起一场政治运动",
+       "note": "launch 常用于表示发起新活动或计划。"
+      },
+      {
+       "text": "defend its existence",
+       "meaning": "捍卫其存在",
+       "note": "defend 后接名词，表示保护或维护。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement comes after days of protests by Hezbollah supporters.",
+     "zh": "这一宣布是在真主党支持者连续数日抗议之后作出的。",
+     "tip": "主干：The announcement comes after protests；听：重读 days 和 protests。",
+     "focus": [
+      {
+       "text": "comes after days of protests",
+       "meaning": "发生在数日抗议之后",
+       "note": "用于交代事件发生的背景或先后顺序。"
+      },
+      {
+       "text": "Hezbollah supporters",
+       "meaning": "真主党支持者",
+       "note": "名词前置作修饰语，说明支持者属于谁。"
+      }
+     ]
+    },
+    {
+     "en": "The protests have marked a significant escalation in political tensions in Lebanon.",
+     "zh": "这些抗议标志着黎巴嫩政治紧张局势显著升级。",
+     "tip": "主干：The protests have marked an escalation；听：注意 have marked 的弱读。",
+     "focus": [
+      {
+       "text": "a significant escalation",
+       "meaning": "显著升级",
+       "note": "常用于描述局势或冲突加剧。"
+      },
+      {
+       "text": "political tensions in Lebanon",
+       "meaning": "黎巴嫩的政治紧张局势",
+       "note": "tensions 常用复数，表示紧张局势。"
+      }
+     ]
+    },
+    {
+     "en": "The movement is presented as a way to defend Hezbollah's existence.",
+     "zh": "这场运动被表述为捍卫真主党存在的一种方式。",
+     "tip": "主干：The movement is presented as a way；听：注意被动结构 is presented。",
+     "focus": [
+      {
+       "text": "presented as a way",
+       "meaning": "被表述为一种方式",
+       "note": "present A as B 表示把A描述为B。"
+      },
+      {
+       "text": "defend Hezbollah's existence",
+       "meaning": "捍卫真主党的存在",
+       "note": "所有格 Hezbollah's 修饰 existence。"
+      }
+     ]
+    },
+    {
+     "en": "The reported protests involved supporters of Hezbollah in Lebanon.",
+     "zh": "据报道，这些抗议活动涉及黎巴嫩的真主党支持者。",
+     "tip": "主干：The protests involved supporters；听：注意 involved 的词尾音。",
+     "focus": [
+      {
+       "text": "involved supporters",
+       "meaning": "涉及支持者",
+       "note": "involve 可表示某人参与或涉及某事。"
+      },
+      {
+       "text": "supporters of Hezbollah",
+       "meaning": "真主党的支持者",
+       "note": "of 短语说明支持者支持谁。"
+      }
+     ]
+    },
+    {
+     "en": "Political tensions are now a central part of the story.",
+     "zh": "政治紧张局势如今已成为这则新闻的核心部分。",
+     "tip": "主干：Political tensions are a central part；听：注意 are 的弱读。",
+     "focus": [
+      {
+       "text": "a central part",
+       "meaning": "核心部分",
+       "note": "用于强调某事的重要性。"
+      },
+      {
+       "text": "of the story",
+       "meaning": "这则新闻的一部分",
+       "note": "这里的 story 指报道的事件。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement follows public demonstrations by the group's supporters.",
+     "zh": "这一宣布发生在该组织支持者公开示威之后。",
+     "tip": "主干：The announcement follows demonstrations；听：注意 follows 的重音。",
+     "focus": [
+      {
+       "text": "follows public demonstrations",
+       "meaning": "发生在公开示威之后",
+       "note": "follow 可表示时间上紧随其后。"
+      },
+      {
+       "text": "the group's supporters",
+       "meaning": "该组织的支持者",
+       "note": "所有格表示支持者与组织的关系。"
+      }
+     ]
+    },
+    {
+     "en": "The next development to watch is how Lebanon's political tensions evolve.",
+     "zh": "接下来值得关注的是黎巴嫩的政治紧张局势将如何演变。",
+     "tip": "主干：The next development is how tensions evolve；听：注意 how 后的重读。",
+     "focus": [
+      {
+       "text": "The next development to watch",
+       "meaning": "接下来值得关注的发展",
+       "note": "新闻报道常用来引出后续观察重点。"
+      },
+      {
+       "text": "political tensions evolve",
+       "meaning": "政治紧张局势演变",
+       "note": "evolve 表示逐渐变化或发展。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Hezbollah say it is launching?",
+     "options": [
+      "A political movement",
+      "A new protest",
+      "A public election",
+      "A peace agreement"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，真主党表示将发起一场政治运动。"
+    },
+    {
+     "q": "What happened before the announcement?",
+     "options": [
+      "Days of protests by Hezbollah supporters",
+      "A change in Lebanon's government",
+      "A public vote",
+      "A peace agreement"
+     ],
+     "answer": 0,
+     "explainZh": "宣布之前，真主党支持者已经连续数日举行抗议。"
+    }
+   ]
+  }
+ ]
+}
