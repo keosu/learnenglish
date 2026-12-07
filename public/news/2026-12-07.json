@@ -1,0 +1,1856 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T03:45:39.567Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "15emr8w",
+   "category": "ai",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "publishedAt": "2026-12-05T09:00:00.000Z",
+   "title": "OpenAI and Anthropic Urge Faster Adoption of Post-Quantum Standards",
+   "titleZh": "OpenAI与Anthropic呼吁加快采用后量子标准",
+   "summaryZh": "OpenAI和Anthropic报告称，部分在线使用的密码技术存在弱点，并支持更快采用NIST的后量子标准。这些标准不受所报告弱点影响，相关进展值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and Anthropic have reported weaknesses in some cryptography used online.",
+     "zh": "OpenAI和Anthropic报告称，部分在线使用的密码技术存在弱点。",
+     "tip": "主干是两家公司报告了弱点；听：注意弱读的have。",
+     "focus": [
+      {
+       "text": "reported weaknesses",
+       "meaning": "报告了弱点",
+       "note": "常用于描述发现的问题。"
+      },
+      {
+       "text": "used online",
+       "meaning": "在线使用的",
+       "note": "过去分词短语，修饰cryptography。"
+      }
+     ]
+    },
+    {
+     "en": "The two companies also support faster adoption of NIST’s post-quantum standards.",
+     "zh": "两家公司也支持更快采用NIST的后量子标准。",
+     "tip": "主干是公司支持更快采用标准；听：重读support和faster adoption。",
+     "focus": [
+      {
+       "text": "support faster adoption",
+       "meaning": "支持更快采用",
+       "note": "常用于表达推动某项做法。"
+      },
+      {
+       "text": "post-quantum standards",
+       "meaning": "后量子标准",
+       "note": "指面向后量子时代的标准。"
+      }
+     ]
+    },
+    {
+     "en": "Their statement links recent advances in cryptography with the need to address online weaknesses.",
+     "zh": "两家公司的声明将密码学的近期进展与解决在线弱点的需要联系起来。",
+     "tip": "主干是声明将两者联系起来；听：留意links后面的两个部分。",
+     "focus": [
+      {
+       "text": "recent advances",
+       "meaning": "近期进展",
+       "note": "常用于介绍领域的新发展。"
+      },
+      {
+       "text": "address online weaknesses",
+       "meaning": "解决在线弱点",
+       "note": "address在此意为处理或解决。"
+      }
+     ]
+    },
+    {
+     "en": "Cryptography helps protect information as it moves across the internet.",
+     "zh": "密码技术有助于保护信息在互联网传输时的安全。",
+     "tip": "主干是密码技术保护信息；听：as it连读，表示“当它……时”。",
+     "focus": [
+      {
+       "text": "protect information",
+       "meaning": "保护信息",
+       "note": "常见的安全领域搭配。"
+      },
+      {
+       "text": "across the internet",
+       "meaning": "通过互联网",
+       "note": "表示信息传输的范围。"
+      }
+     ]
+    },
+    {
+     "en": "NIST’s post-quantum standards are unaffected by the weaknesses the companies reported.",
+     "zh": "NIST的后量子标准不受两家公司所报告的弱点影响。",
+     "tip": "主干是标准不受影响；听：注意unaffected的重音和句尾reported。",
+     "focus": [
+      {
+       "text": "are unaffected by",
+       "meaning": "不受……影响",
+       "note": "常用于说明某事未受影响。"
+      }
+     ]
+    },
+    {
+     "en": "The statement therefore supports adopting those standards more quickly.",
+     "zh": "因此，这份声明支持更快采用这些标准。",
+     "tip": "主干是声明支持采用标准；听：therefore提示前后因果。",
+     "focus": [
+      {
+       "text": "supports adopting",
+       "meaning": "支持采用",
+       "note": "support后接动名词。"
+      },
+      {
+       "text": "more quickly",
+       "meaning": "更快地",
+       "note": "副词比较级，修饰adopting。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement matters because it identifies weaknesses while backing standards that remain unaffected.",
+     "zh": "这项公告很重要，因为它指出了弱点，同时支持仍不受影响的标准。",
+     "tip": "主干是公告很重要；听：because引导原因，while表示同时。",
+     "focus": [
+      {
+       "text": "identifies weaknesses",
+       "meaning": "指出弱点",
+       "note": "identify表示发现或明确指出。"
+      },
+      {
+       "text": "remain unaffected",
+       "meaning": "仍不受影响",
+       "note": "remain加形容词表示保持某种状态。"
+      }
+     ]
+    },
+    {
+     "en": "The key point is the difference between vulnerable online cryptography and unaffected standards.",
+     "zh": "关键在于：存在弱点的在线密码技术与不受影响的标准并不相同。",
+     "tip": "主干是关键在于两者的区别；听：重读difference和unaffected。",
+     "focus": [
+      {
+       "text": "the key point",
+       "meaning": "关键点",
+       "note": "用于引出最重要的信息。"
+      },
+      {
+       "text": "the difference between",
+       "meaning": "……之间的区别",
+       "note": "后接要比较的两方。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about the weaknesses and the move toward faster adoption.",
+     "zh": "接下来可关注有关这些弱点以及加快采用标准进展的更多信息。",
+     "tip": "主干是关注更多细节；听：watch for意为留意，注意句尾并列内容。",
+     "focus": [
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "常用于提示后续信息。"
+      },
+      {
+       "text": "the move toward",
+       "meaning": "朝……推进",
+       "note": "表示逐步转向某个目标。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did OpenAI and Anthropic report?",
+     "options": [
+      "Weaknesses in some online cryptography",
+      "A change to NIST’s standards",
+      "A new internet service",
+      "A delay in cryptography research"
+     ],
+     "answer": 0,
+     "explainZh": "材料称，两家公司报告了部分在线使用的密码技术存在弱点。"
+    },
+    {
+     "q": "What is the companies’ position on NIST’s post-quantum standards?",
+     "options": [
+      "They support faster adoption, and the standards are unaffected.",
+      "They say the standards caused the weaknesses.",
+      "They oppose adopting the standards.",
+      "They report that the standards have been withdrawn."
+     ],
+     "answer": 0,
+     "explainZh": "两家公司支持更快采用这些标准；摘要明确说明标准不受所报告弱点影响。"
+    }
+   ]
+  },
+  {
+   "id": "yoyig1",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "publishedAt": "2026-12-06T19:11:59.000Z",
+   "title": "Apple Could Create an App Store for AI Agents",
+   "titleZh": "苹果可能为人工智能代理打造应用商店",
+   "summaryZh": "苹果正努力把 Siri 打造成具备自主执行能力的人工智能聊天机器人，并将其与第三方服务整合。彭博记者马克·古尔曼的最新消息显示，苹果可能进一步把这些服务打包，甚至为人工智能代理打造应用商店。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Apple may create an App Store section or platform for artificial intelligence agents.",
+     "zh": "苹果可能为人工智能代理设立一个应用商店板块或平台。",
+     "tip": "主干是 Apple may create；听清 section or platform 中的选择关系。",
+     "focus": [
+      {
+       "text": "create an App Store",
+       "meaning": "创建应用商店",
+       "note": "create 后可接具体平台或产品。"
+      },
+      {
+       "text": "artificial intelligence agents",
+       "meaning": "人工智能代理",
+       "note": "指能协助执行任务的人工智能系统。"
+      }
+     ]
+    },
+    {
+     "en": "The idea comes as the company works to make Siri a more capable AI chatbot.",
+     "zh": "这一想法出现之际，苹果正努力让 Siri 成为能力更强的人工智能聊天机器人。",
+     "tip": "主干是 The idea comes；听时注意 as 引出背景。",
+     "focus": [
+      {
+       "text": "works to make Siri",
+       "meaning": "努力让 Siri 成为",
+       "note": "work to do 表示努力做某事。"
+      },
+      {
+       "text": "a more capable AI chatbot",
+       "meaning": "能力更强的人工智能聊天机器人",
+       "note": "capable 表示有能力的。"
+      }
+     ]
+    },
+    {
+     "en": "Apple is also working to connect Siri with services made by other companies.",
+     "zh": "苹果也在努力将 Siri 与其他公司开发的服务连接起来。",
+     "tip": "主干是 Apple is working；听清 to connect 与 with 的连接关系。",
+     "focus": [
+      {
+       "text": "working to connect Siri",
+       "meaning": "努力连接 Siri",
+       "note": "connect A with B 表示把两者连接起来。"
+      },
+      {
+       "text": "services made by other companies",
+       "meaning": "其他公司开发的服务",
+       "note": "过去分词短语说明 services 的来源。"
+      }
+     ]
+    },
+    {
+     "en": "People had speculated that outside services might get their own App Store section.",
+     "zh": "此前有人猜测，外部服务可能会在应用商店中拥有自己的板块。",
+     "tip": "主干是 People had speculated；听清 might 表示可能性。",
+     "focus": [
+      {
+       "text": "had speculated that",
+       "meaning": "此前猜测",
+       "note": "speculate 后常接 that 引导的内容。"
+      },
+      {
+       "text": "their own App Store section",
+       "meaning": "它们自己的应用商店板块",
+       "note": "own 强调专属或独有。"
+      }
+     ]
+    },
+    {
+     "en": "But Bloomberg reporter Mark Gurman suggests Apple could be considering a much bigger move.",
+     "zh": "但彭博记者马克·古尔曼表示，苹果可能正在考虑更大的举措。",
+     "tip": "主干是 Mark Gurman suggests；听清 could be considering 表示推测。",
+     "focus": [
+      {
+       "text": "suggests Apple could be considering",
+       "meaning": "表示苹果可能正在考虑",
+       "note": "could 让说法保持谨慎。"
+      },
+      {
+       "text": "a much bigger move",
+       "meaning": "更大的举措",
+       "note": "much 修饰比较级 bigger。"
+      }
+     ]
+    },
+    {
+     "en": "That move could involve bundling AI agent services together in one place.",
+     "zh": "这一举措可能包括把人工智能代理服务整合到同一个地方。",
+     "tip": "主干是 That move could involve；听清 bundling 与 together 的搭配。",
+     "focus": [
+      {
+       "text": "could involve bundling",
+       "meaning": "可能包括整合",
+       "note": "involve 后接动名词形式。"
+      },
+      {
+       "text": "in one place",
+       "meaning": "在同一个地方",
+       "note": "常用来表示集中在一处。"
+      }
+     ]
+    },
+    {
+     "en": "An App Store for agents would build on Apple's existing software marketplace.",
+     "zh": "面向代理的应用商店将建立在苹果现有软件市场的基础上。",
+     "tip": "主干是 An App Store would build；听清 build on 表示以……为基础。",
+     "focus": [
+      {
+       "text": "an App Store for agents",
+       "meaning": "面向代理的应用商店",
+       "note": "for 表示服务对象。"
+      },
+      {
+       "text": "existing software marketplace",
+       "meaning": "现有的软件市场",
+       "note": "existing 表示已经存在的。"
+      }
+     ]
+    },
+    {
+     "en": "The plan could make third-party tools easier to find and use through Siri.",
+     "zh": "这项计划可能让用户更容易通过 Siri 找到并使用第三方工具。",
+     "tip": "主干是 The plan could make tools easier；听清 find and use 的并列。",
+     "focus": [
+      {
+       "text": "third-party tools",
+       "meaning": "第三方工具",
+       "note": "third-party 指由外部公司提供。"
+      },
+      {
+       "text": "easier to find and use",
+       "meaning": "更容易找到并使用",
+       "note": "形容词后接 to do 表示容易做某事。"
+      }
+     ]
+    },
+    {
+     "en": "For now, the report points to a possibility, not a confirmed Apple plan.",
+     "zh": "目前，这则报道指出的只是一种可能性，并非苹果已确认的计划。",
+     "tip": "主干是 the report points；听清 not a confirmed plan 的否定对比。",
+     "focus": [
+      {
+       "text": "points to a possibility",
+       "meaning": "指出一种可能性",
+       "note": "point to 可表示显示或暗示。"
+      },
+      {
+       "text": "a confirmed Apple plan",
+       "meaning": "苹果已确认的计划",
+       "note": "confirmed 表示已经证实或确认。"
+      }
+     ]
+    },
+    {
+     "en": "The next question is how Apple might organize these services and connect them to Siri.",
+     "zh": "接下来值得关注的是，苹果可能如何组织这些服务并将它们连接到 Siri。",
+     "tip": "主干是 The next question is how；听清 might organize 与 connect 的并列。",
+     "focus": [
+      {
+       "text": "The next question is",
+       "meaning": "接下来的问题是",
+       "note": "常用于引出后续关注点。"
+      },
+      {
+       "text": "connect them to Siri",
+       "meaning": "将它们连接到 Siri",
+       "note": "connect A to B 表示把 A 接入 B。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Apple working to make Siri into?",
+     "options": [
+      "A more capable AI chatbot",
+      "A new operating system",
+      "A hardware marketplace",
+      "A social media service"
+     ],
+     "answer": 0,
+     "explainZh": "报道摘要说，苹果正努力把 Siri 打造成能力更强的人工智能聊天机器人。"
+    },
+    {
+     "q": "What does the report suggest Apple might do beyond giving extensions their own section?",
+     "options": [
+      "Close its software marketplace",
+      "Bundle AI agent services together",
+      "Stop connecting Siri to other services",
+      "Replace all third-party tools"
+     ],
+     "answer": 1,
+     "explainZh": "报道提到，苹果可能进一步把人工智能代理服务整合到一起。"
+    }
+   ]
+  },
+  {
+   "id": "sb8fz1",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "publishedAt": "2026-12-06T21:42:49.000Z",
+   "title": "Anything Shuts Down Its AI App Builder",
+   "titleZh": "Anything关闭AI应用构建工具",
+   "summaryZh": "AI应用构建初创公司Anything关闭了自己的应用构建工具，并建议客户转用竞争对手Replit。此事发生在该公司估值达到1亿美元约一年后，值得关注的是客户将如何迁移。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Vibe-coding startup Anything is shutting down its AI app-building tool.",
+     "zh": "氛围编程初创公司Anything正在关闭其AI应用构建工具。",
+     "tip": "主干：Anything is shutting down the tool；听：连读 is shutting",
+     "focus": [
+      {
+       "text": "shutting down",
+       "meaning": "关闭",
+       "note": "常用于停止运营或关闭服务。"
+      }
+     ]
+    },
+    {
+     "en": "The company is recommending that its customers move to rival Replit.",
+     "zh": "该公司建议客户转用竞争对手Replit。",
+     "tip": "主干：The company is recommending；听：that 后接建议内容",
+     "focus": [
+      {
+       "text": "recommending that",
+       "meaning": "建议……",
+       "note": "后面常接建议采取的行动。"
+      },
+      {
+       "text": "move to rival",
+       "meaning": "转向竞争对手",
+       "note": "move to 可表示改用另一项服务。"
+      }
+     ]
+    },
+    {
+     "en": "Those customers have been using Anything to build apps with artificial intelligence.",
+     "zh": "这些客户一直在使用Anything借助人工智能构建应用。",
+     "tip": "主干：Those customers have been using Anything；听：注意 have been 连读",
+     "focus": [
+      {
+       "text": "build apps",
+       "meaning": "构建应用",
+       "note": "简洁表达制作软件应用。"
+      },
+      {
+       "text": "with artificial intelligence",
+       "meaning": "借助人工智能",
+       "note": "with 表示使用某种工具或方式。"
+      }
+     ]
+    },
+    {
+     "en": "Anything reached a valuation of one hundred million dollars about a year ago.",
+     "zh": "大约一年前，Anything的估值达到了一亿美元。",
+     "tip": "主干：Anything reached a valuation；听：重读 valuation 和金额",
+     "focus": [
+      {
+       "text": "reached a valuation",
+       "meaning": "达到某一估值",
+       "note": "常用于描述公司的市场估值。"
+      }
+     ]
+    },
+    {
+     "en": "The shutdown comes around a year after that major valuation milestone.",
+     "zh": "这次关闭发生在该公司达到这一重要估值里程碑约一年后。",
+     "tip": "主干：The shutdown comes；听：注意 after that 的连接",
+     "focus": [
+      {
+       "text": "around a year after",
+       "meaning": "大约一年后",
+       "note": "用于概述两个事件的时间间隔。"
+      },
+      {
+       "text": "valuation milestone",
+       "meaning": "估值里程碑",
+       "note": "milestone 指重要发展节点。"
+      }
+     ]
+    },
+    {
+     "en": "The news connects the fast-moving AI app market with a difficult business decision.",
+     "zh": "这则消息将快速变化的AI应用市场与艰难的商业决定联系起来。",
+     "tip": "主干：The news connects A with B；听：留意 connects 的重音",
+     "focus": [
+      {
+       "text": "fast-moving AI app market",
+       "meaning": "快速变化的AI应用市场",
+       "note": "fast-moving 描述变化迅速的领域。"
+      },
+      {
+       "text": "business decision",
+       "meaning": "商业决定",
+       "note": "常用于讨论企业选择。"
+      }
+     ]
+    },
+    {
+     "en": "For customers, the key issue is how to move their app-building work.",
+     "zh": "对客户而言，关键问题是如何转移他们的应用构建工作。",
+     "tip": "主干：the key issue is how；听：how 后面接动作",
+     "focus": [
+      {
+       "text": "the key issue",
+       "meaning": "关键问题",
+       "note": "用于指出讨论的核心。"
+      },
+      {
+       "text": "move their app-building work",
+       "meaning": "转移应用构建工作",
+       "note": "move 在此表示迁移工作或项目。"
+      }
+     ]
+    },
+    {
+     "en": "Anything is pointing those users toward Replit, a competing app-building service.",
+     "zh": "Anything正引导这些用户转向竞争对手Replit提供的应用构建服务。",
+     "tip": "主干：Anything is pointing users；听：注意 users toward 的连读",
+     "focus": [
+      {
+       "text": "pointing those users toward",
+       "meaning": "引导这些用户转向",
+       "note": "point someone toward 表示推荐方向或选择。"
+      }
+     ]
+    },
+    {
+     "en": "The next thing to watch is how customers respond to that recommendation.",
+     "zh": "接下来值得关注的是客户将如何回应这一建议。",
+     "tip": "主干：The next thing to watch is how；听：重读 next、watch、respond",
+     "focus": [
+      {
+       "text": "next thing to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "常用于新闻结尾提示后续发展。"
+      },
+      {
+       "text": "respond to that recommendation",
+       "meaning": "回应这一建议",
+       "note": "respond to 后接回应对象。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Anything recommending its app-building customers do?",
+     "options": [
+      "Move to Replit",
+      "Wait for a new Anything tool",
+      "Build apps without AI",
+      "Join another startup"
+     ],
+     "answer": 0,
+     "explainZh": "消息称，Anything建议客户迁移到竞争对手Replit。"
+    },
+    {
+     "q": "About how long before the shutdown did Anything reach a $100 million valuation?",
+     "options": [
+      "A month",
+      "A year",
+      "Five years",
+      "Ten years"
+     ],
+     "answer": 1,
+     "explainZh": "标题指出，Anything达到1亿美元估值约一年后关闭了工具。"
+    }
+   ]
+  },
+  {
+   "id": "10nvfdj",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "publishedAt": "2026-12-05T20:22:40.000Z",
+   "title": "OpenAI and Anthropic Say Cryptography Flaws Pose No Immediate Threat",
+   "titleZh": "OpenAI和Anthropic称密码学漏洞目前不会构成立即威胁",
+   "summaryZh": "OpenAI和Anthropic发布联合声明，讨论近期一项引发联邦安全机构警觉的研究。两家公司表示，新发现的密码学漏洞目前并非迫在眉睫的威胁。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and Anthropic say newly found cryptography vulnerabilities are not an immediate threat.",
+     "zh": "OpenAI和Anthropic表示，新发现的密码学漏洞目前不会构成立即威胁。",
+     "tip": "主干：两家公司 say 漏洞不是即时威胁；听：重读 immediate threat。",
+     "focus": [
+      {
+       "text": "newly found",
+       "meaning": "新发现的",
+       "note": "常用于描述近期发现的问题。"
+      },
+      {
+       "text": "an immediate threat",
+       "meaning": "迫在眉睫的威胁",
+       "note": "表示危险可能马上发生。"
+      }
+     ]
+    },
+    {
+     "en": "The two artificial intelligence companies released a joint statement about the research.",
+     "zh": "这两家人工智能公司发布了一份关于该研究的联合声明。",
+     "tip": "主干：The companies released a statement；听：about 常弱读。",
+     "focus": [
+      {
+       "text": "artificial intelligence companies",
+       "meaning": "人工智能公司",
+       "note": "可简称为 AI companies。"
+      },
+      {
+       "text": "a joint statement",
+       "meaning": "一份联合声明",
+       "note": "joint 表示由多方共同发布。"
+      }
+     ]
+    },
+    {
+     "en": "The recent research apparently raised concerns among federal security agencies.",
+     "zh": "近期的研究显然引起了联邦安全机构的担忧。",
+     "tip": "主干：research raised concerns；听：重读 raised concerns。",
+     "focus": [
+      {
+       "text": "recent research",
+       "meaning": "近期研究",
+       "note": "recent 修饰 research。"
+      },
+      {
+       "text": "raised concerns",
+       "meaning": "引起担忧",
+       "note": "常用于描述某事带来忧虑。"
+      }
+     ]
+    },
+    {
+     "en": "The statement discussed vulnerabilities in cryptography, the methods used to protect information.",
+     "zh": "声明讨论了密码学中的漏洞；密码学是用于保护信息的方法。",
+     "tip": "主干：The statement discussed vulnerabilities；听：逗号后是补充解释。",
+     "focus": [
+      {
+       "text": "vulnerabilities in cryptography",
+       "meaning": "密码学中的漏洞",
+       "note": "in 表示漏洞所在的领域。"
+      },
+      {
+       "text": "protect information",
+       "meaning": "保护信息",
+       "note": "简洁常见的动词搭配。"
+      }
+     ]
+    },
+    {
+     "en": "The research apparently set off alarms at federal security agencies.",
+     "zh": "这项研究显然在联邦安全机构中引起了警觉。",
+     "tip": "主干：research set off alarms；听：set off 连读自然。",
+     "focus": [
+      {
+       "text": "set off alarms",
+       "meaning": "引起警觉",
+       "note": "比喻引发警惕或担忧。"
+      },
+      {
+       "text": "federal security agencies",
+       "meaning": "联邦安全机构",
+       "note": "说明关注此事的机构。"
+      }
+     ]
+    },
+    {
+     "en": "Still, OpenAI and Anthropic said the vulnerabilities do not pose an immediate threat.",
+     "zh": "不过，OpenAI和Anthropic表示，这些漏洞并不会构成立即威胁。",
+     "tip": "主干：两家公司 said 漏洞不构成威胁；听：重读 Still 和 threat。",
+     "focus": [
+      {
+       "text": "do not pose",
+       "meaning": "不会构成",
+       "note": "pose a threat 是常见搭配。"
+      },
+      {
+       "text": "an immediate threat",
+       "meaning": "即时威胁",
+       "note": "immediate 强调迫在眼前。"
+      }
+     ]
+    },
+    {
+     "en": "Their statement connects the technical findings with concerns about security.",
+     "zh": "他们的声明把技术发现与安全方面的担忧联系起来。",
+     "tip": "主干：statement connects A with B；听：connects 与 the 连读。",
+     "focus": [
+      {
+       "text": "technical findings",
+       "meaning": "技术发现",
+       "note": "findings 指研究得出的发现。"
+      },
+      {
+       "text": "concerns about security",
+       "meaning": "对安全的担忧",
+       "note": "about 引出担忧涉及的方面。"
+      }
+     ]
+    },
+    {
+     "en": "The issue matters because cryptography helps keep information secure.",
+     "zh": "这一问题很重要，因为密码学有助于保障信息安全。",
+     "tip": "主干：The issue matters because...；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "the issue matters",
+       "meaning": "这一问题很重要",
+       "note": "用于引出事件的重要性。"
+      },
+      {
+       "text": "keep information secure",
+       "meaning": "保障信息安全",
+       "note": "keep 加宾语和形容词表示保持某种状态。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about the research and any updates from the companies.",
+     "zh": "接下来应关注研究的更多细节，以及两家公司是否发布更新。",
+     "tip": "主干：Watch for details and updates；听：further 与 details 重读。",
+     "focus": [
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "further 表示额外或进一步的。"
+      },
+      {
+       "text": "updates from the companies",
+       "meaning": "公司发布的更新",
+       "note": "from 表示信息来源。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did OpenAI and Anthropic release?",
+     "options": [
+      "A joint statement",
+      "A new security agency",
+      "A cryptography textbook",
+      "A research schedule"
+     ],
+     "answer": 0,
+     "explainZh": "文中说，两家公司发布了一份关于近期研究的联合声明。"
+    },
+    {
+     "q": "How did the companies describe the vulnerabilities?",
+     "options": [
+      "They pose an immediate threat.",
+      "They are not an immediate threat.",
+      "They have already harmed users.",
+      "They were created by federal agencies."
+     ],
+     "answer": 1,
+     "explainZh": "两家公司称，新发现的漏洞目前并非迫在眉睫的威胁。"
+    }
+   ]
+  },
+  {
+   "id": "1eoe0m7",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "publishedAt": "2026-12-05T19:49:32.000Z",
+   "title": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
+   "titleZh": "OpenAI与Anthropic发现互联网加密技术存在弱点",
+   "summaryZh": "OpenAI和Anthropic表示，它们分别发现了支撑互联网安全的加密技术存在弱点，并已立即向美国政府披露。相关问题源自当前加密系统的数学基础，可能影响互联网安全，因此后续处理值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and Anthropic have separately identified weaknesses in the cryptography behind internet security.",
+     "zh": "OpenAI和Anthropic分别发现了互联网安全背后的加密技术存在弱点。",
+     "tip": "主干是两家公司发现了弱点；听：注意分别强调两个独立发现。",
+     "focus": [
+      {
+       "text": "identified weaknesses",
+       "meaning": "发现弱点",
+       "note": "identify后常接问题或风险。"
+      },
+      {
+       "text": "behind internet security",
+       "meaning": "支撑互联网安全",
+       "note": "behind表示构成基础或提供支撑。"
+      }
+     ]
+    },
+    {
+     "en": "The two companies announced their findings in a joint statement.",
+     "zh": "两家公司在一份联合声明中公布了这一发现。",
+     "tip": "主干是公司公布发现；听：注意findings的词尾连读。",
+     "focus": [
+      {
+       "text": "announced their findings",
+       "meaning": "公布了发现",
+       "note": "正式报道中常用的表达。"
+      },
+      {
+       "text": "joint statement",
+       "meaning": "联合声明",
+       "note": "指多个方面共同发布的声明。"
+      }
+     ]
+    },
+    {
+     "en": "They say the weaknesses are built into the mathematics of current cryptographic systems.",
+     "zh": "两家公司表示，这些弱点存在于当前加密系统的数学基础之中。",
+     "tip": "主干是弱点内置于数学基础；听：built into表示“内置于”。",
+     "focus": [
+      {
+       "text": "built into the mathematics",
+       "meaning": "存在于数学基础之中",
+       "note": "built into表示某问题属于系统内在设计。"
+      },
+      {
+       "text": "current cryptographic systems",
+       "meaning": "当前的加密系统",
+       "note": "cryptographic是“加密的”。"
+      }
+     ]
+    },
+    {
+     "en": "In other words, the problems are not simply flaws in a single product or service.",
+     "zh": "换句话说，这些问题并非只是某个单一产品或服务的缺陷。",
+     "tip": "主干是问题不只是单一产品的缺陷；听：注意not simply的重音。",
+     "focus": [
+      {
+       "text": "In other words",
+       "meaning": "换句话说",
+       "note": "用于解释或改述前文。"
+      },
+      {
+       "text": "a single product or service",
+       "meaning": "某个单一产品或服务",
+       "note": "single强调只有一个。"
+      }
+     ]
+    },
+    {
+     "en": "The companies say they disclosed the weaknesses to the US government immediately.",
+     "zh": "两家公司表示，它们已立即向美国政府披露这些弱点。",
+     "tip": "主干是公司立即披露弱点；听：句末immediately修饰disclosed。",
+     "focus": [
+      {
+       "text": "disclosed the weaknesses",
+       "meaning": "披露了这些弱点",
+       "note": "disclose常用于正式报告问题或信息。"
+      },
+      {
+       "text": "to the US government",
+       "meaning": "向美国政府",
+       "note": "disclose information to someone。"
+      }
+     ]
+    },
+    {
+     "en": "They also acknowledged being the “frontier SI companies” mentioned in the statement.",
+     "zh": "它们还承认，自己就是声明中提到的“前沿SI公司”。",
+     "tip": "主干是它们承认身份；听：being后接身份说明，SI保留字母读法。",
+     "focus": [
+      {
+       "text": "also acknowledged",
+       "meaning": "还承认",
+       "note": "acknowledge表示承认某事属实。"
+      },
+      {
+       "text": "mentioned in the statement",
+       "meaning": "在声明中提到",
+       "note": "过去分词短语修饰companies。"
+      }
+     ]
+    },
+    {
+     "en": "Cryptography uses mathematical methods to help protect information and online communication.",
+     "zh": "密码学利用数学方法帮助保护信息和在线通信。",
+     "tip": "主干是密码学利用数学方法；听：to help表示目的或作用。",
+     "focus": [
+      {
+       "text": "mathematical methods",
+       "meaning": "数学方法",
+       "note": "描述密码学所使用的工具。"
+      },
+      {
+       "text": "protect information",
+       "meaning": "保护信息",
+       "note": "protect后直接接受保护的对象。"
+      }
+     ]
+    },
+    {
+     "en": "Because these weaknesses affect underlying systems, they could matter beyond the companies themselves.",
+     "zh": "由于这些弱点涉及底层系统，它们的影响可能不止于这两家公司。",
+     "tip": "主干是弱点的影响可能超出公司；听：Because引导原因从句。",
+     "focus": [
+      {
+       "text": "underlying systems",
+       "meaning": "底层系统",
+       "note": "underlying表示基础层面的。"
+      },
+      {
+       "text": "beyond the companies themselves",
+       "meaning": "超出公司自身范围",
+       "note": "beyond表示超越某个范围。"
+      }
+     ]
+    },
+    {
+     "en": "The next question is how the weaknesses will be addressed after disclosure to the government.",
+     "zh": "接下来需要关注的是，向政府披露后，这些弱点将如何得到处理。",
+     "tip": "主干是接下来要看如何处理；听：注意how引导的嵌入式疑问句。",
+     "focus": [
+      {
+       "text": "The next question",
+       "meaning": "接下来的问题",
+       "note": "常用于引出后续关注点。"
+      },
+      {
+       "text": "after disclosure to the government",
+       "meaning": "向政府披露之后",
+       "note": "after后接名词短语。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did OpenAI and Anthropic say they had found?",
+     "options": [
+      "Weaknesses in internet cryptography",
+      "A new online communication service",
+      "A flaw in one named product",
+      "A change in government policy"
+     ],
+     "answer": 0,
+     "explainZh": "声明称，两家公司分别发现了支撑互联网安全的加密技术存在弱点。"
+    },
+    {
+     "q": "Who did the companies say they immediately told about the weaknesses?",
+     "options": [
+      "Internet users",
+      "The US government",
+      "A product manufacturer",
+      "The general public"
+     ],
+     "answer": 1,
+     "explainZh": "两家公司表示，它们立即向美国政府披露了这些弱点。"
+    }
+   ]
+  },
+  {
+   "id": "1iotc42",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "publishedAt": "2026-12-05T16:45:11.000Z",
+   "title": "Jensen Huang Repeatedly Says He Does Not Recall",
+   "titleZh": "黄仁勋在国会闭门作证时多次表示不记得",
+   "summaryZh": "英伟达首席执行官黄仁勋在国会闭门作证时，多次表示自己不记得或不知道。报道给出了这两种说法出现的次数，但没有说明作证的具体议题。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia CEO Jensen Huang repeatedly said he did not recall during congressional testimony.",
+     "zh": "英伟达首席执行官黄仁勋在国会作证时，多次表示自己不记得。",
+     "tip": "主干是 Huang said；听：注意 repeatedly 的重音。",
+     "focus": [
+      {
+       "text": "congressional testimony",
+       "meaning": "国会作证",
+       "note": "常用于描述向国会提供证词。"
+      }
+     ]
+    },
+    {
+     "en": "The testimony took place behind closed doors, so it was not open to the public.",
+     "zh": "这场作证是在闭门情况下进行的，因此不对公众开放。",
+     "tip": "主干是 testimony took place；听：behind closed doors 连读。",
+     "focus": [
+      {
+       "text": "behind closed doors",
+       "meaning": "闭门进行",
+       "note": "形容会议或程序不对公众开放。"
+      }
+     ]
+    },
+    {
+     "en": "Huang used the phrase “I do not recall” 138 times during the session.",
+     "zh": "黄仁勋在这场作证中使用“I do not recall”这一说法138次。",
+     "tip": "主干是 Huang used the phrase；听：数字前稍作停顿。",
+     "focus": [
+      {
+       "text": "used the phrase",
+       "meaning": "使用这一说法",
+       "note": "用于介绍某人反复说出的措辞。"
+      }
+     ]
+    },
+    {
+     "en": "He also said “I don’t know” 122 times, according to the report.",
+     "zh": "据报道，他还说了122次“I don’t know”。",
+     "tip": "主干是 He said；听：also 弱读，重音落在 don’t know。",
+     "focus": [
+      {
+       "text": "according to the report",
+       "meaning": "据报道",
+       "note": "用于说明信息来源。"
+      }
+     ]
+    },
+    {
+     "en": "Together, the two phrases appeared hundreds of times in his answers.",
+     "zh": "这两种说法加起来，在他的回答中出现了数百次。",
+     "tip": "主干是 the phrases appeared；听：Together 放句首作总结。",
+     "focus": [
+      {
+       "text": "the two phrases",
+       "meaning": "这两种说法",
+       "note": "用于回指前面提到的两种表达。"
+      }
+     ]
+    },
+    {
+     "en": "Huang leads Nvidia, a major company in the technology industry.",
+     "zh": "黄仁勋领导英伟达，这是一家大型科技公司。",
+     "tip": "主干是 Huang leads Nvidia；听：Nvidia 后有简短补充说明。",
+     "focus": [
+      {
+       "text": "leads Nvidia",
+       "meaning": "领导英伟达",
+       "note": "lead 在此表示领导一家公司。"
+      }
+     ]
+    },
+    {
+     "en": "Congressional testimony allows lawmakers to hear information directly from people involved.",
+     "zh": "国会作证使议员能够直接听取相关人士提供的信息。",
+     "tip": "主干是 testimony allows lawmakers；听：to hear 弱读。",
+     "focus": [
+      {
+       "text": "hear information directly",
+       "meaning": "直接听取信息",
+       "note": "强调信息是直接获得的。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not say what subject lawmakers discussed with Huang.",
+     "zh": "报道没有说明议员与黄仁勋讨论了什么议题。",
+     "tip": "主干是 The report does not say；听：does not 可弱读。",
+     "focus": [
+      {
+       "text": "does not say",
+       "meaning": "没有说明",
+       "note": "用于指出报道未提供某项信息。"
+      }
+     ]
+    },
+    {
+     "en": "Readers can watch for further details about the closed-door testimony.",
+     "zh": "读者可以留意这场闭门作证是否会有更多细节公布。",
+     "tip": "主干是 Readers can watch；听：watch for 表示留意。",
+     "focus": [
+      {
+       "text": "watch for further details",
+       "meaning": "留意更多细节",
+       "note": "常用于提醒听众关注后续信息。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many times did Huang say “I do not recall”?",
+     "options": [
+      "122 times",
+      "138 times",
+      "200 times",
+      "260 times"
+     ],
+     "answer": 1,
+     "explainZh": "报道指出，他说“I do not recall”138次。"
+    },
+    {
+     "q": "What does the report say about the testimony?",
+     "options": [
+      "It was open to the public.",
+      "It took place behind closed doors.",
+      "It was held at Nvidia.",
+      "It focused on a named subject."
+     ],
+     "answer": 1,
+     "explainZh": "报道说明这场国会作证是在闭门情况下进行的。"
+    }
+   ]
+  },
+  {
+   "id": "obo1hg",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+   "publishedAt": "2026-12-06T17:13:38.000Z",
+   "title": "Houthis Claim Attack on Skyscraper in Saudi Capital",
+   "titleZh": "胡塞武装声称袭击沙特首都一座摩天大楼",
+   "summaryZh": "沙特首都一座摩天大楼遭到袭击，邻国也门的伊朗支持的胡塞武装声称对此负责。这是伊朗战争最新战线中，反叛武装近期一次引人注目的袭击。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A skyscraper in Saudi Arabia's capital was hit in an attack claimed by the Houthis.",
+     "zh": "沙特阿拉伯首都的一座摩天大楼遭到袭击，胡塞武装声称对此负责。",
+     "tip": "主干：摩天大楼遭袭；听：was hit 连读。",
+     "focus": [
+      {
+       "text": "was hit",
+       "meaning": "遭到袭击",
+       "note": "被动语态，表示受到打击。"
+      },
+      {
+       "text": "claimed by the Houthis",
+       "meaning": "由胡塞武装声称负责",
+       "note": "过去分词短语补充说明袭击。"
+      }
+     ]
+    },
+    {
+     "en": "The Iran-backed rebels are based in neighboring Yemen.",
+     "zh": "这些受到伊朗支持的反叛武装驻扎在邻国也门。",
+     "tip": "主干：反叛武装驻扎在也门；听：backed 的尾音接 rebels。",
+     "focus": [
+      {
+       "text": "Iran-backed rebels",
+       "meaning": "受到伊朗支持的反叛武装",
+       "note": "复合形容词修饰 rebels。"
+      },
+      {
+       "text": "neighboring Yemen",
+       "meaning": "邻国也门",
+       "note": "neighboring 表示相邻的。"
+      }
+     ]
+    },
+    {
+     "en": "The attack took place Sunday, according to the report.",
+     "zh": "据报道，这次袭击发生在星期日。",
+     "tip": "主干：袭击发生；听：took place 是常见连读词组。",
+     "focus": [
+      {
+       "text": "took place",
+       "meaning": "发生",
+       "note": "用于描述事件发生。"
+      },
+      {
+       "text": "according to the report",
+       "meaning": "据报道",
+       "note": "用于引出信息来源。"
+      }
+     ]
+    },
+    {
+     "en": "The report describes it as the rebels' latest high-profile attack.",
+     "zh": "报道将其描述为反叛武装最近一次引人注目的袭击。",
+     "tip": "主干：报道将其描述为袭击；听：重读 latest 和 high-profile。",
+     "focus": [
+      {
+       "text": "describes it as",
+       "meaning": "将其描述为",
+       "note": "后接对事物的说明。"
+      },
+      {
+       "text": "high-profile attack",
+       "meaning": "引人注目的袭击",
+       "note": "指受到广泛关注的袭击。"
+      }
+     ]
+    },
+    {
+     "en": "The Houthis are based across the border in Yemen, next to Saudi Arabia.",
+     "zh": "胡塞武装驻扎在沙特阿拉伯邻国也门，位于边境另一侧。",
+     "tip": "主干：胡塞武装驻扎在也门；听：across the 连读。",
+     "focus": [
+      {
+       "text": "across the border",
+       "meaning": "在边境另一侧",
+       "note": "表示越过边界的位置。"
+      },
+      {
+       "text": "next to Saudi Arabia",
+       "meaning": "紧邻沙特阿拉伯",
+       "note": "说明两地相邻。"
+      }
+     ]
+    },
+    {
+     "en": "The attack is part of the latest front in the Iran war.",
+     "zh": "这次袭击是伊朗战争最新战线的一部分。",
+     "tip": "主干：袭击是最新战线的一部分；听：part of 弱读。",
+     "focus": [
+      {
+       "text": "part of",
+       "meaning": "……的一部分",
+       "note": "常用于说明组成关系。"
+      },
+      {
+       "text": "latest front",
+       "meaning": "最新战线",
+       "note": "front 在此指冲突中的战线。"
+      }
+     ]
+    },
+    {
+     "en": "That wider conflict gives the strike significance beyond the capital itself.",
+     "zh": "更广泛的冲突使这次袭击的意义不止于首都本身。",
+     "tip": "主干：冲突赋予袭击更广意义；听：重读 significance 和 beyond。",
+     "focus": [
+      {
+       "text": "wider conflict",
+       "meaning": "更广泛的冲突",
+       "note": "wider 表示范围更大。"
+      },
+      {
+       "text": "beyond the capital itself",
+       "meaning": "不止于首都本身",
+       "note": "表示影响超出某个地点。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not provide further details about damage or casualties.",
+     "zh": "报道没有提供有关损失或伤亡的更多细节。",
+     "tip": "主干：报道没有提供细节；听：does not 中的 not 要听清。",
+     "focus": [
+      {
+       "text": "does not provide",
+       "meaning": "没有提供",
+       "note": "否定表达，后接所提供的内容。"
+      },
+      {
+       "text": "damage or casualties",
+       "meaning": "损失或伤亡",
+       "note": "报道冲突后果时常用。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further reports on the attack and its place in the conflict.",
+     "zh": "请关注有关这次袭击及其在冲突中作用的后续报道。",
+     "tip": "主干：关注后续报道；听：watch for 中 for 弱读。",
+     "focus": [
+      {
+       "text": "Watch for further reports",
+       "meaning": "关注后续报道",
+       "note": "用于提示留意新消息。"
+      },
+      {
+       "text": "place in the conflict",
+       "meaning": "在冲突中的位置",
+       "note": "指事件在整体冲突中的作用。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who claimed responsibility for the attack?",
+     "options": [
+      "The Houthis",
+      "Saudi officials",
+      "The Iranian government",
+      "NPR"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，胡塞武装声称对此次袭击负责。"
+    },
+    {
+     "q": "Where are the Iran-backed Houthis based?",
+     "options": [
+      "In Saudi Arabia",
+      "In neighboring Yemen",
+      "In Iran's capital",
+      "The report does not say"
+     ],
+     "answer": 1,
+     "explainZh": "报道指出，胡塞武装驻扎在沙特阿拉伯的邻国也门。"
+    }
+   ]
+  },
+  {
+   "id": "w193he",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-06T18:53:33.000Z",
+   "title": "Gambian President Wins Third Term in Close Election",
+   "titleZh": "冈比亚总统在胶着选举中赢得第三个任期",
+   "summaryZh": "冈比亚总统阿达马·巴罗在一场胶着选举中险胜主要对手、前副总统奥赛努·达博。选举结果显示他将开启第三个任期，这场竞争激烈的选举结果值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Gambian President Adama Barrow has won a third term after a closely fought election.",
+     "zh": "冈比亚总统阿达马·巴罗在一场竞争激烈的选举后赢得第三个任期。",
+     "tip": "主干：Barrow has won a third term；听：closely fought连读较紧。",
+     "focus": [
+      {
+       "text": "won a third term",
+       "meaning": "赢得第三个任期",
+       "note": "常用于描述领导人再次当选。"
+      },
+      {
+       "text": "closely fought election",
+       "meaning": "竞争激烈的选举",
+       "note": "形容双方差距小、竞争激烈。"
+      }
+     ]
+    },
+    {
+     "en": "The results show that Barrow narrowly beat his main rival, Ousainu Darboe.",
+     "zh": "结果显示，巴罗险胜了他的主要对手奥赛努·达博。",
+     "tip": "主干：The results show；听：narrowly beat重读动词。",
+     "focus": [
+      {
+       "text": "narrowly beat",
+       "meaning": "以微弱优势击败",
+       "note": "常用于比分或选举结果接近的情形。"
+      },
+      {
+       "text": "main rival",
+       "meaning": "主要对手",
+       "note": "指竞争中最重要的对手。"
+      }
+     ]
+    },
+    {
+     "en": "Darboe is a former vice-president and Barrow’s leading challenger in the race.",
+     "zh": "达博曾担任副总统，也是此次选举中巴罗的主要挑战者。",
+     "tip": "主干：Darboe is；听：former的首音节较弱。",
+     "focus": [
+      {
+       "text": "former vice-president",
+       "meaning": "前副总统",
+       "note": "former表示曾经担任某职位。"
+      },
+      {
+       "text": "leading challenger",
+       "meaning": "主要挑战者",
+       "note": "leading在这里表示最主要的。"
+      }
+     ]
+    },
+    {
+     "en": "The close result highlights how competitive this election was between the two leading figures.",
+     "zh": "接近的结果凸显了两位主要人物之间的选举竞争有多激烈。",
+     "tip": "主干：The close result highlights；听：how competitive引出强调内容。",
+     "focus": [
+      {
+       "text": "close result",
+       "meaning": "接近的结果",
+       "note": "close可表示差距很小。"
+      },
+      {
+       "text": "two leading figures",
+       "meaning": "两位主要人物",
+       "note": "用于概括政治或社会中的核心人物。"
+      }
+     ]
+    },
+    {
+     "en": "Barrow’s victory means he will continue as president for a third term.",
+     "zh": "巴罗获胜意味着他将继续担任总统，开启第三个任期。",
+     "tip": "主干：Barrow’s victory means；听：will弱读为/wəl/。",
+     "focus": [
+      {
+       "text": "means he will continue",
+       "meaning": "意味着他将继续",
+       "note": "means后接从句，说明结果。"
+      },
+      {
+       "text": "for a third term",
+       "meaning": "进入第三个任期",
+       "note": "用于说明任期次数。"
+      }
+     ]
+    },
+    {
+     "en": "The reported outcome gives voters and political observers a clear result to consider.",
+     "zh": "公布的结果为选民和政治观察人士提供了一个明确的结果。",
+     "tip": "主干：The reported outcome gives；听：voters and中的and弱读。",
+     "focus": [
+      {
+       "text": "reported outcome",
+       "meaning": "公布的结果",
+       "note": "outcome指事件或选举的最终结果。"
+      },
+      {
+       "text": "political observers",
+       "meaning": "政治观察人士",
+       "note": "指关注政治发展的分析者或评论者。"
+      }
+     ]
+    },
+    {
+     "en": "Elections choose leaders, while close contests can draw attention to the strength of political competition.",
+     "zh": "选举决定领导人，而胶着的竞选可能使人关注政治竞争的激烈程度。",
+     "tip": "主干：Elections choose leaders；听：while连接前后对比。",
+     "focus": [
+      {
+       "text": "choose leaders",
+       "meaning": "选出领导人",
+       "note": "简洁说明选举的作用。"
+      },
+      {
+       "text": "close contests",
+       "meaning": "胶着的竞选",
+       "note": "contest在此指竞选或竞争。"
+      }
+     ]
+    },
+    {
+     "en": "The result matters because it confirms Barrow’s return to office for another term.",
+     "zh": "这一结果很重要，因为它确认巴罗将再次执政一个任期。",
+     "tip": "主干：The result matters；听：because后面说明原因。",
+     "focus": [
+      {
+       "text": "result matters",
+       "meaning": "结果很重要",
+       "note": "常用于引出事件的重要性。"
+      },
+      {
+       "text": "return to office",
+       "meaning": "再次就任公职",
+       "note": "指重新或继续担任公职。"
+      }
+     ]
+    },
+    {
+     "en": "The key detail to watch is how the close result shapes attention to the next term.",
+     "zh": "接下来值得关注的重点，是这一胶着结果将如何影响人们对新任期的关注。",
+     "tip": "主干：The key detail is；听：to watch修饰detail。",
+     "focus": [
+      {
+       "text": "key detail to watch",
+       "meaning": "值得关注的关键点",
+       "note": "常用于新闻结尾提示后续关注点。"
+      },
+      {
+       "text": "shapes attention",
+       "meaning": "影响关注方向",
+       "note": "shape在此表示塑造或影响。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who did Adama Barrow narrowly beat, according to the results?",
+     "options": [
+      "Ousainu Darboe",
+      "A serving vice-president",
+      "A former president",
+      "A rival whose name was not reported"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，巴罗险胜的主要对手是前副总统奥赛努·达博。"
+    },
+    {
+     "q": "What does Barrow’s victory mean?",
+     "options": [
+      "He will begin a third term as president.",
+      "He has become vice-president.",
+      "The election has been cancelled.",
+      "His main rival has won a third term."
+     ],
+     "answer": 0,
+     "explainZh": "报道说明，巴罗获胜意味着他将开启第三个总统任期。"
+    }
+   ]
+  },
+  {
+   "id": "9t9ou8",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+   "publishedAt": "2026-12-06T22:49:03.000Z",
+   "title": "Syrian Minorities Question Their Future Two Years After Assad's Fall",
+   "titleZh": "阿萨德倒台两年后，叙利亚少数群体忧虑未来",
+   "summaryZh": "阿萨德倒台两年后，叙利亚地中海沿岸的少数群体仍在哀悼暴力事件中的亲人，并质疑新叙利亚是否有他们的位置。这反映出他们对未来归属和安全的担忧。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Two years after Assad's fall, some Syrian minorities are still mourning loved ones lost to violence.",
+     "zh": "阿萨德倒台两年后，一些叙利亚少数群体仍在哀悼暴力事件中失去的亲人。",
+     "tip": "主干：some minorities are mourning；听：注意 still 与 mourning 的重读。",
+     "focus": [
+      {
+       "text": "mourning loved ones",
+       "meaning": "哀悼亲人",
+       "note": "mourning 后可接逝者或失去的人"
+      },
+      {
+       "text": "lost to violence",
+       "meaning": "因暴力而失去",
+       "note": "常用于描述暴力造成的伤亡"
+      }
+     ]
+    },
+    {
+     "en": "They live along Syria's Mediterranean coast, where the losses continue to shape daily life.",
+     "zh": "他们生活在叙利亚地中海沿岸，那里失去亲人的经历仍持续影响日常生活。",
+     "tip": "主干：They live along the coast；听：where 引导补充说明。",
+     "focus": [
+      {
+       "text": "Mediterranean coast",
+       "meaning": "地中海沿岸",
+       "note": "地理位置表达"
+      },
+      {
+       "text": "shape daily life",
+       "meaning": "影响日常生活",
+       "note": "shape 在此表示塑造、影响"
+      }
+     ]
+    },
+    {
+     "en": "Many are asking whether there is a place for them in the new Syria.",
+     "zh": "许多人正在询问，新叙利亚是否有他们的位置。",
+     "tip": "主干：Many are asking whether...；听：whether 后面留意完整疑问内容。",
+     "focus": [
+      {
+       "text": "asking whether",
+       "meaning": "询问是否",
+       "note": "whether 引出间接疑问句"
+      },
+      {
+       "text": "a place for them",
+       "meaning": "他们的一席之地",
+       "note": "可指归属或容身之处"
+      }
+     ]
+    },
+    {
+     "en": "Their concerns come two years after the fall of the Assad regime.",
+     "zh": "他们的忧虑发生在阿萨德政权倒台两年之后。",
+     "tip": "主干：Their concerns come；听：注意 come two years after 的连读。",
+     "focus": [
+      {
+       "text": "two years after",
+       "meaning": "两年之后",
+       "note": "用于说明事件发生的时间间隔"
+      },
+      {
+       "text": "the fall of the Assad regime",
+       "meaning": "阿萨德政权倒台",
+       "note": "fall 可指政权垮台"
+      }
+     ]
+    },
+    {
+     "en": "The report focuses on minorities grieving on Syria's Mediterranean coast.",
+     "zh": "这篇报道聚焦于在叙利亚地中海沿岸哀悼的少数群体。",
+     "tip": "主干：The report focuses on minorities；听：grieving 补充说明 minorities。",
+     "focus": [
+      {
+       "text": "focuses on minorities",
+       "meaning": "聚焦少数群体",
+       "note": "focus on 表示重点关注"
+      },
+      {
+       "text": "grieving on",
+       "meaning": "在……哀悼",
+       "note": "grieve 表示为失去亲人而悲伤"
+      }
+     ]
+    },
+    {
+     "en": "The violence has left families mourning loved ones, while also raising questions about belonging.",
+     "zh": "暴力事件让一些家庭失去亲人、陷入哀悼，同时也引发了有关归属感的疑问。",
+     "tip": "主干：The violence has left families mourning；听：while also 引出并列影响。",
+     "focus": [
+      {
+       "text": "left families mourning",
+       "meaning": "使家庭陷入哀悼",
+       "note": "leave + 宾语 + 形容词或分词"
+      },
+      {
+       "text": "questions about belonging",
+       "meaning": "关于归属感的疑问",
+       "note": "belonging 指归属感"
+      }
+     ]
+    },
+    {
+     "en": "For these communities, the central concern is whether they can belong in the new Syria.",
+     "zh": "对这些群体来说，核心担忧是他们能否在新叙利亚找到归属。",
+     "tip": "主干：the central concern is whether...；听：注意 whether 从句的重音。",
+     "focus": [
+      {
+       "text": "central concern",
+       "meaning": "核心担忧",
+       "note": "concern 表示忧虑或关注的问题"
+      },
+      {
+       "text": "belong in the new Syria",
+       "meaning": "在新叙利亚找到归属",
+       "note": "belong in 表示适合融入某个地方"
+      }
+     ]
+    },
+    {
+     "en": "Their questions point to an uncertain future for minorities after the regime's fall.",
+     "zh": "他们的疑问指向阿萨德政权倒台后少数群体不确定的未来。",
+     "tip": "主干：Their questions point to a future；听：point to 连读，注意 uncertain 重音。",
+     "focus": [
+      {
+       "text": "point to an uncertain future",
+       "meaning": "指向不确定的未来",
+       "note": "point to 可表示显示或暗示"
+      },
+      {
+       "text": "after the regime's fall",
+       "meaning": "政权倒台之后",
+       "note": "用于交代事件背景"
+      }
+     ]
+    },
+    {
+     "en": "What comes next is whether the new Syria will offer them a place to belong.",
+     "zh": "接下来值得关注的是，新叙利亚是否会给他们一个可以归属的地方。",
+     "tip": "主干：What comes next is whether...；听：will 弱读，重读 offer 和 belong。",
+     "focus": [
+      {
+       "text": "What comes next",
+       "meaning": "接下来会怎样",
+       "note": "常用于引出后续关注点"
+      },
+      {
+       "text": "a place to belong",
+       "meaning": "一个可以归属的地方",
+       "note": "强调接纳和归属"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where are the Syrian minorities mentioned in the report living?",
+     "options": [
+      "Along Syria's Mediterranean coast",
+      "In the country's capital",
+      "Across the desert",
+      "Outside Syria"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，这些少数群体生活在叙利亚地中海沿岸。"
+    },
+    {
+     "q": "What are many minorities questioning?",
+     "options": [
+      "Whether the coast will change its name",
+      "Whether there is a place for them in the new Syria",
+      "Whether the Assad regime will return",
+      "Whether they should leave the Mediterranean"
+     ],
+     "answer": 1,
+     "explainZh": "他们在质疑新叙利亚是否有他们的位置。"
+    }
+   ]
+  },
+  {
+   "id": "1bzs5an",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-07T03:29:55.000Z",
+   "title": "Wall Street Shares Begin 23-Hour Trading in Asia",
+   "titleZh": "华尔街股票在亚洲开启每日23小时交易",
+   "summaryZh": "华尔街股票开始实行每天23小时交易，亚洲主要金融中心的投资者如今更容易在工作时间交易美国股票。这一变化让投资者能在自己的工作日参与美股交易。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A new system for trading Wall Street shares for 23 hours a day has begun in Asia.",
+     "zh": "一种每天可交易华尔街股票23小时的新系统已在亚洲启动。",
+     "tip": "主干：A new system has begun；听：注意 for 后接交易时长。",
+     "focus": [
+      {
+       "text": "a new system",
+       "meaning": "一种新系统",
+       "note": "常用于介绍新推出的安排。"
+      },
+      {
+       "text": "has begun in Asia",
+       "meaning": "已在亚洲启动",
+       "note": "现在完成时表示新近发生的事。"
+      }
+     ]
+    },
+    {
+     "en": "The change makes it easier for investors in key Asian financial hubs to trade US shares.",
+     "zh": "这一变化让亚洲主要金融中心的投资者更容易交易美国股票。",
+     "tip": "主干：The change makes it easier；听：注意 makes it 的连读。",
+     "focus": [
+      {
+       "text": "makes it easier",
+       "meaning": "使……更容易",
+       "note": "make it + 形容词，说明某事变得如何。"
+      },
+      {
+       "text": "financial hubs",
+       "meaning": "金融中心",
+       "note": "指金融活动集中的城市或地区。"
+      }
+     ]
+    },
+    {
+     "en": "They can now trade during their own working day, rather than waiting for another time.",
+     "zh": "他们现在可以在自己的工作日交易，而不必等到其他时间。",
+     "tip": "主干：They can now trade；听：重读 working day 和 rather than。",
+     "focus": [
+      {
+       "text": "during their own working day",
+       "meaning": "在他们自己的工作日里",
+       "note": "during 后接一段时间。"
+      },
+      {
+       "text": "rather than",
+       "meaning": "而不是",
+       "note": "用于对比两种选择。"
+      }
+     ]
+    },
+    {
+     "en": "The shares involved are US shares, while the investors are based in important Asian markets.",
+     "zh": "涉及的是美国股票，而投资者位于重要的亚洲市场。",
+     "tip": "主干：The shares are US shares；听：注意 while 引出的对比。",
+     "focus": [
+      {
+       "text": "the shares involved",
+       "meaning": "涉及的股票",
+       "note": "involved 放在名词后作补充说明。"
+      },
+      {
+       "text": "based in",
+       "meaning": "位于；以……为基地",
+       "note": "常用于说明个人或机构所在地点。"
+      }
+     ]
+    },
+    {
+     "en": "The new trading hours connect Asian investors more closely with Wall Street.",
+     "zh": "新的交易时段让亚洲投资者与华尔街联系得更加紧密。",
+     "tip": "主干：The new trading hours connect investors；听：注意 closely 的重音。",
+     "focus": [
+      {
+       "text": "trading hours",
+       "meaning": "交易时段",
+       "note": "指市场开放交易的时间。"
+      }
+     ]
+    },
+    {
+     "en": "For investors, the key point is greater access to US shares during ordinary working hours.",
+     "zh": "对投资者来说，关键在于工作时间内能更方便地接触美国股票。",
+     "tip": "主干：The key point is greater access；听：注意 access to 的搭配。",
+     "focus": [
+      {
+       "text": "the key point",
+       "meaning": "关键点",
+       "note": "用于引出最重要的信息。"
+      },
+      {
+       "text": "ordinary working hours",
+       "meaning": "正常工作时间",
+       "note": "指日常上班时段。"
+      }
+     ]
+    },
+    {
+     "en": "This matters because investors in different regions do not share the same daily schedule.",
+     "zh": "这很重要，因为不同地区的投资者并不处于相同的日常作息时间。",
+     "tip": "主干：This matters because...；听：because 后是原因，语速可能稍快。",
+     "focus": [
+      {
+       "text": "This matters because",
+       "meaning": "这很重要，因为",
+       "note": "用于说明某事的重要性及原因。"
+      },
+      {
+       "text": "daily schedule",
+       "meaning": "日常作息安排",
+       "note": "schedule 指时间安排或日程。"
+      }
+     ]
+    },
+    {
+     "en": "The launch could make following and trading US shares more convenient for Asian investors.",
+     "zh": "这一安排可能让亚洲投资者更方便地关注和交易美国股票。",
+     "tip": "主干：The launch could make trading more convenient；听：could 表示可能性。",
+     "focus": [
+      {
+       "text": "The launch",
+       "meaning": "此次推出；启动",
+       "note": "常指新计划或服务正式开始。"
+      },
+      {
+       "text": "more convenient",
+       "meaning": "更加方便",
+       "note": "用于比较便利程度。"
+      }
+     ]
+    },
+    {
+     "en": "The next thing to watch is how investors use this access during their working day.",
+     "zh": "接下来值得关注的是，投资者会如何在工作日利用这一交易渠道。",
+     "tip": "主干：The next thing to watch is...；听：注意 how 引导的从句。",
+     "focus": [
+      {
+       "text": "the next thing to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "新闻报道常用来引出后续观察点。"
+      },
+      {
+       "text": "use this access",
+       "meaning": "利用这一渠道",
+       "note": "use 表示使用，access 指进入或参与的机会。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What has begun in Asia?",
+     "options": [
+      "A new system for trading Wall Street shares for 23 hours a day",
+      "A new Asian stock exchange",
+      "A change to US investors' working hours",
+      "A ban on trading US shares"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，一种每天可交易华尔街股票23小时的新系统已在亚洲启动。"
+    },
+    {
+     "q": "What is a key benefit for investors in Asian financial hubs?",
+     "options": [
+      "They can trade US shares during their own working day more easily",
+      "They can trade every kind of share without limits",
+      "They no longer need financial markets",
+      "They can choose US share prices"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，亚洲主要金融中心的投资者更容易在自己的工作日交易美国股票。"
+    }
+   ]
+  }
+ ]
+}
