@@ -1,0 +1,1854 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T08:01:22.890Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1mzgzgh",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "publishedAt": "2026-12-07T21:23:35.000Z",
+   "title": "Nvidia Deal Helped DeepSeek Train a Frontier AI Model",
+   "titleZh": "英伟达协议助力深度求索训练前沿人工智能模型",
+   "summaryZh": "深度求索称，它在2024年训练前沿大语言模型时，使用了受英伟达与中国政府秘密协议约束的技术。这一说法引发关注，因为相关技术可能影响中国人工智能实验室追赶前沿模型的进程。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "DeepSeek said it used Nvidia technology to train a frontier large language model in 2024.",
+     "zh": "深度求索称，它在2024年使用英伟达技术训练了一个前沿大语言模型。",
+     "tip": "主干是 DeepSeek said it used technology；听：注意 train a 连读。",
+     "focus": [
+      {
+       "text": "frontier large language model",
+       "meaning": "前沿大语言模型",
+       "note": "描述能力处于前沿的语言模型。"
+      },
+      {
+       "text": "used Nvidia technology",
+       "meaning": "使用英伟达技术",
+       "note": "used 后接名词，说明所用资源。"
+      }
+     ]
+    },
+    {
+     "en": "The technology was covered by a secret deal between Nvidia and the Chinese government.",
+     "zh": "这项技术受英伟达与中国政府之间的一项秘密协议约束。",
+     "tip": "主干是 The technology was covered；听：重读 secret deal。",
+     "focus": [
+      {
+       "text": "covered by a secret deal",
+       "meaning": "受一项秘密协议约束",
+       "note": "被动结构，说明协议涵盖某事。"
+      },
+      {
+       "text": "between Nvidia and the Chinese government",
+       "meaning": "在英伟达与中国政府之间",
+       "note": "between 用于连接双方。"
+      }
+     ]
+    },
+    {
+     "en": "The claim links DeepSeek’s model training to an agreement involving Nvidia and Beijing regulators.",
+     "zh": "这一说法将深度求索的模型训练与一项涉及英伟达和北京监管机构的协议联系起来。",
+     "tip": "主干是 The claim links training to an agreement；听：links to 连读。",
+     "focus": [
+      {
+       "text": "Beijing regulators",
+       "meaning": "北京监管机构",
+       "note": "regulators 指负责监管的机构。"
+      }
+     ]
+    },
+    {
+     "en": "The report says DeepSeek used the technology while building a frontier model in 2024.",
+     "zh": "报道说，深度求索在2024年构建前沿模型时使用了这项技术。",
+     "tip": "主干是 DeepSeek used the technology；听：注意 while building 的弱读。",
+     "focus": [
+      {
+       "text": "used the technology",
+       "meaning": "使用了这项技术",
+       "note": "used 描述过去发生的使用行为。"
+      },
+      {
+       "text": "building a frontier model",
+       "meaning": "构建前沿模型",
+       "note": "building 在此表示开发或训练模型。"
+      }
+     ]
+    },
+    {
+     "en": "The summary does not identify the technology or explain the deal’s terms.",
+     "zh": "摘要没有说明这项技术具体是什么，也没有解释协议的条款。",
+     "tip": "主干是 The summary does not identify or explain；听：does not 常弱读。",
+     "focus": [
+      {
+       "text": "does not identify",
+       "meaning": "没有说明",
+       "note": "identify 在此表示明确指出。"
+      },
+      {
+       "text": "the deal’s terms",
+       "meaning": "协议条款",
+       "note": "terms 指协议或合同的具体条件。"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia makes advanced computing technology, which is widely used in artificial intelligence work.",
+     "zh": "英伟达生产先进计算技术，这类技术广泛用于人工智能工作。",
+     "tip": "主干是 Nvidia makes technology；听：which 后稍作停顿。",
+     "focus": [
+      {
+       "text": "advanced computing technology",
+       "meaning": "先进计算技术",
+       "note": "描述高性能计算相关技术。"
+      },
+      {
+       "text": "widely used in",
+       "meaning": "广泛用于",
+       "note": "常用于说明某事物的普遍用途。"
+      }
+     ]
+    },
+    {
+     "en": "Access to computing technology can matter when teams train large AI models.",
+     "zh": "团队训练大型人工智能模型时，能否获得计算技术可能十分重要。",
+     "tip": "主干是 Access can matter；听：重读 access 和 train。",
+     "focus": [
+      {
+       "text": "access to computing technology",
+       "meaning": "获得计算技术的机会",
+       "note": "access to 表示获取或使用某物的机会。"
+      },
+      {
+       "text": "train large AI models",
+       "meaning": "训练大型人工智能模型",
+       "note": "train 在此指用数据训练模型。"
+      }
+     ]
+    },
+    {
+     "en": "The story matters because it connects a major technology company with China’s AI research.",
+     "zh": "这一报道之所以重要，是因为它将一家大型科技公司与中国的人工智能研究联系起来。",
+     "tip": "主干是 The story matters because it connects；听：because 后注意重音。",
+     "focus": [
+      {
+       "text": "The story matters",
+       "meaning": "这一报道很重要",
+       "note": "用于说明新闻的意义。"
+      },
+      {
+       "text": "connects a major technology company with",
+       "meaning": "将一家大型科技公司与……联系起来",
+       "note": "connect A with B 表示建立联系。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for more details about the technology and how the agreement affected access.",
+     "zh": "接下来可关注有关这项技术以及该协议如何影响获取渠道的更多细节。",
+     "tip": "主干是 Watch for more details；听：how the agreement 弱读并连读。",
+     "focus": [
+      {
+       "text": "Watch for more details",
+       "meaning": "留意更多细节",
+       "note": "新闻中常用来提示后续关注内容。"
+      },
+      {
+       "text": "affected access",
+       "meaning": "影响了获取渠道",
+       "note": "affect 表示对某事产生影响。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did DeepSeek say it used to train its model?",
+     "options": [
+      "Technology connected to a secret deal",
+      "A new type of training data",
+      "A public agreement with Beijing",
+      "A model made by regulators"
+     ],
+     "answer": 0,
+     "explainZh": "摘要称，深度求索使用了受英伟达与中国政府秘密协议约束的技术。"
+    },
+    {
+     "q": "When did DeepSeek say it trained the frontier model?",
+     "options": [
+      "In 2022",
+      "In 2023",
+      "In 2024",
+      "The summary does not say"
+     ],
+     "answer": 2,
+     "explainZh": "摘要明确提到，深度求索在2024年训练了前沿大语言模型。"
+    }
+   ]
+  },
+  {
+   "id": "1fh1ndt",
+   "category": "ai",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "publishedAt": "2026-12-07T11:21:08.000Z",
+   "title": "OpenAI’s Chief Scientist Calls for a Stopping Point",
+   "titleZh": "OpenAI首席科学家呼吁设定停止点",
+   "summaryZh": "OpenAI首席科学家雅库布·帕乔茨基表示，他越来越担忧人工智能的未来，并警告可能出现竞赛。如何避免不受约束的发展，成为值得关注的问题。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI’s chief scientist says the world must establish a stopping point for artificial intelligence.",
+     "zh": "OpenAI首席科学家表示，世界必须为人工智能设定一个停止点。",
+     "tip": "主干：scientist says the world must establish；听：重读 stopping point。",
+     "focus": [
+      {
+       "text": "establish a stopping point",
+       "meaning": "设定一个停止点",
+       "note": "establish 后接需要建立或制定的事物。"
+      }
+     ]
+    },
+    {
+     "en": "That warning comes from Jakub Pachocki, the company’s chief scientist.",
+     "zh": "这一警告来自该公司首席科学家雅库布·帕乔茨基。",
+     "tip": "主干：That warning comes from Pachocki；听：注意 company’s 的弱读。",
+     "focus": [
+      {
+       "text": "That warning comes from",
+       "meaning": "这一警告来自",
+       "note": "常用于介绍消息或观点的来源。"
+      }
+     ]
+    },
+    {
+     "en": "He says he feels more worried about the future each time they speak.",
+     "zh": "他说，每次交谈时，他对未来的担忧都比上一次更深。",
+     "tip": "主干：He says he feels more worried；听：注意 more worried 的重音。",
+     "focus": [
+      {
+       "text": "more worried about the future",
+       "meaning": "更加担忧未来",
+       "note": "worried about 后接担忧的对象。"
+      }
+     ]
+    },
+    {
+     "en": "His greatest concern is that AI development could become an arms race.",
+     "zh": "他最担心的是，人工智能的发展可能演变成一场军备竞赛。",
+     "tip": "主干：His greatest concern is；听：that 后是担忧的内容。",
+     "focus": [
+      {
+       "text": "become an arms race",
+       "meaning": "演变成一场军备竞赛",
+       "note": "become 后接名词，描述变化结果。"
+      }
+     ]
+    },
+    {
+     "en": "An arms race means competitors may rush to build systems before considering the risks.",
+     "zh": "军备竞赛意味着竞争者可能急于开发系统，而不先考虑风险。",
+     "tip": "主干：competitors may rush；听：注意 before 后接动词-ing。",
+     "focus": [
+      {
+       "text": "rush to build systems",
+       "meaning": "急于开发系统",
+       "note": "rush to do 表示急着做某事。"
+      },
+      {
+       "text": "considering the risks",
+       "meaning": "考虑风险",
+       "note": "consider 后常接名词或动词-ing。"
+      }
+     ]
+    },
+    {
+     "en": "Pachocki also warns that unchecked development could lead to dangerous systems.",
+     "zh": "帕乔茨基还警告说，不受约束的发展可能导致危险系统。",
+     "tip": "主干：Pachocki warns that development could lead；听：注意 could 的弱读。",
+     "focus": [
+      {
+       "text": "unchecked development",
+       "meaning": "不受约束的发展",
+       "note": "unchecked 表示未受到控制或限制。"
+      },
+      {
+       "text": "lead to dangerous systems",
+       "meaning": "导致危险系统",
+       "note": "lead to 后接名词或名词短语。"
+      }
+     ]
+    },
+    {
+     "en": "The comments reflect broader concerns about how quickly AI is advancing.",
+     "zh": "这些言论反映了人们对人工智能发展速度的更广泛担忧。",
+     "tip": "主干：The comments reflect concerns；听：注意 how quickly 引出的内容。",
+     "focus": [
+      {
+       "text": "broader concerns",
+       "meaning": "更广泛的担忧",
+       "note": "broader 表示范围更广。"
+      },
+      {
+       "text": "AI is advancing",
+       "meaning": "人工智能正在发展",
+       "note": "advance 可表示技术进步。"
+      }
+     ]
+    },
+    {
+     "en": "The issue matters because competition may encourage faster development without enough caution.",
+     "zh": "这个问题很重要，因为竞争可能推动更快的发展，却缺乏足够谨慎。",
+     "tip": "主干：The issue matters because competition may encourage；听：without enough caution 表示缺少谨慎。",
+     "focus": [
+      {
+       "text": "encourage faster development",
+       "meaning": "推动更快的发展",
+       "note": "encourage 可表示促使某事发生。"
+      },
+      {
+       "text": "without enough caution",
+       "meaning": "缺乏足够谨慎",
+       "note": "without 后接名词或名词短语。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further discussion of where a stopping point should be set.",
+     "zh": "接下来值得关注的是，关于停止点应设在哪里的进一步讨论。",
+     "tip": "主干：Watch for further discussion；听：where 引出讨论的具体问题。",
+     "focus": [
+      {
+       "text": "further discussion",
+       "meaning": "进一步讨论",
+       "note": "further 表示更多或后续的。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Pachocki most concerned about?",
+     "options": [
+      "An AI arms race",
+      "A shortage of computer systems",
+      "A delay in publishing research",
+      "A lack of public interest"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，他最担心人工智能发展进入军备竞赛。"
+    },
+    {
+     "q": "What could unchecked development lead to, according to Pachocki?",
+     "options": [
+      "More public meetings",
+      "Dangerous systems",
+      "A stopping point",
+      "Slower competition"
+     ],
+     "answer": 1,
+     "explainZh": "摘要提到，他担心不受约束的发展可能导致某些系统；简报概括为危险系统。"
+    }
+   ]
+  },
+  {
+   "id": "ej43om",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "publishedAt": "2026-12-07T18:26:12.000Z",
+   "title": "Major Tech Firms Back Standards to Connect AI Agents",
+   "titleZh": "科技巨头支持连接人工智能代理的标准",
+   "summaryZh": "OpenAI、英伟达、微软和 Notion 支持一项新计划，承诺采用标准，让不同平台的人工智能代理能够互通。此举旨在共享技能、插件和指令，后续值得关注这些标准如何落实。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI, Nvidia, Microsoft, and Notion are backing an initiative to connect AI agents across platforms.",
+     "zh": "OpenAI、英伟达、微软和 Notion 正在支持一项旨在连接不同平台人工智能代理的计划。",
+     "tip": "主干：四家公司支持一项计划；听：注意 connect 与 agents 的重读。",
+     "focus": [
+      {
+       "text": "backing an initiative",
+       "meaning": "支持一项计划",
+       "note": "常用于描述机构对项目的支持。"
+      },
+      {
+       "text": "across platforms",
+       "meaning": "跨平台",
+       "note": "表示涉及多个不同平台。"
+      }
+     ]
+    },
+    {
+     "en": "The companies announced their commitment on Monday, according to the report.",
+     "zh": "据报道，这些公司于周一宣布了这一承诺。",
+     "tip": "主干：公司宣布了承诺；听：their commitment 中注意弱读连接。",
+     "focus": [
+      {
+       "text": "announced their commitment",
+       "meaning": "宣布了承诺",
+       "note": "常用于正式发布或声明。"
+      }
+     ]
+    },
+    {
+     "en": "They will adopt new and existing standards called Interoperable Context.",
+     "zh": "它们将采用名为“互操作上下文”的现有及新标准。",
+     "tip": "主干：它们将采用标准；听：new and existing 连读，called 引出名称。",
+     "focus": [
+      {
+       "text": "new and existing",
+       "meaning": "新的和现有的",
+       "note": "常用于概括新旧两类事物。"
+      }
+     ]
+    },
+    {
+     "en": "These standards aim to let different AI agents share skills, plugins, and instructions.",
+     "zh": "这些标准旨在让不同的人工智能代理共享技能、插件和指令。",
+     "tip": "主干：标准旨在让代理共享内容；听：注意 share 后的并列项。",
+     "focus": [
+      {
+       "text": "aim to let",
+       "meaning": "旨在让",
+       "note": "常用于说明某事的目标。"
+      },
+      {
+       "text": "share skills, plugins, and instructions",
+       "meaning": "共享技能、插件和指令",
+       "note": "列出代理之间可共享的内容。"
+      }
+     ]
+    },
+    {
+     "en": "The agents may operate on separate platforms, but the standards could help them work together.",
+     "zh": "这些代理可能运行在不同平台上，但这些标准或许能帮助它们协同工作。",
+     "tip": "主干：标准或许能帮助它们协作；听：but 前后形成转折。",
+     "focus": [
+      {
+       "text": "separate platforms",
+       "meaning": "不同的平台",
+       "note": "强调彼此分开的平台。"
+      },
+      {
+       "text": "work together",
+       "meaning": "协同工作",
+       "note": "常见表达，表示共同完成任务。"
+      }
+     ]
+    },
+    {
+     "en": "Interoperability means that different systems can exchange information or work with one another.",
+     "zh": "互操作性是指不同系统能够交换信息或彼此协作。",
+     "tip": "主干：互操作性意味着系统可以交流或协作；听：注意 can 的弱读。",
+     "focus": [
+      {
+       "text": "exchange information",
+       "meaning": "交换信息",
+       "note": "常用于描述系统间的数据交流。"
+      },
+      {
+       "text": "work with one another",
+       "meaning": "彼此协作",
+       "note": "one another 表示互相。"
+      }
+     ]
+    },
+    {
+     "en": "For AI tools, shared standards may make it easier to move useful capabilities between services.",
+     "zh": "对于人工智能工具而言，共享标准或许能让实用功能更容易在不同服务间转移。",
+     "tip": "主干：共享标准可能让功能更容易转移；听：may make it easier 中 may 弱读。",
+     "focus": [
+      {
+       "text": "shared standards",
+       "meaning": "共享标准",
+       "note": "指多个参与方共同采用的标准。"
+      },
+      {
+       "text": "move useful capabilities",
+       "meaning": "转移实用功能",
+       "note": "move 在此指让功能跨服务使用。"
+      }
+     ]
+    },
+    {
+     "en": "The initiative brings together major technology companies and Notion around a shared approach.",
+     "zh": "这项计划让大型科技公司和 Notion 围绕共同方案展开合作。",
+     "tip": "主干：计划让各方围绕共同方案合作；听：注意 brings together 的重音。",
+     "focus": [
+      {
+       "text": "brings together",
+       "meaning": "汇集；促成合作",
+       "note": "常用于描述让不同参与者聚在一起。"
+      },
+      {
+       "text": "a shared approach",
+       "meaning": "共同方案",
+       "note": "表示参与方采用相同思路。"
+      }
+     ]
+    },
+    {
+     "en": "The next thing to watch is how the companies put these standards into practice.",
+     "zh": "接下来值得关注的是这些公司将如何落实这些标准。",
+     "tip": "主干：关注公司如何落实标准；听：how 引出间接疑问从句。",
+     "focus": [
+      {
+       "text": "the next thing to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "新闻报道中用于引出后续观察点。"
+      },
+      {
+       "text": "put these standards into practice",
+       "meaning": "落实这些标准",
+       "note": "put into practice 表示付诸实施。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do the companies commit to adopting?",
+     "options": [
+      "A single AI agent",
+      "New and existing Interoperable Context standards",
+      "A new social network",
+      "A shared computer system"
+     ],
+     "answer": 1,
+     "explainZh": "报道说，这些公司承诺采用新的及现有的“互操作上下文”标准。"
+    },
+    {
+     "q": "What are the standards intended to help AI agents share?",
+     "options": [
+      "Skills, plugins, and instructions",
+      "Hardware, offices, and staff",
+      "Prices, schedules, and advertisements",
+      "Passwords, devices, and accounts"
+     ],
+     "answer": 0,
+     "explainZh": "这些标准旨在让不同人工智能代理共享技能、插件和指令。"
+    }
+   ]
+  },
+  {
+   "id": "1rt325w",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "publishedAt": "2026-12-07T15:47:33.000Z",
+   "title": "OpenAI Seeks to Dismiss Tumbler Ridge Shooting Lawsuits",
+   "titleZh": "OpenAI寻求驳回图姆布勒岭校园枪击案诉讼",
+   "summaryZh": "OpenAI寻求驳回与图姆布勒岭校园枪击案有关的诉讼，并否认承担法律责任。此前，联邦法官驳回了OpenAI封存部分ChatGPT对话内容的请求，这使诉讼中的相关内容受到关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI is seeking to dismiss lawsuits connected to the Tumbler Ridge school shooting.",
+     "zh": "OpenAI正寻求驳回与图姆布勒岭校园枪击案有关的诉讼。",
+     "tip": "主干是 OpenAI is seeking；听：注意 connected to 的连读。",
+     "focus": [
+      {
+       "text": "seeking to dismiss",
+       "meaning": "寻求驳回",
+       "note": "常用于描述法律诉讼中的请求。"
+      },
+      {
+       "text": "connected to",
+       "meaning": "与……有关",
+       "note": "用于说明事件之间的关联。"
+      }
+     ]
+    },
+    {
+     "en": "The company denies legal responsibility in the cases.",
+     "zh": "该公司否认在这些案件中承担法律责任。",
+     "tip": "主干是 The company denies responsibility；听：重读 denies 和 responsibility。",
+     "focus": [
+      {
+       "text": "denies legal responsibility",
+       "meaning": "否认法律责任",
+       "note": "法律报道中的常见表达。"
+      },
+      {
+       "text": "in the cases",
+       "meaning": "在这些案件中",
+       "note": "说明责任争议所涉及的范围。"
+      }
+     ]
+    },
+    {
+     "en": "The lawsuits concern the Tumbler Ridge school shooting.",
+     "zh": "这些诉讼涉及图姆布勒岭校园枪击案。",
+     "tip": "主干是 The lawsuits concern the shooting；听：注意 concern 的重音。",
+     "focus": [
+      {
+       "text": "lawsuits concern",
+       "meaning": "诉讼涉及",
+       "note": "concern 在这里表示与某事有关。"
+      },
+      {
+       "text": "school shooting",
+       "meaning": "校园枪击案",
+       "note": "描述发生在学校的枪击事件。"
+      }
+     ]
+    },
+    {
+     "en": "The legal move came days after a federal judge rejected another OpenAI request.",
+     "zh": "这一法律行动发生在联邦法官驳回OpenAI另一项请求的数天之后。",
+     "tip": "主干是 The legal move came；听：弱读 after，重读 days 和 rejected。",
+     "focus": [
+      {
+       "text": "came days after",
+       "meaning": "发生在数天之后",
+       "note": "用于交代事件发生的先后顺序。"
+      },
+      {
+       "text": "federal judge rejected",
+       "meaning": "联邦法官驳回",
+       "note": "常见法律报道搭配。"
+      }
+     ]
+    },
+    {
+     "en": "OpenAI had asked to keep excerpts of ChatGPT conversations under seal.",
+     "zh": "OpenAI曾请求将部分ChatGPT对话内容封存。",
+     "tip": "主干是 OpenAI had asked；听：注意 had asked 中的辅音连读。",
+     "focus": [
+      {
+       "text": "keep excerpts",
+       "meaning": "将部分内容保留",
+       "note": "此处指要求不公开对话摘录。"
+      },
+      {
+       "text": "under seal",
+       "meaning": "封存，不公开",
+       "note": "法律语境中表示材料不对外公开。"
+      }
+     ]
+    },
+    {
+     "en": "The judge rejected that bid, so the excerpts were not kept under seal.",
+     "zh": "法官驳回了这一请求，因此这些摘录没有被封存。",
+     "tip": "主干是 The judge rejected that bid；听：注意 so 引出的结果。",
+     "focus": [
+      {
+       "text": "rejected that bid",
+       "meaning": "驳回这一请求",
+       "note": "bid 在这里指正式提出的申请。"
+      },
+      {
+       "text": "kept under seal",
+       "meaning": "被封存",
+       "note": "常用于描述法律文件的保密状态。"
+      }
+     ]
+    },
+    {
+     "en": "The two legal developments are linked to the same school shooting lawsuits.",
+     "zh": "这两项法律进展都与同一组校园枪击案诉讼有关。",
+     "tip": "主干是 The developments are linked；听：linked to 中的 d 与 t 连读。",
+     "focus": [
+      {
+       "text": "legal developments",
+       "meaning": "法律进展",
+       "note": "概括案件中发生的新情况。"
+      },
+      {
+       "text": "linked to",
+       "meaning": "与……相关联",
+       "note": "表示两件事存在关联。"
+      }
+     ]
+    },
+    {
+     "en": "The case matters because it combines a shooting with questions about ChatGPT conversations.",
+     "zh": "此案之所以重要，是因为它将枪击案与ChatGPT对话内容相关问题联系起来。",
+     "tip": "主干是 The case matters；听：because 后是原因，重读 shooting 和 conversations。",
+     "focus": [
+      {
+       "text": "The case matters",
+       "meaning": "此案很重要",
+       "note": "用于引出事件的重要性。"
+      },
+      {
+       "text": "questions about",
+       "meaning": "关于……的问题",
+       "note": "用于概括尚待厘清的议题。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for how the lawsuits and the disputed conversations are handled next.",
+     "zh": "接下来应关注这些诉讼以及有争议的对话内容将如何处理。",
+     "tip": "主干是 Watch for；听：注意 how 引导的从句及句尾重音。",
+     "focus": [
+      {
+       "text": "Watch for",
+       "meaning": "留意，关注",
+       "note": "新闻结尾常用来提示后续发展。"
+      },
+      {
+       "text": "handled next",
+       "meaning": "接下来如何处理",
+       "note": "用于关注后续处置方式。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is OpenAI seeking to do with the Tumbler Ridge school shooting lawsuits?",
+     "options": [
+      "Dismiss them",
+      "Move them to another court",
+      "Keep them under seal",
+      "Settle them immediately"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，OpenAI正寻求驳回这些诉讼。"
+    },
+    {
+     "q": "What did the federal judge reject?",
+     "options": [
+      "OpenAI's request to dismiss the lawsuits",
+      "A request to keep excerpts of ChatGPT conversations under seal",
+      "The lawsuits themselves",
+      "A request to publish a court decision"
+     ],
+     "answer": 1,
+     "explainZh": "联邦法官驳回了OpenAI封存部分ChatGPT对话摘录的请求。"
+    }
+   ]
+  },
+  {
+   "id": "e9qlp9",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "publishedAt": "2026-12-06T16:21:15.000Z",
+   "title": "YouTube Moves to Demonetize AI-Generated Music",
+   "titleZh": "YouTube开始取消AI生成音乐的收益资格",
+   "summaryZh": "YouTube将在其平台上取消AI生成音乐的收益资格，并推出检测AI模仿艺人声音的工具。此举发生在其他流媒体平台采取限制措施之后，音乐版权收益如何分配值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "YouTube is taking steps to demonetize AI-generated music across its platforms.",
+     "zh": "YouTube正在采取措施，取消其各个平台上AI生成音乐的收益资格。",
+     "tip": "主干是 YouTube is taking steps；听：连读 across its。",
+     "focus": [
+      {
+       "text": "taking steps",
+       "meaning": "采取措施",
+       "note": "常用于描述开始行动。"
+      },
+      {
+       "text": "across its platforms",
+       "meaning": "在其各个平台上",
+       "note": "表示涉及多个平台。"
+      }
+     ]
+    },
+    {
+     "en": "The move comes as other streaming services have also changed how they handle such music.",
+     "zh": "此举发生之际，其他流媒体服务也已改变处理这类音乐的方式。",
+     "tip": "主干是 The move comes；听：弱读 as other。",
+     "focus": [
+      {
+       "text": "streaming services",
+       "meaning": "流媒体服务",
+       "note": "指在线提供音乐等内容的平台。"
+      },
+      {
+       "text": "handle such music",
+       "meaning": "处理这类音乐",
+       "note": "handle 在此表示应对或管理。"
+      }
+     ]
+    },
+    {
+     "en": "Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+     "zh": "Tidal和Deezer已采取措施，将大多数完全由AI生成的音乐移出其版税分配池。",
+     "tip": "主干是 Tidal and Deezer have taken steps；听：重读 remove 和 royalty pools。",
+     "focus": [
+      {
+       "text": "fully AI-generated music",
+       "meaning": "完全由AI生成的音乐",
+       "note": "fully 修饰 AI-generated。"
+      },
+      {
+       "text": "royalty pools",
+       "meaning": "版税分配池",
+       "note": "指平台用于分配版税的资金池。"
+      }
+     ]
+    },
+    {
+     "en": "YouTube is also launching a tool to detect likenesses and flag AI imitators.",
+     "zh": "YouTube还将推出一款工具，用于检测相似身份特征并标记AI模仿者。",
+     "tip": "主干是 YouTube is launching a tool；听：连读 tool to。",
+     "focus": [
+      {
+       "text": "launching a tool",
+       "meaning": "推出一款工具",
+       "note": "launch 常用于产品或服务上线。"
+      },
+      {
+       "text": "flag AI imitators",
+       "meaning": "标记AI模仿者",
+       "note": "flag 在此表示标出以便审查。"
+      }
+     ]
+    },
+    {
+     "en": "The tool is designed to identify imitators who steal artists' voices.",
+     "zh": "该工具旨在识别盗用艺人声音的模仿者。",
+     "tip": "主干是 The tool is designed；听：重读 steal 和 artists' voices。",
+     "focus": [
+      {
+       "text": "designed to identify",
+       "meaning": "旨在识别",
+       "note": "常用于说明工具的用途。"
+      },
+      {
+       "text": "steal artists' voices",
+       "meaning": "盗用艺人的声音",
+       "note": "steal 在此表示未经许可使用。"
+      }
+     ]
+    },
+    {
+     "en": "YouTube already had likeness detection for videos before this new tool was announced.",
+     "zh": "在宣布这款新工具之前，YouTube已经有用于视频的相似身份特征检测功能。",
+     "tip": "主干是 YouTube already had likeness detection；听：弱读 for 和 was。",
+     "focus": [
+      {
+       "text": "likeness detection",
+       "meaning": "相似身份特征检测",
+       "note": "指识别相似外貌或声音的技术。"
+      },
+      {
+       "text": "for videos",
+       "meaning": "用于视频",
+       "note": "for 表示用途。"
+      }
+     ]
+    },
+    {
+     "en": "Other streaming platforms have also acted against fully AI-generated music in their royalty systems.",
+     "zh": "其他流媒体平台也已在其版税系统中采取措施，限制完全由AI生成的音乐。",
+     "tip": "主干是 Other platforms have acted；听：重读 acted 和 royalty systems。",
+     "focus": [
+      {
+       "text": "acted against",
+       "meaning": "采取措施反对",
+       "note": "表示采取行动限制某事。"
+      },
+      {
+       "text": "royalty systems",
+       "meaning": "版税系统",
+       "note": "指管理版税分配的机制。"
+      }
+     ]
+    },
+    {
+     "en": "These changes matter because they affect how AI music and artists' work are treated online.",
+     "zh": "这些变化很重要，因为它们会影响AI音乐和艺人作品在网上如何被处理。",
+     "tip": "主干是 These changes matter；听：because 后说明原因，注意重读 affect。",
+     "focus": [
+      {
+       "text": "These changes matter",
+       "meaning": "这些变化很重要",
+       "note": "常用于引出影响。"
+      },
+      {
+       "text": "treated online",
+       "meaning": "在网上被处理",
+       "note": "treated 为被动语态的一部分。"
+      }
+     ]
+    },
+    {
+     "en": "Listeners and creators will be watching how YouTube applies its new policy and detection tool.",
+     "zh": "听众和创作者将关注YouTube如何实施新政策并使用检测工具。",
+     "tip": "主干是 Listeners and creators will be watching；听：弱读 will。",
+     "focus": [
+      {
+       "text": "watching how",
+       "meaning": "关注如何",
+       "note": "后接宾语从句，表示留意进展。"
+      },
+      {
+       "text": "applies its new policy",
+       "meaning": "实施其新政策",
+       "note": "apply a policy 表示执行政策。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is YouTube doing to AI-generated music across its platforms?",
+     "options": [
+      "Removing it from every video",
+      "Demonetizing it",
+      "Adding it to royalty pools",
+      "Making it available only on Tidal"
+     ],
+     "answer": 1,
+     "explainZh": "材料指出，YouTube正在其各个平台上取消AI生成音乐的收益资格。"
+    },
+    {
+     "q": "What new tool is YouTube launching?",
+     "options": [
+      "A tool to detect AI imitators of artists' voices",
+      "A tool to create new music",
+      "A tool to remove all videos with music",
+      "A tool to calculate artists' royalties"
+     ],
+     "answer": 0,
+     "explainZh": "新工具用于检测并标记盗用艺人声音的AI模仿者。"
+    }
+   ]
+  },
+  {
+   "id": "1md9spf",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "publishedAt": "2026-12-07T14:00:00.000Z",
+   "title": "Cohere Updates Its Transcription Model and Launches a Nano Version",
+   "titleZh": "Cohere更新转录模型，并推出纳米版",
+   "summaryZh": "Cohere更新了其开源转录模型，并推出一个纳米版本。模型带有可清理语音的模式，适合听写使用。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Cohere has updated its open-source transcription model and launched a nano version.",
+     "zh": "Cohere更新了其开源转录模型，并推出了一个纳米版本。",
+     "tip": "主干：Cohere has updated and launched；听：注意updated与its之间的连读。",
+     "focus": [
+      {
+       "text": "open-source transcription model",
+       "meaning": "开源转录模型",
+       "note": "用于说明模型的类型。"
+      },
+      {
+       "text": "launched a nano version",
+       "meaning": "推出纳米版本",
+       "note": "launch表示正式推出产品或版本。"
+      }
+     ]
+    },
+    {
+     "en": "The update adds a mode designed to clean up speech for dictation.",
+     "zh": "这次更新增加了一种模式，旨在清理语音，适合听写。",
+     "tip": "主干：The update adds a mode；听：重读clean up和dictation。",
+     "focus": [
+      {
+       "text": "adds a mode",
+       "meaning": "增加一种模式",
+       "note": "常用于描述软件新增功能。"
+      },
+      {
+       "text": "clean up speech",
+       "meaning": "清理语音",
+       "note": "这里指改善语音内容或质量。"
+      }
+     ]
+    },
+    {
+     "en": "The company says this mode is suitable for people who dictate their words.",
+     "zh": "该公司表示，这种模式适合通过口述来输入文字的人。",
+     "tip": "主干：The company says this mode is suitable；听：who连接后面的定语从句。",
+     "focus": [
+      {
+       "text": "suitable for people",
+       "meaning": "适合人们使用",
+       "note": "suitable for后接人或事物。"
+      },
+      {
+       "text": "dictate their words",
+       "meaning": "口述文字",
+       "note": "dictate表示口述以便记录或转录。"
+      }
+     ]
+    },
+    {
+     "en": "Transcription models turn spoken language into written text.",
+     "zh": "转录模型会把口语转换成书面文字。",
+     "tip": "主干：Transcription models turn spoken language into written text；听：注意turn A into B结构。",
+     "focus": [
+      {
+       "text": "spoken language",
+       "meaning": "口语",
+       "note": "指说出来的语言。"
+      },
+      {
+       "text": "written text",
+       "meaning": "书面文字",
+       "note": "与spoken language相对。"
+      }
+     ]
+    },
+    {
+     "en": "A speech-cleaning mode can be useful when spoken input needs a clearer written form.",
+     "zh": "当语音输入需要转换成更清晰的书面形式时，语音清理模式可能会很有用。",
+     "tip": "主干：A mode can be useful；听：when引导条件，needs a连读自然。",
+     "focus": [
+      {
+       "text": "can be useful",
+       "meaning": "可能会有用",
+       "note": "用于说明某项功能的用途。"
+      },
+      {
+       "text": "spoken input",
+       "meaning": "语音输入",
+       "note": "指通过说话而非打字输入。"
+      }
+     ]
+    },
+    {
+     "en": "The nano version gives users another size option within Cohere's model offering.",
+     "zh": "纳米版本为用户在Cohere的模型产品中提供了另一种规模选择。",
+     "tip": "主干：The nano version gives users another option；听：注意gives users之间的连读。",
+     "focus": [
+      {
+       "text": "another size option",
+       "meaning": "另一种规模选择",
+       "note": "表示新增的规格或版本选择。"
+      },
+      {
+       "text": "model offering",
+       "meaning": "模型产品",
+       "note": "指公司提供的一系列模型或产品。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement highlights both a refreshed model and a smaller version.",
+     "zh": "这项公告同时突出了更新后的模型和一个更小的版本。",
+     "tip": "主干：The announcement highlights both A and B；听：both和and共同强调两项内容。",
+     "focus": [
+      {
+       "text": "highlights both",
+       "meaning": "同时突出",
+       "note": "常用于概括公告强调的重点。"
+      },
+      {
+       "text": "a smaller version",
+       "meaning": "一个更小的版本",
+       "note": "用于描述产品的较小规格。"
+      }
+     ]
+    },
+    {
+     "en": "For users, the key detail is the added speech-cleaning mode for dictation.",
+     "zh": "对用户来说，关键细节是新增的听写语音清理模式。",
+     "tip": "主干：the key detail is the mode；听：For users是句首提示语。",
+     "focus": [
+      {
+       "text": "the key detail",
+       "meaning": "关键细节",
+       "note": "用于指出最重要的信息。"
+      },
+      {
+       "text": "for dictation",
+       "meaning": "用于听写",
+       "note": "说明该功能的使用场景。"
+      }
+     ]
+    },
+    {
+     "en": "It remains to be seen how users will respond to the updated model and nano version.",
+     "zh": "用户将如何回应更新后的模型和纳米版本，仍有待观察。",
+     "tip": "主干：It remains to be seen；听：how引导宾语从句，updated model处重读。",
+     "focus": [
+      {
+       "text": "remains to be seen",
+       "meaning": "仍有待观察",
+       "note": "常用于表示结果尚不确定。"
+      },
+      {
+       "text": "respond to",
+       "meaning": "回应；对……作出反应",
+       "note": "后面接事物或变化。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What feature did the update add?",
+     "options": [
+      "A mode to clean speech for dictation",
+      "A voice translation tool",
+      "A system for writing code",
+      "A new video editing feature"
+     ],
+     "answer": 0,
+     "explainZh": "材料说明，这次更新加入了适合听写的语音清理模式。"
+    },
+    {
+     "q": "What else did Cohere launch?",
+     "options": [
+      "A voice assistant",
+      "A nano version",
+      "A translation service",
+      "A speech recording device"
+     ],
+     "answer": 1,
+     "explainZh": "标题和摘要提到，Cohere还推出了一个纳米版本。"
+    }
+   ]
+  },
+  {
+   "id": "fubo2i",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+   "publishedAt": "2026-12-07T12:09:08.000Z",
+   "title": "Eisenkot Seeks to Replace Netanyahu as Schumer Plans Retirement",
+   "titleZh": "艾森科特寻求取代内塔尼亚胡，舒默计划退休",
+   "summaryZh": "加迪·艾森科特称自己已获得足够支持，能够组建执政联盟并赶走本雅明·内塔尼亚胡。查克·舒默在获得参议院多数党领袖职位后表示，他将在2028年退休。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Gadi Eisenkot says he has enough support to form a government and replace Benjamin Netanyahu.",
+     "zh": "加迪·艾森科特称，他拥有足够支持，可以组建政府并取代本雅明·内塔尼亚胡。",
+     "tip": "主干是 Eisenkot says；听：to form a 连读。",
+     "focus": [
+      {
+       "text": "enough support",
+       "meaning": "足够的支持",
+       "note": "常用于描述政治支持。"
+      },
+      {
+       "text": "form a government",
+       "meaning": "组建政府",
+       "note": "政治新闻中的常见搭配。"
+      }
+     ]
+    },
+    {
+     "en": "His plan depends on building a governing coalition, which would push Netanyahu out of office.",
+     "zh": "他的计划取决于组建执政联盟，这将使内塔尼亚胡下台。",
+     "tip": "主干是 His plan depends；听：depends on 连读。",
+     "focus": [
+      {
+       "text": "governing coalition",
+       "meaning": "执政联盟",
+       "note": "指共同执政的政党联盟。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement signals a possible change in leadership in Israel.",
+     "zh": "这一消息预示着以色列领导层可能发生变化。",
+     "tip": "主干是 The announcement signals；听：重读 possible change。",
+     "focus": [
+      {
+       "text": "signals a possible change",
+       "meaning": "预示可能发生变化",
+       "note": "用于描述某个信号或迹象。"
+      },
+      {
+       "text": "in leadership",
+       "meaning": "在领导层方面",
+       "note": "常用于谈论领导职位变动。"
+      }
+     ]
+    },
+    {
+     "en": "Eisenkot's claim concerns forming a coalition, rather than simply naming a new leader.",
+     "zh": "艾森科特的说法涉及组建联盟，而不只是宣布一位新领导人。",
+     "tip": "主干是 Eisenkot's claim concerns；听：rather than 前后对比。",
+     "focus": [
+      {
+       "text": "forming a coalition",
+       "meaning": "组建联盟",
+       "note": "动名词短语，表示建立政党联盟。"
+      },
+      {
+       "text": "rather than",
+       "meaning": "而不是",
+       "note": "用于引出对比或取舍。"
+      }
+     ]
+    },
+    {
+     "en": "In the United States, Chuck Schumer says he will retire in 2028.",
+     "zh": "在美国，查克·舒默表示他将在2028年退休。",
+     "tip": "主干是 Schumer says；听：will 弱读，重读 retire。",
+     "focus": [
+      {
+       "text": "says he will retire",
+       "meaning": "表示他将退休",
+       "note": "报道个人未来计划的表达。"
+      },
+      {
+       "text": "in 2028",
+       "meaning": "在2028年",
+       "note": "表示计划发生的时间。"
+      }
+     ]
+    },
+    {
+     "en": "His retirement plan follows his securing the Senate Majority Leader position.",
+     "zh": "他的退休计划是在他获得参议院多数党领袖职位之后提出的。",
+     "tip": "主干是 His plan follows；听：position 重读，注意 follows 后接名词。",
+     "focus": [
+      {
+       "text": "retirement plan",
+       "meaning": "退休计划",
+       "note": "指退休安排或计划。"
+      },
+      {
+       "text": "Senate Majority Leader position",
+       "meaning": "参议院多数党领袖职位",
+       "note": "指出特定的参议院领导职务。"
+      }
+     ]
+    },
+    {
+     "en": "The two announcements concern political leadership in Israel and the United States.",
+     "zh": "这两项消息都涉及以色列和美国的政治领导层。",
+     "tip": "主干是 The announcements concern；听：两个国家名称重读。",
+     "focus": [
+      {
+       "text": "political leadership",
+       "meaning": "政治领导层",
+       "note": "概括政治职位与领导权。"
+      },
+      {
+       "text": "in Israel and the United States",
+       "meaning": "在以色列和美国",
+       "note": "用来说明涉及的国家。"
+      }
+     ]
+    },
+    {
+     "en": "Eisenkot's next challenge is turning his claimed support into a governing coalition.",
+     "zh": "艾森科特接下来的挑战，是将他所称的支持转化为执政联盟。",
+     "tip": "主干是 Eisenkot's next challenge is；听：turning his 连读。",
+     "focus": [
+      {
+       "text": "next challenge",
+       "meaning": "接下来的挑战",
+       "note": "用于引出下一步难题。"
+      }
+     ]
+    },
+    {
+     "en": "Schumer's announcement leaves 2028 as the retirement year he has named.",
+     "zh": "舒默的消息表明，他将2028年定为退休年份。",
+     "tip": "主干是 Schumer's announcement leaves；听：重读 2028 和 retirement year。",
+     "focus": [
+      {
+       "text": "retirement year",
+       "meaning": "退休年份",
+       "note": "指计划退休的年份。"
+      },
+      {
+       "text": "he has named",
+       "meaning": "他所说出的",
+       "note": "定语从句修饰年份。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Gadi Eisenkot say he has enough support to do?",
+     "options": [
+      "Form a governing coalition",
+      "Retire in 2028",
+      "Lead the U.S. Senate",
+      "Keep Netanyahu in office"
+     ],
+     "answer": 0,
+     "explainZh": "消息称，艾森科特表示自己获得了足够支持，可以组建执政联盟。"
+    },
+    {
+     "q": "When does Chuck Schumer say he will retire?",
+     "options": [
+      "After forming a coalition",
+      "In 2028",
+      "Before securing his position",
+      "The source does not say"
+     ],
+     "answer": 1,
+     "explainZh": "舒默表示，他将在2028年退休。"
+    }
+   ]
+  },
+  {
+   "id": "1mrlpnd",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-08T03:23:34.000Z",
+   "title": "Pentagon Weighs Europe Troop Pullout and Ukraine Aid Halt",
+   "titleZh": "五角大楼考虑从欧洲撤军并暂停对乌援助",
+   "summaryZh": "美国政府若停摆，五角大楼准备从欧洲撤出部队并暂停对乌克兰的援助。此举意在向民主、共和两党施压，促使双方在12月11日预算期限前达成协议。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The Pentagon is preparing to pull troops from Europe and halt aid to Ukraine if the US government shuts down.",
+     "zh": "如果美国政府停摆，五角大楼正准备从欧洲撤出部队并暂停对乌克兰的援助。",
+     "tip": "主干是 the Pentagon is preparing；听：注意 pull troops from 的连读。",
+     "focus": [
+      {
+       "text": "pull troops from Europe",
+       "meaning": "从欧洲撤出部队",
+       "note": "pull troops from 后接撤军地点。"
+      },
+      {
+       "text": "halt aid to Ukraine",
+       "meaning": "暂停对乌克兰的援助",
+       "note": "halt 表示停止或暂停。"
+      }
+     ]
+    },
+    {
+     "en": "The possible move involves the Pentagon, US troops stationed in Europe, and Ukraine, which receives US aid.",
+     "zh": "这一可能举措涉及五角大楼、驻扎在欧洲的美国部队，以及接受美国援助的乌克兰。",
+     "tip": "主干是 the move involves；听：which receives 弱读时注意其指代 Ukraine。",
+     "focus": [
+      {
+       "text": "troops stationed in Europe",
+       "meaning": "驻扎在欧洲的部队",
+       "note": "stationed in Europe 修饰 troops。"
+      },
+      {
+       "text": "receives US aid",
+       "meaning": "接受美国援助",
+       "note": "receive aid 是常见搭配。"
+      }
+     ]
+    },
+    {
+     "en": "The proposal is conditional: the troop withdrawal and aid halt would follow a government shutdown.",
+     "zh": "这项提议是有条件的：撤军和暂停援助将在政府停摆后发生。",
+     "tip": "主干是 the proposal is conditional；听：冒号后是条件结果的具体说明。",
+     "focus": [
+      {
+       "text": "is conditional",
+       "meaning": "是有条件的",
+       "note": "用于说明行动取决于某种情况。"
+      },
+      {
+       "text": "government shutdown",
+       "meaning": "政府停摆",
+       "note": "shutdown 在此指政府停止运作。"
+      }
+     ]
+    },
+    {
+     "en": "The stated aim is to pressure Democrats and Republicans to agree on a budget.",
+     "zh": "所述目的，是向民主党和共和党施压，促使他们就预算达成一致。",
+     "tip": "主干是 the aim is to pressure；听：to agree 表示施压的目标。",
+     "focus": [
+      {
+       "text": "pressure Democrats and Republicans",
+       "meaning": "向民主党和共和党施压",
+       "note": "pressure sb to do sth 表示施压促使某人做某事。"
+      },
+      {
+       "text": "agree on a budget",
+       "meaning": "就预算达成一致",
+       "note": "agree on 后接双方商定的事项。"
+      }
+     ]
+    },
+    {
+     "en": "Both parties are being urged to reach an agreement before the 11 December deadline.",
+     "zh": "双方都受到敦促，要在12月11日的期限前达成协议。",
+     "tip": "主干是 both parties are being urged；听：注意被动结构 are being 的弱读。",
+     "focus": [
+      {
+       "text": "reach an agreement",
+       "meaning": "达成协议",
+       "note": "reach an agreement 是固定搭配。"
+      },
+      {
+       "text": "before the 11 December deadline",
+       "meaning": "在12月11日期限前",
+       "note": "before 表示必须在某个时间之前完成。"
+      }
+     ]
+    },
+    {
+     "en": "A budget deadline is a point by which lawmakers are expected to agree on government funding.",
+     "zh": "预算期限是立法者预计要在此之前就政府资金安排达成一致的时间点。",
+     "tip": "主干是 a deadline is a point；听：by which 表示“在此之前”。",
+     "focus": [
+      {
+       "text": "budget deadline",
+       "meaning": "预算期限",
+       "note": "指商定或通过预算的最后期限。"
+      },
+      {
+       "text": "government funding",
+       "meaning": "政府资金安排",
+       "note": "funding 指资金或经费。"
+      }
+     ]
+    },
+    {
+     "en": "The possible changes link a US budget dispute with military deployments and support for Ukraine.",
+     "zh": "这些可能的调整将美国预算争端与军事部署及对乌克兰的支持联系起来。",
+     "tip": "主干是 the changes link A with B；听：留意 link 与 with 之间的宾语。",
+     "focus": [
+      {
+       "text": "budget dispute",
+       "meaning": "预算争端",
+       "note": "dispute 指意见不合或争议。"
+      },
+      {
+       "text": "support for Ukraine",
+       "meaning": "对乌克兰的支持",
+       "note": "support for 后接支持对象。"
+      }
+     ]
+    },
+    {
+     "en": "The plan matters because a shutdown could affect both US forces in Europe and assistance to Ukraine.",
+     "zh": "这一计划值得关注，因为政府停摆可能影响美国在欧洲的部队以及对乌克兰的援助。",
+     "tip": "主干是 the plan matters because；听：because 后列出两项可能受影响的内容。",
+     "focus": [
+      {
+       "text": "US forces in Europe",
+       "meaning": "美国在欧洲的部队",
+       "note": "forces 在此指军队。"
+      },
+      {
+       "text": "assistance to Ukraine",
+       "meaning": "对乌克兰的援助",
+       "note": "assistance to 是正式表达。"
+      }
+     ]
+    },
+    {
+     "en": "The next key point is whether Democrats and Republicans reach a budget agreement by 11 December.",
+     "zh": "接下来要关注的关键问题是，民主党和共和党能否在12月11日前达成预算协议。",
+     "tip": "主干是 the key point is whether；听：whether 引出尚未确定的问题。",
+     "focus": [
+      {
+       "text": "reach a budget agreement",
+       "meaning": "达成预算协议",
+       "note": "reach 与 agreement 常搭配使用。"
+      },
+      {
+       "text": "by 11 December",
+       "meaning": "在12月11日前",
+       "note": "by 表示最迟不晚于该时间。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the stated purpose of the possible move?",
+     "options": [
+      "To pressure both parties to agree on a budget",
+      "To increase US aid to Ukraine",
+      "To send more troops to Europe",
+      "To change the budget deadline"
+     ],
+     "answer": 0,
+     "explainZh": "报道摘要指出，此举旨在向民主、共和两党施压，促使双方达成预算协议。"
+    },
+    {
+     "q": "When is the budget deadline mentioned in the report?",
+     "options": [
+      "8 December",
+      "11 December",
+      "A date not given",
+      "After the government shutdown"
+     ],
+     "answer": 1,
+     "explainZh": "摘要明确提到，预算期限是12月11日。"
+    }
+   ]
+  },
+  {
+   "id": "1nik3tg",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+   "publishedAt": "2026-12-07T15:38:13.000Z",
+   "title": "Resistance Grows as Germany’s AfD Nears Its First State Government",
+   "titleZh": "德国选择党接近首次执掌州政府，反对声浪渐增",
+   "summaryZh": "德国极右翼德国选择党成员乌尔里希·齐格蒙德本周有望成为该党首位州领导人，移民、教会等群体正在动员反对。此事受到关注，因为该党可能首次执掌一个州的政府。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Germany’s far-right Alternative for Germany party is preparing to govern a state for the first time.",
+     "zh": "德国极右翼政党“德国选择党”正准备首次执掌一个州的政府。",
+     "tip": "主干：政党正准备执掌州政府；听：for the可弱读。",
+     "focus": [
+      {
+       "text": "preparing to govern",
+       "meaning": "准备执掌政权",
+       "note": "prepare to后接动词原形。"
+      },
+      {
+       "text": "for the first time",
+       "meaning": "首次",
+       "note": "常用于说明某事第一次发生。"
+      }
+     ]
+    },
+    {
+     "en": "The change could come this week, with party member Ulrich Siegmund poised to become the state’s leader.",
+     "zh": "这一变化可能在本周发生，党内成员乌尔里希·齐格蒙德有望成为该州领导人。",
+     "tip": "主干：变化可能本周发生；听：poised to与后面的动词连读。",
+     "focus": [
+      {
+       "text": "could come this week",
+       "meaning": "可能在本周发生",
+       "note": "could表示可能性。"
+      },
+      {
+       "text": "poised to become",
+       "meaning": "有望成为",
+       "note": "常描述即将发生的变化。"
+      }
+     ]
+    },
+    {
+     "en": "If he takes the role, Siegmund would become the first AfD leader of a German state.",
+     "zh": "如果他出任这一职位，齐格蒙德将成为首位领导德国某州的选择党成员。",
+     "tip": "主干：他将成为首位州领导人；听：注意if从句后的停顿。",
+     "focus": [
+      {
+       "text": "takes the role",
+       "meaning": "担任这一职位",
+       "note": "role指职务或角色。"
+      },
+      {
+       "text": "the first AfD leader",
+       "meaning": "首位选择党领导人",
+       "note": "first后可接名词说明首次身份。"
+      }
+     ]
+    },
+    {
+     "en": "The AfD is Germany’s far-right Alternative for Germany party, which is seeking power at state level.",
+     "zh": "选择党是德国的极右翼政党“德国选择党”，目前正寻求在州一级掌权。",
+     "tip": "主干：选择党正在寻求州级政权；听：which引导补充说明。",
+     "focus": [
+      {
+       "text": "seeking power",
+       "meaning": "寻求掌权",
+       "note": "常用于政治语境。"
+      },
+      {
+       "text": "at state level",
+       "meaning": "在州一级",
+       "note": "说明政治或行政层级。"
+      }
+     ]
+    },
+    {
+     "en": "Immigrants, churches, and others are mobilizing in opposition to the party’s possible leadership.",
+     "zh": "移民、教会和其他群体正在动员起来，反对该党可能取得的领导地位。",
+     "tip": "主干：多个群体正在动员反对；听：注意列举项之间的停顿。",
+     "focus": [
+      {
+       "text": "are mobilizing",
+       "meaning": "正在动员",
+       "note": "表示组织力量采取行动。"
+      },
+      {
+       "text": "in opposition to",
+       "meaning": "反对",
+       "note": "后接反对的对象。"
+      }
+     ]
+    },
+    {
+     "en": "Their efforts show that the possibility of an AfD-led state government is prompting resistance.",
+     "zh": "他们的行动表明，选择党领导州政府的可能性正在引发抵制。",
+     "tip": "主干：这种可能性正在引发抵制；听：that后是完整陈述。",
+     "focus": [
+      {
+       "text": "show that",
+       "meaning": "表明",
+       "note": "that后接说明内容。"
+      },
+      {
+       "text": "prompting resistance",
+       "meaning": "引发抵制",
+       "note": "prompt表示促使某事发生。"
+      }
+     ]
+    },
+    {
+     "en": "The story matters because it would mark the party’s first time governing a German state.",
+     "zh": "此事之所以重要，是因为这将标志着该党首次执掌德国一个州。",
+     "tip": "主干：此事重要，因为它将标志首次执政；听：because后重读关键信息。",
+     "focus": [
+      {
+       "text": "The story matters",
+       "meaning": "此事很重要",
+       "note": "常用于新闻说明影响。"
+      },
+      {
+       "text": "mark the party’s first time",
+       "meaning": "标志着该党的首次",
+       "note": "mark表示标志着某个节点。"
+      }
+     ]
+    },
+    {
+     "en": "The central question now is whether Siegmund will take office this week.",
+     "zh": "眼下的关键问题是，齐格蒙德是否会在本周就任。",
+     "tip": "主干：关键问题是他是否就任；听：whether引出间接疑问。",
+     "focus": [
+      {
+       "text": "The central question",
+       "meaning": "关键问题",
+       "note": "用于引出后续关注点。"
+      },
+      {
+       "text": "take office",
+       "meaning": "就任",
+       "note": "常指正式开始担任公职。"
+      }
+     ]
+    },
+    {
+     "en": "Observers will also watch how opposition efforts develop as the decision approaches.",
+     "zh": "随着决定临近，外界也将关注反对行动如何发展。",
+     "tip": "主干：外界将关注反对行动的发展；听：how后接主语和动词。",
+     "focus": [
+      {
+       "text": "watch how",
+       "meaning": "关注……如何",
+       "note": "常用于表达持续观察。"
+      },
+      {
+       "text": "as the decision approaches",
+       "meaning": "随着决定临近",
+       "note": "as表示两个过程同时发生。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who is poised to become the first AfD state leader?",
+     "options": [
+      "Ulrich Siegmund",
+      "A church leader",
+      "An immigrant representative",
+      "A German government minister"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，选择党成员乌尔里希·齐格蒙德有望成为该党首位州领导人。"
+    },
+    {
+     "q": "Which groups are mobilizing in opposition?",
+     "options": [
+      "Immigrants, churches, and others",
+      "Only members of the AfD",
+      "State government officials only",
+      "Churches and party leaders"
+     ],
+     "answer": 0,
+     "explainZh": "报道提到，移民、教会和其他群体正在动员反对。"
+    }
+   ]
+  },
+  {
+   "id": "iit9ew",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+   "publishedAt": "2026-12-08T06:53:47.000Z",
+   "title": "Woolworths Shuts Online Shopping After Second Cyber-Attack",
+   "titleZh": "遭遇第二次网络攻击后，Woolworths关闭线上购物服务",
+   "summaryZh": "澳大利亚和新西兰的超市连锁Woolworths在数日内遭遇第二次网络攻击后，暂时关闭线上购物服务和Everyday Rewards。此事可能涉及数据泄露，顾客无法使用网站或应用，后续恢复情况值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Woolworths has temporarily shut down its online shopping services after a second cyber-attack in just days.",
+     "zh": "Woolworths在短短几天内遭遇第二次网络攻击后，暂时关闭了线上购物服务。",
+     "tip": "主干是Woolworths has shut down services；听：注意连读“shut down”。",
+     "focus": [
+      {
+       "text": "temporarily shut down",
+       "meaning": "暂时关闭",
+       "note": "常用于描述服务或设施暂停运行。"
+      },
+      {
+       "text": "a second cyber-attack",
+       "meaning": "第二次网络攻击",
+       "note": "second表示这是短期内再次发生的攻击。"
+      }
+     ]
+    },
+    {
+     "en": "The supermarket chain operates in Australia and New Zealand, where a potential breach has raised concern.",
+     "zh": "这家超市连锁在澳大利亚和新西兰经营，可能发生的数据泄露引发了担忧。",
+     "tip": "主干是a potential breach has raised concern；听：重读potential breach。",
+     "focus": [
+      {
+       "text": "supermarket chain",
+       "meaning": "超市连锁",
+       "note": "描述拥有多个门店的零售企业。"
+      },
+      {
+       "text": "potential breach",
+       "meaning": "可能的数据泄露",
+       "note": "potential表示尚未确认，只是存在可能。"
+      }
+     ]
+    },
+    {
+     "en": "Customers cannot access either the company’s app or its website while the services are closed.",
+     "zh": "服务关闭期间，顾客无法使用该公司的应用程序或网站。",
+     "tip": "主干是Customers cannot access either...or...；听：留意either和or的并列关系。",
+     "focus": [
+      {
+       "text": "cannot access",
+       "meaning": "无法访问或使用",
+       "note": "常用于网站、应用或账户无法打开时。"
+      }
+     ]
+    },
+    {
+     "en": "The shutdown follows another attack on the company within days, prompting an apology to customers.",
+     "zh": "此次服务关闭之前，该公司在数日内又遭到一次攻击，并因此向顾客致歉。",
+     "tip": "主干是The shutdown follows another attack；听：注意句尾分词短语表示结果。",
+     "focus": [
+      {
+       "text": "within days",
+       "meaning": "在数日之内",
+       "note": "表示事情发生间隔很短。"
+      },
+      {
+       "text": "an apology to customers",
+       "meaning": "向顾客致歉",
+       "note": "apology to someone表示向某人道歉。"
+      }
+     ]
+    },
+    {
+     "en": "Woolworths has also temporarily closed online shopping and its Everyday Rewards service.",
+     "zh": "Woolworths还暂时关闭了线上购物服务和Everyday Rewards服务。",
+     "tip": "主干是Woolworths has closed...；听：also通常弱读，注意后面的并列项目。",
+     "focus": [
+      {
+       "text": "temporarily closed",
+       "meaning": "暂时关闭",
+       "note": "说明关闭并非永久性的。"
+      },
+      {
+       "text": "Everyday Rewards service",
+       "meaning": "Everyday Rewards服务",
+       "note": "这是摘要中提到的奖励服务名称。"
+      }
+     ]
+    },
+    {
+     "en": "The company’s website displayed a message saying staff were fixing the issue and hoped to restore access soon.",
+     "zh": "该公司网站显示一则消息称，工作人员正在修复问题，并希望尽快恢复访问。",
+     "tip": "主干是The website displayed a message；听：注意saying引出消息内容。",
+     "focus": [
+      {
+       "text": "displayed a message",
+       "meaning": "显示一则消息",
+       "note": "常用于网站或屏幕展示通知。"
+      },
+      {
+       "text": "restore access soon",
+       "meaning": "尽快恢复访问",
+       "note": "restore access表示让用户重新获得使用权限。"
+      }
+     ]
+    },
+    {
+     "en": "Online services are important because many shoppers rely on websites and apps to make purchases.",
+     "zh": "线上服务很重要，因为许多购物者依靠网站和应用程序购物。",
+     "tip": "主干是Online services are important；听：because之后解释原因，重读rely on。",
+     "focus": [
+      {
+       "text": "online services",
+       "meaning": "线上服务",
+       "note": "泛指通过互联网提供的服务。"
+      },
+      {
+       "text": "rely on websites and apps",
+       "meaning": "依靠网站和应用程序",
+       "note": "rely on表示依赖或依靠。"
+      }
+     ]
+    },
+    {
+     "en": "For now, customers will need to wait for the company to fix the problem and reopen its services.",
+     "zh": "目前，顾客需要等待公司修复问题并重新开放服务。",
+     "tip": "主干是customers will need to wait；听：注意need to常连读成“needa”。",
+     "focus": [
+      {
+       "text": "for now",
+       "meaning": "目前，暂时",
+       "note": "常用于说明当前状况可能改变。"
+      },
+      {
+       "text": "reopen its services",
+       "meaning": "重新开放服务",
+       "note": "reopen表示关闭后再次开放。"
+      }
+     ]
+    },
+    {
+     "en": "The next key development is when Woolworths restores online access and clarifies the potential breach.",
+     "zh": "接下来值得关注的是，Woolworths何时恢复线上访问，以及是否会说明可能的数据泄露情况。",
+     "tip": "主干是The next key development is...；听：when和and连接两个关注点。",
+     "focus": [
+      {
+       "text": "restores online access",
+       "meaning": "恢复线上访问",
+       "note": "restore在这里表示恢复服务或访问能力。"
+      },
+      {
+       "text": "clarifies the potential breach",
+       "meaning": "澄清可能的数据泄露",
+       "note": "clarify表示解释清楚尚不明确的情况。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Woolworths temporarily shut down after the second cyber-attack?",
+     "options": [
+      "Its online shopping services",
+      "All its supermarket stores",
+      "Its breaking news email",
+      "Its customer support offices"
+     ],
+     "answer": 0,
+     "explainZh": "摘要说明，Woolworths暂时关闭了线上购物服务。"
+    },
+    {
+     "q": "What could customers not access while the services were closed?",
+     "options": [
+      "The company’s app and website",
+      "Every supermarket in Australia",
+      "The daily news podcast",
+      "The company’s television channel"
+     ],
+     "answer": 0,
+     "explainZh": "顾客无法访问该公司的应用程序或网站。"
+    }
+   ]
+  }
+ ]
+}
