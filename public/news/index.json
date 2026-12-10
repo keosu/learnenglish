@@ -1,7 +1,15 @@
 {
- "latest": "2026-12-09",
- "updatedAt": "2026-12-09T07:00:00.431Z",
+ "latest": "2026-12-10",
+ "updatedAt": "2026-12-10T10:38:57.297Z",
  "days": [
+  {
+   "date": "2026-12-10",
+   "count": 10,
+   "ai": 6,
+   "world": 4,
+   "sentences": 89,
+   "headline": "Anthropic 限制 Claude 进行密码学研究"
+  },
   {
    "date": "2026-12-09",
    "count": 10,

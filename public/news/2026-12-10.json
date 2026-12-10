@@ -1,0 +1,1851 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T10:38:57.294Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1cl48j7",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "publishedAt": "2026-12-08T21:31:00.000Z",
+   "title": "Anthropic Restricts Claude’s Cryptography Research",
+   "titleZh": "Anthropic 限制 Claude 进行密码学研究",
+   "summaryZh": "Anthropic 将禁止用户利用 Claude 研究新的或改进的破解密码学方法。此举回应了 AI 模型近期发现密码学弱点的进展，而密码学是互联网安全的基础。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Anthropic is restricting Claude’s use in research that could help crack encryption.",
+     "zh": "Anthropic 正在限制 Claude 用于可能帮助破解加密技术的研究。",
+     "tip": "主干是 Anthropic is restricting use；听：could help 连读。",
+     "focus": [
+      {
+       "text": "restricting Claude’s use",
+       "meaning": "限制 Claude 的使用",
+       "note": "restrict use in 表示限制某种用途。"
+      },
+      {
+       "text": "crack encryption",
+       "meaning": "破解加密技术",
+       "note": "常见的动词加名词搭配。"
+      }
+     ]
+    },
+    {
+     "en": "The company says users will no longer be able to develop new ways to break cryptography with Claude.",
+     "zh": "该公司表示，用户将不能再使用 Claude 开发破解密码学的新方法。",
+     "tip": "主干是 users will no longer be able；听：will no longer 重读。",
+     "focus": [
+      {
+       "text": "no longer be able",
+       "meaning": "不再能够",
+       "note": "后接 to 加动词原形。"
+      },
+      {
+       "text": "develop new ways",
+       "meaning": "开发新方法",
+       "note": "ways 后常接 to do 或 for doing。"
+      }
+     ]
+    },
+    {
+     "en": "Anthropic is updating its usage policy in response to recent advances in AI research.",
+     "zh": "Anthropic 正在更新其使用政策，以回应近期人工智能研究的进展。",
+     "tip": "主干是 Anthropic is updating its policy；听：in response to 连读。",
+     "focus": [
+      {
+       "text": "updating its usage policy",
+       "meaning": "更新其使用政策",
+       "note": "usage policy 指使用规则或政策。"
+      },
+      {
+       "text": "in response to",
+       "meaning": "作为对……的回应",
+       "note": "后接名词或名词短语。"
+      }
+     ]
+    },
+    {
+     "en": "The company says its AI models have recently found weaknesses in cryptography.",
+     "zh": "该公司表示，其人工智能模型近期发现了密码学中的弱点。",
+     "tip": "主干是 its AI models have found weaknesses；听：have 弱读。",
+     "focus": [
+      {
+       "text": "AI models",
+       "meaning": "人工智能模型",
+       "note": "报道人工智能时常用的说法。"
+      },
+      {
+       "text": "found weaknesses",
+       "meaning": "发现弱点",
+       "note": "find 的过去分词是 found。"
+      }
+     ]
+    },
+    {
+     "en": "Cryptography is the backbone of internet security, helping protect information sent online.",
+     "zh": "密码学是互联网安全的支柱，有助于保护在线传输的信息。",
+     "tip": "主干是 Cryptography is the backbone；听：helping 引出补充作用。",
+     "focus": [
+      {
+       "text": "backbone of internet security",
+       "meaning": "互联网安全的支柱",
+       "note": "backbone 比喻某事物的核心基础。"
+      },
+      {
+       "text": "protect information",
+       "meaning": "保护信息",
+       "note": "protect 后直接接保护对象。"
+      }
+     ]
+    },
+    {
+     "en": "The new safeguards are intended to stop users from using Claude for this kind of research.",
+     "zh": "这些新防护措施旨在阻止用户使用 Claude 进行这类研究。",
+     "tip": "主干是 safeguards are intended to stop users；听：stop users from 连读。",
+     "focus": [
+      {
+       "text": "new safeguards",
+       "meaning": "新的防护措施",
+       "note": "safeguard 指保护安全的措施。"
+      },
+      {
+       "text": "stop users from using",
+       "meaning": "阻止用户使用",
+       "note": "stop someone from doing 是常见结构。"
+      }
+     ]
+    },
+    {
+     "en": "The policy focuses on research that could create better methods for breaking cryptography.",
+     "zh": "这项政策针对的，是可能改进破解密码学方法的研究。",
+     "tip": "主干是 The policy focuses on research；听：that could create 为后置修饰。",
+     "focus": [
+      {
+       "text": "focuses on research",
+       "meaning": "重点针对研究",
+       "note": "focus on 后接名词或动名词。"
+      },
+      {
+       "text": "better methods",
+       "meaning": "更好的方法",
+       "note": "better 是 good 的比较级。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement reflects growing attention to the security risks posed by advanced AI.",
+     "zh": "这项公告反映出人们日益关注先进人工智能带来的安全风险。",
+     "tip": "主干是 The announcement reflects attention；听：posed by 修饰 risks。",
+     "focus": [
+      {
+       "text": "growing attention",
+       "meaning": "日益增长的关注",
+       "note": "growing 表示持续增加的。"
+      },
+      {
+       "text": "security risks",
+       "meaning": "安全风险",
+       "note": "可用于网络与信息安全语境。"
+      }
+     ]
+    },
+    {
+     "en": "It remains to be seen how the updated policy will affect users’ future research with Claude.",
+     "zh": "更新后的政策将如何影响用户今后使用 Claude 开展研究，仍有待观察。",
+     "tip": "主干是 It remains to be seen；听：how 引出间接疑问从句。",
+     "focus": [
+      {
+       "text": "remains to be seen",
+       "meaning": "仍有待观察",
+       "note": "用于表示结果尚不确定。"
+      },
+      {
+       "text": "updated policy",
+       "meaning": "更新后的政策",
+       "note": "updated 是过去分词作定语。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What kind of research will Anthropic restrict Claude from supporting?",
+     "options": [
+      "Research into breaking cryptography",
+      "Research into online shopping",
+      "Research into language learning",
+      "Research into internet speed"
+     ],
+     "answer": 0,
+     "explainZh": "材料指出，Anthropic 将限制 Claude 用于开发破解密码学的新方法。"
+    },
+    {
+     "q": "Why is Anthropic updating its usage policy?",
+     "options": [
+      "Its models recently found weaknesses in cryptography",
+      "Users asked for faster internet connections",
+      "The company plans to replace Claude",
+      "Cryptography is no longer used online"
+     ],
+     "answer": 0,
+     "explainZh": "Anthropic 表示，近期进展使其 AI 模型发现了密码学中的弱点。"
+    }
+   ]
+  },
+  {
+   "id": "1sm9sdd",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "publishedAt": "2026-12-09T23:19:04.000Z",
+   "title": "OpenAI Adds ChatGPT Safeguards for Conversations About Violence",
+   "titleZh": "OpenAI为涉及暴力的ChatGPT对话增加防护措施",
+   "summaryZh": "OpenAI介绍了ChatGPT针对持续关注暴力内容的对话所采取的新干预措施，包括警告、结束对话和暂停账户访问。该公司称，测试中启用这些保护措施的账户，发送的潜在伤害他人风险信息减少了43%，后续效果值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI says ChatGPT will use new safeguards in conversations that raise a risk of violence toward others.",
+     "zh": "OpenAI表示，ChatGPT将在可能对他人构成暴力风险的对话中启用新的防护措施。",
+     "tip": "主干是OpenAI says ChatGPT will use safeguards；听：连读new safeguards。",
+     "focus": [
+      {
+       "text": "new safeguards",
+       "meaning": "新的防护措施",
+       "note": "常用于描述安全保护措施。"
+      },
+      {
+       "text": "risk of violence",
+       "meaning": "暴力风险",
+       "note": "risk of后接名词。"
+      }
+     ]
+    },
+    {
+     "en": "The company says the measures target conversations showing persistent and concerning interest in violence.",
+     "zh": "该公司称，这些措施针对的是持续表现出对暴力感兴趣且令人担忧的对话。",
+     "tip": "主干是the measures target conversations；听：注意showing连接后面的修饰内容。",
+     "focus": [
+      {
+       "text": "target conversations",
+       "meaning": "针对对话",
+       "note": "target作动词，表示把某事作为目标。"
+      },
+      {
+       "text": "persistent and concerning interest",
+       "meaning": "持续且令人担忧的兴趣",
+       "note": "两个形容词共同修饰interest。"
+      }
+     ]
+    },
+    {
+     "en": "The safeguards can display automated warnings directly inside a ChatGPT conversation.",
+     "zh": "这些防护措施可以在ChatGPT对话中直接显示自动警告。",
+     "tip": "主干是The safeguards can display warnings；听：automated的重音在首音节。",
+     "focus": [
+      {
+       "text": "automated warnings",
+       "meaning": "自动警告",
+       "note": "automated修饰warnings，表示自动生成或触发。"
+      },
+      {
+       "text": "inside a ChatGPT conversation",
+       "meaning": "在ChatGPT对话中",
+       "note": "inside强调位置在内部。"
+      }
+     ]
+    },
+    {
+     "en": "They can also end conversations or pause a user's access to their account.",
+     "zh": "它们还可以结束对话，或暂停用户访问其账户。",
+     "tip": "主干是They can end or pause；听：also常弱读，注意两个并列动词。",
+     "focus": [
+      {
+       "text": "end conversations",
+       "meaning": "结束对话",
+       "note": "end作动词，表示终止。"
+      },
+      {
+       "text": "pause a user's access",
+       "meaning": "暂停用户的访问权限",
+       "note": "pause在这里表示暂时中止。"
+      }
+     ]
+    },
+    {
+     "en": "OpenAI says testing found fewer messages indicating a potential risk of harm to others.",
+     "zh": "OpenAI称，测试发现，表明可能对他人造成伤害风险的信息减少了。",
+     "tip": "主干是testing found fewer messages；听：indicating引出messages的内容。",
+     "focus": [
+      {
+       "text": "potential risk of harm",
+       "meaning": "潜在伤害风险",
+       "note": "potential表示可能存在的。"
+      },
+      {
+       "text": "harm to others",
+       "meaning": "对他人的伤害",
+       "note": "harm to someone表示对某人造成伤害。"
+      }
+     ]
+    },
+    {
+     "en": "Accounts with the protections enabled sent 43 percent fewer such messages during the testing.",
+     "zh": "测试期间，启用了这些保护措施的账户发送的此类信息减少了43%。",
+     "tip": "主干是Accounts sent fewer messages；听：43 percent是关键数据，注意percent后的停顿。",
+     "focus": [
+      {
+       "text": "protections enabled",
+       "meaning": "启用保护措施",
+       "note": "enabled在此作后置修饰语。"
+      },
+      {
+       "text": "43 percent fewer",
+       "meaning": "减少了百分之四十三",
+       "note": "用于比较数量减少的比例。"
+      }
+     ]
+    },
+    {
+     "en": "The result suggests that interventions may reduce messages flagged as potentially harmful to other people.",
+     "zh": "这一结果表明，干预措施可能减少被标记为可能伤害他人的信息。",
+     "tip": "主干是The result suggests interventions may reduce messages；听：may弱读，句尾重读harmful。",
+     "focus": [
+      {
+       "text": "interventions may reduce",
+       "meaning": "干预措施可能减少",
+       "note": "may表达可能性，语气并非确定。"
+      },
+      {
+       "text": "potentially harmful",
+       "meaning": "可能有害的",
+       "note": "potentially修饰形容词harmful。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement highlights how AI services may respond when conversations raise safety concerns.",
+     "zh": "这项公告凸显了当对话引发安全担忧时，人工智能服务可能如何回应。",
+     "tip": "主干是The announcement highlights how services may respond；听：when引导时间状语从句。",
+     "focus": [
+      {
+       "text": "AI services",
+       "meaning": "人工智能服务",
+       "note": "services在此泛指线上服务。"
+      },
+      {
+       "text": "raise safety concerns",
+       "meaning": "引发安全担忧",
+       "note": "raise concerns是常见搭配。"
+      }
+     ]
+    },
+    {
+     "en": "It remains unclear how often these measures will be used beyond the reported testing.",
+     "zh": "目前尚不清楚，除了已报告的测试之外，这些措施还会多频繁地被使用。",
+     "tip": "主干是It remains unclear；听：how often后接措施使用频率的问题。",
+     "focus": [
+      {
+       "text": "remains unclear",
+       "meaning": "仍不清楚",
+       "note": "常用于说明仍待确认的情况。"
+      },
+      {
+       "text": "beyond the reported testing",
+       "meaning": "超出已报告的测试范围",
+       "note": "beyond表示超出某个范围。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What actions can ChatGPT take under the new safeguards?",
+     "options": [
+      "Display warnings, end conversations, or pause account access",
+      "Delete every user's account immediately",
+      "Send messages to other users",
+      "Prevent all conversations about violence"
+     ],
+     "answer": 0,
+     "explainZh": "材料提到自动显示对话内警告、结束对话，以及暂停用户账户访问。"
+    },
+    {
+     "q": "What did OpenAI report about accounts with the protections enabled during testing?",
+     "options": [
+      "They sent 43 percent fewer messages indicating potential harm to others",
+      "They sent 43 percent more messages overall",
+      "They had no conversations about violence",
+      "They used ChatGPT for 43 percent longer"
+     ],
+     "answer": 0,
+     "explainZh": "OpenAI称，测试中启用保护措施的账户发送的潜在伤害他人风险信息减少了43%。"
+    }
+   ]
+  },
+  {
+   "id": "1jlitde",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "publishedAt": "2026-12-09T20:53:13.000Z",
+   "title": "Hawley Introduces First Republican Data Center Moratorium Bill",
+   "titleZh": "霍利提出首项共和党数据中心暂停建设法案",
+   "summaryZh": "共和党参议员霍利提出了一项暂停建设数据中心的法案，这是共和党人提出的首项此类法案。中期选举显示选民普遍不喜欢数据中心，共和党议员可能因此面临更多选民压力。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Senator Hawley has introduced a bill calling for a moratorium on data centers.",
+     "zh": "参议员霍利提出了一项呼吁暂停建设数据中心的法案。",
+     "tip": "主干是“霍利提出法案”；听：has introduced 连读。",
+     "focus": [
+      {
+       "text": "introduced a bill",
+       "meaning": "提出一项法案",
+       "note": "常用于报道立法行动。"
+      },
+      {
+       "text": "a moratorium on data centers",
+       "meaning": "暂停建设数据中心",
+       "note": "moratorium on 表示对某事暂停或暂缓。"
+      }
+     ]
+    },
+    {
+     "en": "He is the first Republican to introduce such a measure.",
+     "zh": "他是第一位提出此类措施的共和党人。",
+     "tip": "主干是“He is the first Republican”；听：重读 first。",
+     "focus": [
+      {
+       "text": "the first Republican",
+       "meaning": "第一位共和党人",
+       "note": "用于说明某人率先采取行动。"
+      },
+      {
+       "text": "introduce such a measure",
+       "meaning": "提出此类措施",
+       "note": "measure 在此指政策或立法措施。"
+      }
+     ]
+    },
+    {
+     "en": "The proposal would place a pause on data center development.",
+     "zh": "这项提案将暂停数据中心的开发。",
+     "tip": "主干是“The proposal would place a pause”；听：would 常弱读。",
+     "focus": [
+      {
+       "text": "place a pause on",
+       "meaning": "暂停……",
+       "note": "place a pause on 后接被暂停的事项。"
+      },
+      {
+       "text": "data center development",
+       "meaning": "数据中心开发",
+       "note": "development 指建设或发展过程。"
+      }
+     ]
+    },
+    {
+     "en": "The news comes as Republicans consider the political response to voter concerns.",
+     "zh": "此消息传出之际，共和党人正在考虑如何回应选民的担忧。",
+     "tip": "主干是“news comes”；听：as 引出同时发生的背景。",
+     "focus": [
+      {
+       "text": "the political response",
+       "meaning": "政治回应",
+       "note": "response to 表示对某事的回应。"
+      },
+      {
+       "text": "voter concerns",
+       "meaning": "选民的担忧",
+       "note": "concerns 常指公众关注的问题。"
+      }
+     ]
+    },
+    {
+     "en": "Midterm elections showed that data centers are unpopular among voters.",
+     "zh": "中期选举显示，数据中心在选民中并不受欢迎。",
+     "tip": "主干是“elections showed”；听：that 后说明选举反映的情况。",
+     "focus": [
+      {
+       "text": "Midterm elections",
+       "meaning": "中期选举",
+       "note": "美国国会选举通常在总统任期中间举行。"
+      },
+      {
+       "text": "unpopular among voters",
+       "meaning": "不受选民欢迎",
+       "note": "among 表示在某群体当中。"
+      }
+     ]
+    },
+    {
+     "en": "That result could bring more pressure from constituents on Republican lawmakers.",
+     "zh": "这一结果可能让共和党议员面临来自选民的更大压力。",
+     "tip": "主干是“result could bring pressure”；听：could 表示可能性。",
+     "focus": [
+      {
+       "text": "bring more pressure",
+       "meaning": "带来更大压力",
+       "note": "bring pressure 表示造成压力。"
+      },
+      {
+       "text": "Republican lawmakers",
+       "meaning": "共和党议员",
+       "note": "lawmakers 指制定法律的议员。"
+      }
+     ]
+    },
+    {
+     "en": "Constituents are people represented by elected officials in a district or state.",
+     "zh": "选民是由某个选区或州的民选官员代表的人。",
+     "tip": "主干是“Constituents are people”；听：represented by 是过去分词短语。",
+     "focus": [
+      {
+       "text": "represented by elected officials",
+       "meaning": "由民选官员代表",
+       "note": "过去分词短语修饰 people。"
+      },
+      {
+       "text": "in a district or state",
+       "meaning": "在某个选区或州",
+       "note": "说明代表关系所处的地域。"
+      }
+     ]
+    },
+    {
+     "en": "The bill’s introduction highlights a political challenge for Republicans.",
+     "zh": "该法案的提出凸显了共和党面临的一项政治挑战。",
+     "tip": "主干是“introduction highlights a challenge”；听：重读 political challenge。",
+     "focus": [
+      {
+       "text": "highlights a political challenge",
+       "meaning": "凸显一项政治挑战",
+       "note": "highlight 表示突出或凸显。"
+      },
+      {
+       "text": "for Republicans",
+       "meaning": "对共和党人而言",
+       "note": "说明挑战所涉及的对象。"
+      }
+     ]
+    },
+    {
+     "en": "It remains to be seen whether lawmakers will face greater constituent pressure.",
+     "zh": "议员是否会面临更大的选民压力，还有待观察。",
+     "tip": "主干是“It remains to be seen”；听：whether 引出待观察的问题。",
+     "focus": [
+      {
+       "text": "remains to be seen",
+       "meaning": "还有待观察",
+       "note": "常用于表达结果尚不确定。"
+      },
+      {
+       "text": "greater constituent pressure",
+       "meaning": "更大的选民压力",
+       "note": "greater 表示程度更高。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who introduced the data center moratorium bill?",
+     "options": [
+      "Senator Hawley",
+      "A group of Democratic lawmakers",
+      "The voters in a state",
+      "The midterm election officials"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，参议员霍利提出了这项法案。"
+    },
+    {
+     "q": "Why could Republican lawmakers face more pressure from constituents?",
+     "options": [
+      "Data centers became more popular after the election.",
+      "The midterm elections showed voters disliked data centers.",
+      "The bill has already stopped all data center projects.",
+      "Voters asked lawmakers to hold another election."
+     ],
+     "answer": 1,
+     "explainZh": "摘要称，中期选举显示选民普遍不喜欢数据中心，因此共和党议员可能面临更多选民压力。"
+    }
+   ]
+  },
+  {
+   "id": "h1rsjh",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "publishedAt": "2026-12-09T21:17:22.000Z",
+   "title": "World Mechanics Launches with $30 Million to Study AI for Robots",
+   "titleZh": "World Mechanics获3000万美元启动资金，研究机器人背后的人工智能",
+   "summaryZh": "World Mechanics宣布以3000万美元启动，计划深入研究神经网络，了解生成式人工智能如何理解物理世界。这项研究可能帮助人们更好地理解驱动机器人的人工智能。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "World Mechanics has launched with $30 million to study the artificial intelligence powering robots.",
+     "zh": "World Mechanics已获得3000万美元启动资金，开始研究驱动机器人的人工智能。",
+     "tip": "主干是 World Mechanics has launched；听：注意 launched with 连读。",
+     "focus": [
+      {
+       "text": "has launched",
+       "meaning": "已启动；已成立",
+       "note": "常用于描述公司或项目开始运作。"
+      },
+      {
+       "text": "powering robots",
+       "meaning": "驱动机器人",
+       "note": "power在此表示为机器提供能力或动力。"
+      }
+     ]
+    },
+    {
+     "en": "The company says it will look deep inside neural networks, the systems behind many AI tools.",
+     "zh": "该公司表示，它将深入研究神经网络；许多人工智能工具都以神经网络为基础。",
+     "tip": "主干是 The company says it will look；听：弱读 inside 前的 will。",
+     "focus": [
+      {
+       "text": "look deep inside",
+       "meaning": "深入探究",
+       "note": "常用于表示仔细研究某个系统。"
+      },
+      {
+       "text": "the systems behind",
+       "meaning": "背后的系统",
+       "note": "behind在此表示构成或支持某事物的基础。"
+      }
+     ]
+    },
+    {
+     "en": "Its goal is to understand how generative AI understands the physical world.",
+     "zh": "它的目标是了解生成式人工智能如何理解物理世界。",
+     "tip": "主干是 Its goal is to understand；听：重读 generative AI 和 physical world。",
+     "focus": [
+      {
+       "text": "Its goal is to understand",
+       "meaning": "它的目标是了解",
+       "note": "常用结构：goal is to do something。"
+      },
+      {
+       "text": "the physical world",
+       "meaning": "物理世界",
+       "note": "指现实中具有物质和空间属性的世界。"
+      }
+     ]
+    },
+    {
+     "en": "World Mechanics describes itself as a neolab, a term for a new kind of research organization.",
+     "zh": "World Mechanics将自己称为一家新型实验室；这个词指一种新的研究机构。",
+     "tip": "主干是 World Mechanics describes itself；听：逗号后是对 neolab 的解释。",
+     "focus": [
+      {
+       "text": "describes itself as",
+       "meaning": "将自己描述为",
+       "note": "后接身份、特点或角色。"
+      },
+      {
+       "text": "a new kind of",
+       "meaning": "一种新型的",
+       "note": "用于介绍不同于传统形式的事物。"
+      }
+     ]
+    },
+    {
+     "en": "Neural networks are central to generative AI, but their inner workings can be difficult to explain.",
+     "zh": "神经网络是生成式人工智能的核心，但其内部运作可能很难解释。",
+     "tip": "主干由 but 连接两部分；听：注意 central 与 difficult 的对比重音。",
+     "focus": [
+      {
+       "text": "central to generative AI",
+       "meaning": "是生成式人工智能的核心",
+       "note": "central to表示对某事物至关重要。"
+      },
+      {
+       "text": "inner workings",
+       "meaning": "内部运作机制",
+       "note": "常用于描述系统内部如何运行。"
+      }
+     ]
+    },
+    {
+     "en": "The company plans to investigate how these networks make sense of physical reality.",
+     "zh": "该公司计划研究这些网络如何理解物理现实。",
+     "tip": "主干是 The company plans to investigate；听：弱读 how these。",
+     "focus": [
+      {
+       "text": "plans to investigate",
+       "meaning": "计划调查研究",
+       "note": "investigate后可接问题或研究对象。"
+      },
+      {
+       "text": "make sense of",
+       "meaning": "理解；弄懂",
+       "note": "常用于理解复杂的信息或情况。"
+      }
+     ]
+    },
+    {
+     "en": "That work could help people better understand the AI behind robotic systems.",
+     "zh": "这项研究可能帮助人们更好地理解机器人系统背后的人工智能。",
+     "tip": "主干是 That work could help people；听：could弱读，重读 better understand。",
+     "focus": [
+      {
+       "text": "could help people",
+       "meaning": "可能帮助人们",
+       "note": "could表示可能性，也可用于表达较审慎的判断。"
+      },
+      {
+       "text": "the AI behind",
+       "meaning": "背后的人工智能",
+       "note": "behind表示为系统提供支持的技术。"
+      }
+     ]
+    },
+    {
+     "en": "The launch brings attention to a key question: how well can AI understand the real world?",
+     "zh": "此次启动让一个关键问题受到关注：人工智能能在多大程度上理解现实世界？",
+     "tip": "主干是 The launch brings attention；听：冒号后语调转为提问。",
+     "focus": [
+      {
+       "text": "brings attention to",
+       "meaning": "使……受到关注",
+       "note": "常用于引出值得关注的话题。"
+      },
+      {
+       "text": "the real world",
+       "meaning": "现实世界",
+       "note": "与虚拟环境或抽象模型相对。"
+      }
+     ]
+    },
+    {
+     "en": "Next, watch for details about how World Mechanics will carry out its research.",
+     "zh": "接下来，可以关注World Mechanics将如何开展研究的更多细节。",
+     "tip": "主干是 watch for details；听：注意 carry out 的重音落在 out。",
+     "focus": [
+      {
+       "text": "watch for details",
+       "meaning": "关注更多细节",
+       "note": "新闻中常用于提示后续值得留意的信息。"
+      },
+      {
+       "text": "carry out its research",
+       "meaning": "开展其研究",
+       "note": "carry out表示执行或开展计划、任务。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How much funding did World Mechanics launch with?",
+     "options": [
+      "$3 million",
+      "$30 million",
+      "$300 million",
+      "The amount was not stated."
+     ],
+     "answer": 1,
+     "explainZh": "材料标题说明，World Mechanics以3000万美元启动。"
+    },
+    {
+     "q": "What does World Mechanics aim to understand?",
+     "options": [
+      "How robots are manufactured",
+      "How generative AI understands the physical world",
+      "How neural networks are sold",
+      "How to build a new research organization"
+     ],
+     "answer": 1,
+     "explainZh": "摘要指出，该公司计划深入研究神经网络，了解生成式人工智能如何理解物理世界。"
+    }
+   ]
+  },
+  {
+   "id": "7bvndv",
+   "category": "ai",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "publishedAt": "2026-12-08T17:14:00.000Z",
+   "title": "Google Unveils Nano Banana 3 Image Model",
+   "titleZh": "谷歌发布 Nano Banana 3 图像模型",
+   "summaryZh": "谷歌发布了图像模型 Nano Banana 3，并于当天开始在 Gemini 生态系统中推出。该模型支持透明背景和图层，这些功能有助于处理图像。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Google has unveiled Nano Banana 3, a new image model with support for transparency and layers.",
+     "zh": "谷歌发布了 Nano Banana 3，这是一款支持透明背景和图层的新图像模型。",
+     "tip": "主干：Google has unveiled Nano Banana 3；听：注意专名后的补充说明。",
+     "focus": [
+      {
+       "text": "image model",
+       "meaning": "图像模型",
+       "note": "用于描述生成或处理图像的模型。"
+      },
+      {
+       "text": "support for transparency and layers",
+       "meaning": "支持透明背景和图层",
+       "note": "support for 后接支持的功能。"
+      }
+     ]
+    },
+    {
+     "en": "The model is rolling out across Google's Gemini ecosystem today.",
+     "zh": "这款模型今天开始在谷歌的 Gemini 生态系统中推出。",
+     "tip": "主干：The model is rolling out；听：注意 across 后的连续弱读。",
+     "focus": [
+      {
+       "text": "rolling out",
+       "meaning": "逐步推出",
+       "note": "常用于新产品或功能上线。"
+      },
+      {
+       "text": "Gemini ecosystem",
+       "meaning": "Gemini 生态系统",
+       "note": "指 Gemini 相关产品与服务。"
+      }
+     ]
+    },
+    {
+     "en": "Its two highlighted features are transparency support and the ability to work with layers.",
+     "zh": "它重点介绍的两项功能是支持透明背景，以及能够处理图层。",
+     "tip": "主干：Its two features are transparency support and the ability；听：注意并列结构。",
+     "focus": [
+      {
+       "text": "transparency support",
+       "meaning": "透明背景支持",
+       "note": "简洁表达对透明效果的支持。"
+      },
+      {
+       "text": "work with layers",
+       "meaning": "处理图层",
+       "note": "work with 表示使用或处理某种对象。"
+      }
+     ]
+    },
+    {
+     "en": "These features are part of the model's image-editing capabilities.",
+     "zh": "这些功能属于该模型的图像编辑能力。",
+     "tip": "主干：These features are part of the capabilities；听：注意所有格 model's。",
+     "focus": [
+      {
+       "text": "part of",
+       "meaning": "属于……的一部分",
+       "note": "用于说明某事物归属或组成。"
+      },
+      {
+       "text": "image-editing capabilities",
+       "meaning": "图像编辑能力",
+       "note": "描述编辑图像的功能范围。"
+      }
+     ]
+    },
+    {
+     "en": "Transparency can let an image's background remain see-through instead of solid.",
+     "zh": "透明效果可以让图像背景保持透视，而不是呈现为实色。",
+     "tip": "主干：Transparency can let the background remain；听：注意 let 后接宾语和动词原形。",
+     "focus": [
+      {
+       "text": "remain see-through",
+       "meaning": "保持透明可见",
+       "note": "remain 后接形容词，表示持续处于某状态。"
+      },
+      {
+       "text": "instead of solid",
+       "meaning": "而不是不透明的",
+       "note": "instead of 用于对比两种选择。"
+      }
+     ]
+    },
+    {
+     "en": "Layers allow different parts of an image to be handled separately.",
+     "zh": "图层可以让图像的不同部分分别处理。",
+     "tip": "主干：Layers allow different parts to be handled；听：注意被动语态 be handled。",
+     "focus": [
+      {
+       "text": "different parts of an image",
+       "meaning": "图像的不同部分",
+       "note": "说明图像内部的多个组成部分。"
+      },
+      {
+       "text": "handled separately",
+       "meaning": "分别处理",
+       "note": "separately 强调彼此分开进行。"
+      }
+     ]
+    },
+    {
+     "en": "The launch places Nano Banana 3 within Google's Gemini ecosystem.",
+     "zh": "此次推出使 Nano Banana 3 进入谷歌的 Gemini 生态系统。",
+     "tip": "主干：The launch places Nano Banana 3 within the ecosystem；听：重读 places 和 ecosystem。",
+     "focus": [
+      {
+       "text": "Gemini ecosystem",
+       "meaning": "Gemini 生态系统",
+       "note": "此处指模型推出所覆盖的平台体系。"
+      }
+     ]
+    },
+    {
+     "en": "The rollout matters because users can access the model through that ecosystem.",
+     "zh": "此次推出值得关注，因为用户可以通过该生态系统使用这款模型。",
+     "tip": "主干：The rollout matters because users can access the model；听：注意 because 引出的原因。",
+     "focus": [
+      {
+       "text": "The rollout matters",
+       "meaning": "此次推出值得关注",
+       "note": "用于引出事件的重要性。"
+      },
+      {
+       "text": "access the model",
+       "meaning": "使用该模型",
+       "note": "access 在此表示使用某项服务或工具。"
+      }
+     ]
+    },
+    {
+     "en": "The next point to watch is how the model becomes available across Gemini.",
+     "zh": "接下来值得关注的是，这款模型将如何在 Gemini 中提供给用户。",
+     "tip": "主干：The next point to watch is how the model becomes available；听：注意 how 引导的从句。",
+     "focus": [
+      {
+       "text": "point to watch",
+       "meaning": "值得关注的方面",
+       "note": "常用于新闻中提示后续观察重点。"
+      },
+      {
+       "text": "becomes available",
+       "meaning": "开始可用",
+       "note": "表示产品或功能开放使用。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which two capabilities are highlighted for Nano Banana 3?",
+     "options": [
+      "Voice control and translation",
+      "Transparency and layers",
+      "Video editing and subtitles",
+      "Search and summarization"
+     ],
+     "answer": 1,
+     "explainZh": "材料标题说明该模型支持透明背景和图层。"
+    },
+    {
+     "q": "Where is the new model rolling out today?",
+     "options": [
+      "Across Google's Gemini ecosystem",
+      "Only in a desktop editor",
+      "Across social media platforms",
+      "In a standalone camera app"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，这款模型当天开始在谷歌的 Gemini 生态系统中推出。"
+    }
+   ]
+  },
+  {
+   "id": "1rse8p7",
+   "category": "ai",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "publishedAt": "2026-12-10T09:18:08.000Z",
+   "title": "QVAC TranscribePsy2 Targets More Accurate Multilingual Speech Recognition",
+   "titleZh": "QVAC TranscribePsy2 力求提升多语言语音识别准确度",
+   "summaryZh": "Hugging Face 发布了关于 QVAC TranscribePsy2 的消息，称其旨在提供更准确的多语言语音识别。标题指出，它的应用范围从手机延伸到 GPU，但没有提供更多细节。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Hugging Face has highlighted QVAC TranscribePsy2, a system for multilingual speech recognition.",
+     "zh": "Hugging Face 介绍了 QVAC TranscribePsy2，这是一套用于多语言语音识别的系统。",
+     "tip": "主干：Hugging Face has highlighted the system；听：留意 highlighted 的重音。",
+     "focus": [
+      {
+       "text": "multilingual speech recognition",
+       "meaning": "多语言语音识别",
+       "note": "用于描述能处理多种语言的语音识别技术。"
+      }
+     ]
+    },
+    {
+     "en": "The headline says the system aims to recognize speech more accurately across languages.",
+     "zh": "标题称，该系统旨在更准确地识别多种语言的语音。",
+     "tip": "主干：the system aims to recognize speech；听：准确度副词 more accurately 重读。",
+     "focus": [
+      {
+       "text": "recognize speech",
+       "meaning": "识别语音",
+       "note": "常用技术表达，指将语音识别为内容。"
+      },
+      {
+       "text": "across languages",
+       "meaning": "跨多种语言",
+       "note": "表示适用于不止一种语言。"
+      }
+     ]
+    },
+    {
+     "en": "Its name is QVAC TranscribePsy2, and the report comes from Hugging Face.",
+     "zh": "它的名称是 QVAC TranscribePsy2，这则消息来自 Hugging Face。",
+     "tip": "主干：Its name is...；听：and 前后是两个并列信息。",
+     "focus": [
+      {
+       "text": "the report comes from",
+       "meaning": "消息来自",
+       "note": "常用于交代新闻或信息来源。"
+      }
+     ]
+    },
+    {
+     "en": "The headline presents it as a tool that can run from a phone to a GPU.",
+     "zh": "标题将它描述为一种可从手机运行到 GPU 的工具。",
+     "tip": "主干：The headline presents it as a tool；听：a tool that 连读。",
+     "focus": [
+      {
+       "text": "presents it as a tool",
+       "meaning": "将它描述为一种工具",
+       "note": "present A as B 表示把 A 描述为 B。"
+      },
+      {
+       "text": "from a phone to a GPU",
+       "meaning": "从手机到 GPU",
+       "note": "from...to... 表示覆盖不同范围或端点。"
+      }
+     ]
+    },
+    {
+     "en": "Phones and GPUs represent different kinds of devices for running speech technology.",
+     "zh": "手机和 GPU 代表运行语音技术的不同类型设备。",
+     "tip": "主干：Phones and GPUs represent different kinds；听：devices 后的 for 轻读。",
+     "focus": [
+      {
+       "text": "different kinds of devices",
+       "meaning": "不同类型的设备",
+       "note": "用来概括设备类别的常见表达。"
+      },
+      {
+       "text": "running speech technology",
+       "meaning": "运行语音技术",
+       "note": "running 在这里指让软件或技术运行。"
+      }
+     ]
+    },
+    {
+     "en": "Speech recognition software turns spoken language into text that computers can process.",
+     "zh": "语音识别软件会把口语转成计算机能够处理的文本。",
+     "tip": "主干：Software turns language into text；听：turns spoken 连读。",
+     "focus": [
+      {
+       "text": "turns spoken language into text",
+       "meaning": "把口语转成文本",
+       "note": "turn A into B 表示把 A 转变为 B。"
+      },
+      {
+       "text": "computers can process",
+       "meaning": "计算机能够处理",
+       "note": "process 在此指处理数据或信息。"
+      }
+     ]
+    },
+    {
+     "en": "Multilingual recognition matters because people communicate in many languages around the world.",
+     "zh": "多语言识别很重要，因为世界各地的人们使用许多种语言交流。",
+     "tip": "主干：Multilingual recognition matters because...；听：because 后接原因。",
+     "focus": [
+      {
+       "text": "communicate in many languages",
+       "meaning": "使用许多种语言交流",
+       "note": "communicate in 后接交流所用的语言。"
+      }
+     ]
+    },
+    {
+     "en": "More accurate recognition could make speech tools more useful for people using different languages.",
+     "zh": "更准确的识别可能会让语音工具对使用不同语言的人更有用。",
+     "tip": "主干：More accurate recognition could make tools more useful；听：could 弱读。",
+     "focus": [
+      {
+       "text": "more accurate recognition",
+       "meaning": "更准确的识别",
+       "note": "accurate 描述结果符合实际、误差较小。"
+      },
+      {
+       "text": "more useful for people",
+       "meaning": "对人们更有用",
+       "note": "useful for 后接受益对象。"
+      }
+     ]
+    },
+    {
+     "en": "The headline gives no further details, so watch for information about its capabilities and devices.",
+     "zh": "标题没有提供更多细节，因此可以关注有关其功能和适用设备的信息。",
+     "tip": "主干：The headline gives no details, so watch for information；听：so 表示结果。",
+     "focus": [
+      {
+       "text": "gives no further details",
+       "meaning": "没有提供更多细节",
+       "note": "用于说明现有报道信息有限。"
+      },
+      {
+       "text": "watch for information",
+       "meaning": "留意相关信息",
+       "note": "watch for 表示留意可能出现的事物。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is QVAC TranscribePsy2 described as?",
+     "options": [
+      "A multilingual speech recognition system",
+      "A phone made for translation",
+      "A new computer language",
+      "A GPU designed for audio"
+     ],
+     "answer": 0,
+     "explainZh": "标题和消息将 QVAC TranscribePsy2 描述为多语言语音识别系统。"
+    },
+    {
+     "q": "What range of devices does the headline mention?",
+     "options": [
+      "From tablets to cameras",
+      "From a phone to a GPU",
+      "From speakers to headphones",
+      "From servers to satellites"
+     ],
+     "answer": 1,
+     "explainZh": "标题提到的范围是从手机到 GPU。"
+    }
+   ]
+  },
+  {
+   "id": "8aftj4",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-10T05:49:20.000Z",
+   "title": "Israeli Parliament Expected to Approve Government With Eisenkot as PM",
+   "titleZh": "以色列议会预计将批准新政府，由艾森科特出任总理",
+   "summaryZh": "以色列议会预计将在信任投票中批准新政府，艾森科特将取代内塔尼亚胡出任总理。若获简单多数支持，这将结束内塔尼亚胡长期担任总理的局面。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Israel's parliament is expected to approve a new government in a confidence vote on Thursday.",
+     "zh": "以色列议会预计将在周四的信任投票中批准新政府。",
+     "tip": "主干是 parliament is expected to approve；听：expected to常连读。",
+     "focus": [
+      {
+       "text": "approve a new government",
+       "meaning": "批准新政府",
+       "note": "描述议会通过组建政府的安排。"
+      },
+      {
+       "text": "confidence vote",
+       "meaning": "信任投票",
+       "note": "议会表决是否支持政府或领导人。"
+      }
+     ]
+    },
+    {
+     "en": "Gadi Eisenkot is expected to replace Benjamin Netanyahu as prime minister.",
+     "zh": "加迪·艾森科特预计将取代本雅明·内塔尼亚胡出任总理。",
+     "tip": "主干是 Eisenkot is expected to replace Netanyahu；听：replace后接对象。",
+     "focus": []
+    },
+    {
+     "en": "Eisenkot needs only a simple majority for the new government to win approval.",
+     "zh": "新政府只需获得简单多数支持，艾森科特便能赢得批准。",
+     "tip": "主干是 Eisenkot needs a majority；听：only强调门槛不高。",
+     "focus": [
+      {
+       "text": "a simple majority",
+       "meaning": "简单多数",
+       "note": "表示超过半数的支持。"
+      },
+      {
+       "text": "win approval",
+       "meaning": "获得批准",
+       "note": "常用于获得正式认可或通过。"
+      }
+     ]
+    },
+    {
+     "en": "The vote could bring an end to Netanyahu's long tenure as Israel's prime minister.",
+     "zh": "这次投票可能结束内塔尼亚胡长期担任以色列总理的局面。",
+     "tip": "主干是 The vote could bring an end；听：could为弱读。",
+     "focus": [
+      {
+       "text": "bring an end to",
+       "meaning": "结束",
+       "note": "后面通常接某种局面或持续状态。"
+      },
+      {
+       "text": "long tenure",
+       "meaning": "长期任期",
+       "note": "tenure指担任职位的时期。"
+      }
+     ]
+    },
+    {
+     "en": "Netanyahu is Israel's longest-serving prime minister.",
+     "zh": "内塔尼亚胡是以色列任职时间最长的总理。",
+     "tip": "主干是 Netanyahu is prime minister；听：longest-serving重音落在long。",
+     "focus": [
+      {
+       "text": "longest-serving prime minister",
+       "meaning": "任职时间最长的总理",
+       "note": "复合形容词说明任职时间最长。"
+      }
+     ]
+    },
+    {
+     "en": "A confidence vote allows parliament to show whether it supports a government.",
+     "zh": "信任投票让议会表明是否支持一个政府。",
+     "tip": "主干是 A vote allows parliament；听：whether引出是否支持。",
+     "focus": [
+      {
+       "text": "allows parliament to show",
+       "meaning": "让议会表明",
+       "note": "allow后接人或机构，再接to do。"
+      },
+      {
+       "text": "supports a government",
+       "meaning": "支持一个政府",
+       "note": "support可表示政治上的支持。"
+      }
+     ]
+    },
+    {
+     "en": "For the change to happen, Eisenkot must secure enough votes on Thursday.",
+     "zh": "要实现权力更替，艾森科特必须在周四获得足够票数。",
+     "tip": "主干是 Eisenkot must secure votes；听：句首For the change to happen说明条件。",
+     "focus": [
+      {
+       "text": "secure enough votes",
+       "meaning": "获得足够票数",
+       "note": "secure在此表示成功争取到。"
+      },
+      {
+       "text": "on Thursday",
+       "meaning": "在周四",
+       "note": "时间短语放在句末，说明投票时间。"
+      }
+     ]
+    },
+    {
+     "en": "The key question is whether the proposed government can win that majority.",
+     "zh": "关键问题是拟议中的政府能否赢得这场多数支持。",
+     "tip": "主干是 The key question is whether；听：whether从句说明问题内容。",
+     "focus": [
+      {
+       "text": "The key question",
+       "meaning": "关键问题",
+       "note": "常用于引出接下来需要关注的事。"
+      },
+      {
+       "text": "win that majority",
+       "meaning": "赢得多数支持",
+       "note": "win在此表示取得支持或票数。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Eisenkot need to win the confidence vote?",
+     "options": [
+      "A simple majority",
+      "A unanimous vote",
+      "Support from the prime minister",
+      "A new election date"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，艾森科特只需要在信任投票中获得简单多数。"
+    },
+    {
+     "q": "Who is Eisenkot expected to replace as prime minister?",
+     "options": [
+      "Gadi Eisenkot",
+      "Benjamin Netanyahu",
+      "A parliament speaker",
+      "A government minister"
+     ],
+     "answer": 1,
+     "explainZh": "艾森科特预计将取代内塔尼亚胡出任总理。"
+    }
+   ]
+  },
+  {
+   "id": "19c9ulu",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+   "publishedAt": "2026-12-08T23:15:44.000Z",
+   "title": "New Russian Tactics Change Daily Life in Kyiv",
+   "titleZh": "俄罗斯新战术改变基辅日常生活",
+   "summaryZh": "俄罗斯改变了攻击基辅的方式，使用高速喷气式无人机和导弹，昼夜发动袭击，造成乌克兰人死亡并损坏建筑。袭击方式的变化让基辅居民的生活受到影响，也使后续攻击值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "New Russian tactics have killed Ukrainians, damaged buildings, and changed daily life in Kyiv.",
+     "zh": "俄罗斯的新战术造成乌克兰人死亡、建筑受损，也改变了基辅的日常生活。",
+     "tip": "主干：新战术造成伤亡、破坏并改变生活；听：注意三个并列动词。",
+     "focus": [
+      {
+       "text": "damaged buildings",
+       "meaning": "损坏建筑",
+       "note": "常用于描述袭击造成的破坏。"
+      },
+      {
+       "text": "daily life",
+       "meaning": "日常生活",
+       "note": "常指人们平时的生活状态。"
+      }
+     ]
+    },
+    {
+     "en": "Before this year, Russian forces attacked Kyiv at night with drones that were easier to intercept.",
+     "zh": "在今年之前，俄罗斯军队会在夜间使用较容易拦截的无人机袭击基辅。",
+     "tip": "主干：俄军夜间用无人机袭击基辅；听：that 后接补充说明。",
+     "focus": [
+      {
+       "text": "at night",
+       "meaning": "在夜间",
+       "note": "表示某事发生的时间。"
+      },
+      {
+       "text": "easier to intercept",
+       "meaning": "更容易拦截",
+       "note": "比较结构，描述拦截的难易程度。"
+      }
+     ]
+    },
+    {
+     "en": "Now, they are using fast-moving, jet-powered drones and missiles instead.",
+     "zh": "现在，他们改为使用高速喷气式无人机和导弹。",
+     "tip": "主干：他们现在改用无人机和导弹；听：重读 fast-moving 和 jet-powered。",
+     "focus": [
+      {
+       "text": "fast-moving",
+       "meaning": "高速移动的",
+       "note": "用来描述移动速度很快。"
+      },
+      {
+       "text": "jet-powered drones",
+       "meaning": "喷气式无人机",
+       "note": "名词短语，说明无人机的动力类型。"
+      }
+     ]
+    },
+    {
+     "en": "These weapons are hitting Kyiv during both the day and the night.",
+     "zh": "这些武器在白天和夜间都袭击基辅。",
+     "tip": "主干：这些武器昼夜袭击基辅；听：注意 both...and... 的并列结构。",
+     "focus": [
+      {
+       "text": "hitting Kyiv",
+       "meaning": "袭击基辅",
+       "note": "新闻中常用 hit 描述攻击目标。"
+      }
+     ]
+    },
+    {
+     "en": "The shift means residents face attacks at more times of day than before.",
+     "zh": "这种变化意味着居民在一天中更多时段都可能面临袭击。",
+     "tip": "主干：变化意味着居民面临更多时段的袭击；听：重读 more times。",
+     "focus": [
+      {
+       "text": "the shift means",
+       "meaning": "这种变化意味着",
+       "note": "用于引出变化带来的结果。"
+      },
+      {
+       "text": "face attacks",
+       "meaning": "面临袭击",
+       "note": "face 在此表示遭遇或必须应对。"
+      }
+     ]
+    },
+    {
+     "en": "The new drones move faster than the drones used in earlier nighttime attacks.",
+     "zh": "新型无人机比早前夜间袭击中使用的无人机速度更快。",
+     "tip": "主干：新无人机比旧无人机快；听：注意 faster than 的比较结构。",
+     "focus": [
+      {
+       "text": "move faster than",
+       "meaning": "比……移动得更快",
+       "note": "用于比较两者的速度。"
+      },
+      {
+       "text": "earlier nighttime attacks",
+       "meaning": "早前的夜间袭击",
+       "note": "earlier 表示发生在更早的时候。"
+      }
+     ]
+    },
+    {
+     "en": "The attacks have caused deaths and damage, while disrupting life across the Ukrainian capital.",
+     "zh": "这些袭击造成人员死亡和财产损失，也扰乱了乌克兰首都的生活。",
+     "tip": "主干：袭击造成伤亡和破坏，同时扰乱生活；听：while 引出并行结果。",
+     "focus": [
+      {
+       "text": "caused deaths and damage",
+       "meaning": "造成人员死亡和损失",
+       "note": "概括袭击带来的严重后果。"
+      },
+      {
+       "text": "the Ukrainian capital",
+       "meaning": "乌克兰首都",
+       "note": "指基辅的另一种说法。"
+      }
+     ]
+    },
+    {
+     "en": "The change matters because people in Kyiv now face a different pattern of attacks.",
+     "zh": "这种变化很重要，因为基辅居民现在面对的是不同的袭击模式。",
+     "tip": "主干：变化重要，因为袭击模式改变；听：because 引出原因。",
+     "focus": [
+      {
+       "text": "The change matters",
+       "meaning": "这种变化很重要",
+       "note": "用于说明一件事具有重要影响。"
+      },
+      {
+       "text": "a different pattern of attacks",
+       "meaning": "不同的袭击模式",
+       "note": "pattern 指反复出现的方式或规律。"
+      }
+     ]
+    },
+    {
+     "en": "What to watch next is whether these tactics continue to affect the city day and night.",
+     "zh": "接下来值得关注的是，这些战术是否会继续昼夜影响这座城市。",
+     "tip": "主干：关注这些战术是否继续影响城市；听：whether 引出间接疑问。",
+     "focus": [
+      {
+       "text": "What to watch next",
+       "meaning": "接下来值得关注的事",
+       "note": "常用于新闻结尾，引出后续发展。"
+      },
+      {
+       "text": "day and night",
+       "meaning": "昼夜；不分昼夜",
+       "note": "强调持续或全天候发生。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What has changed in the attacks on Kyiv?",
+     "options": [
+      "They now happen only at night.",
+      "They now use faster drones and missiles, day and night.",
+      "They have stopped damaging buildings.",
+      "They now use drones that are easier to intercept."
+     ],
+     "answer": 1,
+     "explainZh": "材料指出，俄方现在使用高速喷气式无人机和导弹，昼夜袭击基辅。"
+    },
+    {
+     "q": "What was true of the drones used before this year?",
+     "options": [
+      "They were easier to intercept.",
+      "They were powered by jets.",
+      "They attacked during the day only.",
+      "They did not reach Kyiv."
+     ],
+     "answer": 0,
+     "explainZh": "摘要说，今年之前夜间使用的无人机比较容易拦截。"
+    }
+   ]
+  },
+  {
+   "id": "1yfus2m",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+   "publishedAt": "2026-12-09T19:04:07.000Z",
+   "title": "Canada Unveils North Star Plan to Reduce Reliance on the US",
+   "titleZh": "加拿大推出“北极星”计划，减少对美国的依赖",
+   "summaryZh": "加拿大公布二十年来首份重大外交政策计划，旨在减少对美国的依赖，并加强与欧洲、中国和印度的关系。该计划强调战略自主和国家韧性，未来将关注加拿大如何落实这些目标。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Canada has unveiled a new foreign policy plan called North Star, aiming to reduce its reliance on the United States.",
+     "zh": "加拿大公布了一项名为“北极星”的新外交政策计划，旨在减少对美国的依赖。",
+     "tip": "主干：Canada has unveiled a plan；听：called 后接计划名称。",
+     "focus": [
+      {
+       "text": "foreign policy plan",
+       "meaning": "外交政策计划",
+       "note": "描述国家对外关系的总体方针。"
+      },
+      {
+       "text": "reduce its reliance on",
+       "meaning": "减少对……的依赖",
+       "note": "常用于谈论降低对某事物的依靠。"
+      }
+     ]
+    },
+    {
+     "en": "The plan is the country’s first major foreign policy update in two decades.",
+     "zh": "这是加拿大二十年来首次重大外交政策更新。",
+     "tip": "主干：The plan is an update；听：注意 first 和 major 的重读。",
+     "focus": [
+      {
+       "text": "major foreign policy update",
+       "meaning": "重大外交政策更新",
+       "note": "update 在此指政策调整或更新。"
+      },
+      {
+       "text": "in two decades",
+       "meaning": "在二十年间",
+       "note": "表示某事已有二十年未发生。"
+      }
+     ]
+    },
+    {
+     "en": "Ottawa says Canada will no longer be overly reliant on any one partner.",
+     "zh": "加拿大政府表示，加拿大将不再过度依赖任何单一伙伴。",
+     "tip": "主干：Canada will no longer be reliant；听：will 和 no 可能弱读。",
+     "focus": [
+      {
+       "text": "overly reliant on",
+       "meaning": "过度依赖",
+       "note": "reliant on 后接依靠的对象。"
+      },
+      {
+       "text": "any one partner",
+       "meaning": "任何单一伙伴",
+       "note": "强调不把依赖集中在一个伙伴身上。"
+      }
+     ]
+    },
+    {
+     "en": "The policy renews attention to Europe, which Ottawa describes as a cornerstone relationship.",
+     "zh": "该政策重新重视欧洲关系，加拿大政府称其为基石关系。",
+     "tip": "主干：The policy renews attention；听：which 引出补充说明。",
+     "focus": [
+      {
+       "text": "renews attention to",
+       "meaning": "重新关注",
+       "note": "表示再次给予某事项更多关注。"
+      },
+      {
+       "text": "cornerstone relationship",
+       "meaning": "基石关系",
+       "note": "比喻对整体外交至关重要的关系。"
+      }
+     ]
+    },
+    {
+     "en": "It also underlines the importance of Canada’s relationships with China and India.",
+     "zh": "该政策还强调了加拿大与中国和印度关系的重要性。",
+     "tip": "主干：It underlines the importance；听：注意 China and India 的并列。",
+     "focus": [
+      {
+       "text": "underlines the importance",
+       "meaning": "强调……的重要性",
+       "note": "underline 在此表示突出或强调。"
+      },
+      {
+       "text": "relationships with",
+       "meaning": "与……的关系",
+       "note": "常用于描述国家间关系。"
+      }
+     ]
+    },
+    {
+     "en": "The plan calls for greater strategic autonomy and stronger national resilience.",
+     "zh": "该计划呼吁加强战略自主和国家韧性。",
+     "tip": "主干：The plan calls for；听：greater 和 stronger 后接目标。",
+     "focus": [
+      {
+       "text": "strategic autonomy",
+       "meaning": "战略自主",
+       "note": "指自主制定战略选择的能力。"
+      },
+      {
+       "text": "national resilience",
+       "meaning": "国家韧性",
+       "note": "指国家应对压力和冲击的能力。"
+      }
+     ]
+    },
+    {
+     "en": "This shift follows threats and aggression from Canada’s southern ally, the United States.",
+     "zh": "这一转变发生在加拿大南方盟友美国发出威胁并采取强硬行动之后。",
+     "tip": "主干：This shift follows threats and aggression；听：句尾说明盟友身份。",
+     "focus": [
+      {
+       "text": "follows threats and aggression",
+       "meaning": "发生在威胁和强硬行动之后",
+       "note": "follow 在此表示时间上的先后关系。"
+      },
+      {
+       "text": "southern ally",
+       "meaning": "南方盟友",
+       "note": "此处指地理位置在加拿大南方的盟友。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement marks a pivot away from Canada’s longstanding dependence on the US.",
+     "zh": "这项声明标志着加拿大开始摆脱长期以来对美国的依赖。",
+     "tip": "主干：The announcement marks a pivot；听：away from 与 dependence 连读。",
+     "focus": [
+      {
+       "text": "marks a pivot away from",
+       "meaning": "标志着转向、逐步摆脱",
+       "note": "pivot away from 表示改变原有方向。"
+      },
+      {
+       "text": "longstanding dependence",
+       "meaning": "长期依赖",
+       "note": "longstanding 强调持续时间很长。"
+      }
+     ]
+    },
+    {
+     "en": "The next question is how Canada will build these partnerships and put its goals into practice.",
+     "zh": "接下来要关注的是，加拿大将如何发展这些伙伴关系并落实其目标。",
+     "tip": "主干：The next question is how Canada will build；听：how 引出间接问题。",
+     "focus": [
+      {
+       "text": "build these partnerships",
+       "meaning": "发展这些伙伴关系",
+       "note": "build 可表示逐步建立或加强关系。"
+      },
+      {
+       "text": "put its goals into practice",
+       "meaning": "落实其目标",
+       "note": "put ... into practice 表示付诸实施。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main aim of Canada’s North Star plan?",
+     "options": [
+      "To reduce reliance on the United States",
+      "To end relations with Europe",
+      "To create a new trade currency",
+      "To increase reliance on one partner"
+     ],
+     "answer": 0,
+     "explainZh": "报道指出，该计划旨在减少加拿大对美国的依赖，并避免过度依赖任何单一伙伴。"
+    },
+    {
+     "q": "Which relationships does the plan give renewed attention to?",
+     "options": [
+      "Europe, China, and India",
+      "Australia, Japan, and Brazil",
+      "The United States and Mexico only",
+      "Africa and South America"
+     ],
+     "answer": 0,
+     "explainZh": "计划重新重视加拿大与欧洲的关系，并强调中国和印度的重要性。"
+    }
+   ]
+  },
+  {
+   "id": "ljrf9n",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-09T21:02:37.000Z",
+   "title": "Federal Reserve Raises Rates and Signals More Hikes in 2027",
+   "titleZh": "美联储加息，并暗示2027年可能继续加息",
+   "summaryZh": "美联储上调美国利率，并表示2027年可能进一步加息。此前，特朗普称高利率“非常不公平”，并表示低利率有助于政府偿还债务。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The Federal Reserve has raised US interest rates and signaled that further increases are likely in 2027.",
+     "zh": "美联储上调了美国利率，并暗示2027年可能进一步加息。",
+     "tip": "主干是美联储加息并暗示未来还会加息；听：注意 raised 和 signaled 的重音。",
+     "focus": [
+      {
+       "text": "raised US interest rates",
+       "meaning": "上调美国利率",
+       "note": "常见的政策与经济表达。"
+      },
+      {
+       "text": "further increases are likely",
+       "meaning": "可能会进一步上升",
+       "note": "likely 表示某事很有可能发生。"
+      }
+     ]
+    },
+    {
+     "en": "The decision puts borrowing costs in focus for households, businesses, and the federal government.",
+     "zh": "这一决定让家庭、企业和联邦政府的借贷成本成为关注焦点。",
+     "tip": "主干是决定让借贷成本受到关注；听：注意 puts 和 borrowing 的连读。",
+     "focus": [
+      {
+       "text": "borrowing costs",
+       "meaning": "借贷成本",
+       "note": "指借钱时需要支付的成本。"
+      },
+      {
+       "text": "in focus",
+       "meaning": "成为关注焦点",
+       "note": "表示某问题受到特别关注。"
+      }
+     ]
+    },
+    {
+     "en": "The central bank also indicated that its policy could keep tightening beyond this latest move.",
+     "zh": "这家中央银行还表示，在此次最新举措之后，政策可能继续收紧。",
+     "tip": "主干是央行表示政策可能继续收紧；听：注意 could 的弱读。",
+     "focus": [
+      {
+       "text": "central bank",
+       "meaning": "中央银行",
+       "note": "负责货币政策的金融机构。"
+      },
+      {
+       "text": "keep tightening",
+       "meaning": "继续收紧",
+       "note": "keep 后接动词-ing，表示持续进行。"
+      }
+     ]
+    },
+    {
+     "en": "The signal points to more rate rises being possible during 2027.",
+     "zh": "这一信号表明，2027年期间仍可能再次加息。",
+     "tip": "主干是信号指向可能再次加息；听：注意 points to 后面的内容。",
+     "focus": [
+      {
+       "text": "points to",
+       "meaning": "表明；指向",
+       "note": "常用于说明某迹象显示什么。"
+      },
+      {
+       "text": "rate rises",
+       "meaning": "利率上升；加息",
+       "note": "简洁的经济新闻表达。"
+      }
+     ]
+    },
+    {
+     "en": "The move comes after Trump called higher interest rates “very unfair.”",
+     "zh": "这一举措出台前，特朗普称较高的利率“非常不公平”。",
+     "tip": "主干是此举发生在特朗普批评高利率之后；听：注意 called 后接评价。",
+     "focus": [
+      {
+       "text": "comes after",
+       "meaning": "发生在……之后",
+       "note": "用于交代事件的先后关系。"
+      },
+      {
+       "text": "higher interest rates",
+       "meaning": "较高的利率",
+       "note": "higher 表示比原来或其他利率更高。"
+      }
+     ]
+    },
+    {
+     "en": "He also said lower rates would help the government pay down its debt.",
+     "zh": "他还表示，较低的利率将有助于政府偿还债务。",
+     "tip": "主干是他说低利率会帮助政府还债；听：注意 would help 的连读。",
+     "focus": [
+      {
+       "text": "lower rates",
+       "meaning": "较低的利率",
+       "note": "lower 是 low 的比较级。"
+      },
+      {
+       "text": "pay down its debt",
+       "meaning": "偿还债务",
+       "note": "pay down 指逐步减少或偿还欠款。"
+      }
+     ]
+    },
+    {
+     "en": "Interest rates affect the cost of borrowing, so central bank decisions can matter widely.",
+     "zh": "利率会影响借贷成本，因此央行的决定可能影响广泛。",
+     "tip": "主干是利率影响借贷成本，所以央行决策影响广泛；听：注意 so 连接因果。",
+     "focus": [
+      {
+       "text": "cost of borrowing",
+       "meaning": "借贷成本",
+       "note": "借款者需要承担的利息等费用。"
+      },
+      {
+       "text": "matter widely",
+       "meaning": "产生广泛影响",
+       "note": "matter 表示重要或有影响。"
+      }
+     ]
+    },
+    {
+     "en": "The disagreement highlights different views about rates and the government’s debt burden.",
+     "zh": "这一分歧凸显了对利率和政府债务负担的不同看法。",
+     "tip": "主干是分歧凸显不同看法；听：注意 highlights 的重音和后面的并列项。",
+     "focus": [
+      {
+       "text": "highlights different views",
+       "meaning": "凸显不同看法",
+       "note": "highlight 可表示突出某个问题。"
+      },
+      {
+       "text": "debt burden",
+       "meaning": "债务负担",
+       "note": "指债务带来的财务压力。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further signals about the Fed’s plans as 2027 approaches.",
+     "zh": "随着2027年临近，关注美联储是否会释放进一步的政策信号。",
+     "tip": "主干是关注美联储计划的更多信号；听：注意 watch for 表示留意。",
+     "focus": [
+      {
+       "text": "further signals",
+       "meaning": "进一步的信号",
+       "note": "指后续可能透露的信息。"
+      },
+      {
+       "text": "as 2027 approaches",
+       "meaning": "随着2027年临近",
+       "note": "as 在此引出同时发生的时间背景。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the Federal Reserve signal about 2027?",
+     "options": [
+      "Interest rates may rise further.",
+      "Interest rates will stay unchanged.",
+      "The government will cut its debt.",
+      "The Fed will stop setting rates."
+     ],
+     "answer": 0,
+     "explainZh": "报道说，美联储暗示2027年可能进一步加息。"
+    },
+    {
+     "q": "What did Trump say lower interest rates would help the government do?",
+     "options": [
+      "Increase business borrowing.",
+      "Pay down its debt.",
+      "Raise interest rates.",
+      "Change the Federal Reserve."
+     ],
+     "answer": 1,
+     "explainZh": "特朗普表示，较低的利率有助于政府偿还债务。"
+    }
+   ]
+  }
+ ]
+}
