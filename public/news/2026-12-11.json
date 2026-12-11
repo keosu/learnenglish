@@ -1,0 +1,1804 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T11:56:48.509Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1hwli7s",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "publishedAt": "2026-12-10T21:28:16.000Z",
+   "title": "Nvidia Will Keep Ownership of AI Cloud Systems to Curb Chip Smuggling",
+   "titleZh": "英伟达将保留人工智能云系统所有权以遏制芯片走私",
+   "summaryZh": "英伟达首席执行官黄仁勋表示，公司将保留提供给区域云服务商的计算机系统所有权，以回应芯片走私担忧。新合规政策的具体内容及其能否有效应对走私问题，仍值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia says it will keep ownership of the AI cloud systems it supplies to regional providers.",
+     "zh": "英伟达表示，将保留其提供给区域服务商的人工智能云系统的所有权。",
+     "tip": "主干是 Nvidia says it will keep ownership；听：连读 it will。",
+     "focus": [
+      {
+       "text": "keep ownership",
+       "meaning": "保留所有权",
+       "note": "常用于说明资产或系统的归属。"
+      },
+      {
+       "text": "regional providers",
+       "meaning": "区域服务商",
+       "note": "指在特定地区提供服务的公司。"
+      }
+     ]
+    },
+    {
+     "en": "The policy comes as the company responds to concerns about chip smuggling.",
+     "zh": "这项政策出台之际，公司正回应有关芯片走私的担忧。",
+     "tip": "主干是 The policy comes；听：重读 responds 和 chip smuggling。",
+     "focus": [
+      {
+       "text": "responds to concerns",
+       "meaning": "回应担忧",
+       "note": "常用于描述机构对疑虑采取行动。"
+      },
+      {
+       "text": "chip smuggling",
+       "meaning": "芯片走私",
+       "note": "指非法运输芯片。"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia CEO Jensen Huang described the plan in prepared remarks for a US House hearing.",
+     "zh": "英伟达首席执行官黄仁勋在为美国众议院听证会准备的发言中介绍了该计划。",
+     "tip": "主干是 Jensen Huang described the plan；听：prepared remarks 连读较快。",
+     "focus": [
+      {
+       "text": "prepared remarks",
+       "meaning": "准备好的发言",
+       "note": "指事先写好或准备的讲话内容。"
+      },
+      {
+       "text": "House hearing",
+       "meaning": "众议院听证会",
+       "note": "指众议院举行的正式听证活动。"
+      }
+     ]
+    },
+    {
+     "en": "The hearing is before the House Intelligence Committee and is closed to the public.",
+     "zh": "这场听证会由众议院情报委员会举行，不对公众开放。",
+     "tip": "主干是 The hearing is closed；听：is before 中的 is 弱读。",
+     "focus": [
+      {
+       "text": "Intelligence Committee",
+       "meaning": "情报委员会",
+       "note": "此处指美国众议院的相关委员会。"
+      },
+      {
+       "text": "closed to the public",
+       "meaning": "不对公众开放",
+       "note": "用于说明活动不向公众开放。"
+      }
+     ]
+    },
+    {
+     "en": "Bloomberg had earlier reported that Nvidia planned to retain ownership of these systems.",
+     "zh": "彭博社此前报道，英伟达计划保留这些系统的所有权。",
+     "tip": "主干是 Bloomberg had reported；听：had earlier 中的 had 弱读。",
+     "focus": [
+      {
+       "text": "had earlier reported",
+       "meaning": "此前曾报道",
+       "note": "用于标明消息先前已被报道。"
+      },
+      {
+       "text": "retain ownership",
+       "meaning": "保留所有权",
+       "note": "retain 表示继续持有或保有。"
+      }
+     ]
+    },
+    {
+     "en": "Regional cloud providers receive the computer systems from Nvidia for their services.",
+     "zh": "区域云服务商从英伟达获得这些计算机系统，用于提供服务。",
+     "tip": "主干是 providers receive the systems；听：receive the 中的 the 弱读。",
+     "focus": [
+      {
+       "text": "regional cloud providers",
+       "meaning": "区域云服务商",
+       "note": "指在特定地区提供云服务的公司。"
+      },
+      {
+       "text": "computer systems",
+       "meaning": "计算机系统",
+       "note": "指用于处理和运行任务的计算设备。"
+      }
+     ]
+    },
+    {
+     "en": "Keeping ownership is part of Nvidia's new compliance policy, according to Huang's remarks.",
+     "zh": "根据黄仁勋的发言，保留所有权是英伟达新合规政策的一部分。",
+     "tip": "主干是 Keeping ownership is part；听：句首动名词短语作主语。",
+     "focus": [
+      {
+       "text": "new compliance policy",
+       "meaning": "新的合规政策",
+       "note": "指确保遵守规定的政策。"
+      },
+      {
+       "text": "part of",
+       "meaning": "……的一部分",
+       "note": "用于说明某项内容属于整体。"
+      }
+     ]
+    },
+    {
+     "en": "The move matters because it directly addresses concerns about illegal chip shipments.",
+     "zh": "这一举措很重要，因为它直接回应了有关芯片非法运输的担忧。",
+     "tip": "主干是 The move matters；听：because 后说明原因，重读 directly。",
+     "focus": [
+      {
+       "text": "directly addresses",
+       "meaning": "直接回应",
+       "note": "表示针对问题作出回应。"
+      },
+      {
+       "text": "illegal chip shipments",
+       "meaning": "非法芯片运输",
+       "note": "指违反规定运送芯片。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about how Nvidia will put the ownership policy into practice.",
+     "zh": "接下来应关注英伟达将如何落实所有权政策的更多细节。",
+     "tip": "主干是 Watch for further details；听：how 引导具体内容，注意句末重音。",
+     "focus": [
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "常用于提示后续信息。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Nvidia say it will retain ownership of?",
+     "options": [
+      "AI cloud systems it supplies",
+      "The House Intelligence Committee",
+      "All regional cloud providers",
+      "The computer chips reported by Bloomberg"
+     ],
+     "answer": 0,
+     "explainZh": "黄仁勋表示，英伟达将保留其提供给区域云服务商的计算机系统所有权。"
+    },
+    {
+     "q": "Why is Nvidia adopting the new compliance policy?",
+     "options": [
+      "To open its hearing to the public",
+      "To respond to concerns about chip smuggling",
+      "To replace regional cloud providers",
+      "To change the House committee"
+     ],
+     "answer": 1,
+     "explainZh": "材料指出，这项新政策是为了回应对芯片走私的担忧。"
+    }
+   ]
+  },
+  {
+   "id": "1bkpqcr",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "publishedAt": "2026-12-10T21:14:59.000Z",
+   "title": "Google Engineer Resigns Over AI Development Pace",
+   "titleZh": "谷歌工程师因人工智能发展速度辞职",
+   "summaryZh": "在谷歌工作14年后，工程师杰夫·克林格公开辞职，原因是公司不再坚持不研发人工智能武器的立场，以及他所说的人工智能发展速度过于鲁莽。这一辞职让人关注谷歌的人工智能政策，以及科技公司如何处理人工智能武器问题。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A Google engineer has publicly resigned, citing concerns about the company’s artificial intelligence policies.",
+     "zh": "一名谷歌工程师公开辞职，理由是担心公司的人工智能政策。",
+     "tip": "主干是“engineer has resigned”；听：注意 has publicly 的连读。",
+     "focus": [
+      {
+       "text": "publicly resigned",
+       "meaning": "公开辞职",
+       "note": "副词说明辞职的公开性质。"
+      }
+     ]
+    },
+    {
+     "en": "Jeff Klingner left after 14 years at the technology company.",
+     "zh": "杰夫·克林格在这家科技公司工作14年后离职。",
+     "tip": "主干是“Jeff Klingner left”；听：重读 after 14 years。",
+     "focus": [
+      {
+       "text": "after 14 years",
+       "meaning": "在14年之后",
+       "note": "常用于说明某段经历结束的时间。"
+      }
+     ]
+    },
+    {
+     "en": "He objected to Google’s break with its earlier stance on building AI weapons.",
+     "zh": "他反对谷歌不再坚持此前关于研发人工智能武器的立场。",
+     "tip": "主干是“He objected”；听：break with 连读，注意后接立场。",
+     "focus": [
+      {
+       "text": "break with its earlier stance",
+       "meaning": "不再坚持此前的立场",
+       "note": "break with 表示放弃或偏离原有做法。"
+      },
+      {
+       "text": "building AI weapons",
+       "meaning": "研发人工智能武器",
+       "note": "动名词短语，说明相关立场的内容。"
+      }
+     ]
+    },
+    {
+     "en": "Klingner also described the company’s AI development pace as reckless.",
+     "zh": "克林格还将公司的人工智能发展速度描述为鲁莽。",
+     "tip": "主干是“Klingner described the pace as reckless”；听：重读 reckless。",
+     "focus": [
+      {
+       "text": "development pace",
+       "meaning": "发展速度",
+       "note": "名词组合，常用于讨论进展快慢。"
+      }
+     ]
+    },
+    {
+     "en": "His resignation follows 14 years of work at Google, according to the report.",
+     "zh": "据报道，他在谷歌工作14年后辞职。",
+     "tip": "主干是“His resignation follows”；听：according to the report 是补充信息。",
+     "focus": [
+      {
+       "text": "14 years of work",
+       "meaning": "14年的工作",
+       "note": "of 后接经历或活动的名词。"
+      },
+      {
+       "text": "according to the report",
+       "meaning": "据报道",
+       "note": "用于指出信息来源。"
+      }
+     ]
+    },
+    {
+     "en": "The dispute centers on the company’s position on AI weapons and development speed.",
+     "zh": "这场分歧围绕公司对人工智能武器的立场及发展速度展开。",
+     "tip": "主干是“The dispute centers on”；听：注意 position 后的介词 on。",
+     "focus": [
+      {
+       "text": "centers on",
+       "meaning": "围绕；重点在于",
+       "note": "常用于概括争论或讨论的核心。"
+      },
+      {
+       "text": "the company’s position",
+       "meaning": "公司的立场",
+       "note": "position 可指对某议题的态度。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not provide further details about Google’s response to his resignation.",
+     "zh": "报道没有提供谷歌对此次辞职的回应详情。",
+     "tip": "主干是“The report does not provide”；听：弱读 does not。",
+     "focus": [
+      {
+       "text": "provide further details",
+       "meaning": "提供更多详情",
+       "note": "常用于说明信息是否充分。"
+      },
+      {
+       "text": "response to his resignation",
+       "meaning": "对他辞职的回应",
+       "note": "response to 表示针对某事的回应。"
+      }
+     ]
+    },
+    {
+     "en": "The case highlights questions about how technology firms approach AI weapons.",
+     "zh": "这一事件凸显了科技公司如何看待人工智能武器的问题。",
+     "tip": "主干是“The case highlights questions”；听：how 引导的从句说明问题内容。",
+     "focus": [
+      {
+       "text": "highlights questions",
+       "meaning": "凸显问题",
+       "note": "highlight 表示强调或使某事受到关注。"
+      },
+      {
+       "text": "approach AI weapons",
+       "meaning": "看待人工智能武器",
+       "note": "approach 作动词时表示处理或看待某事。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for any further details about Google’s policies or its response.",
+     "zh": "请关注谷歌政策或回应方面是否出现更多详情。",
+     "tip": "主干是“Watch for details”；听：注意 any further 的弱读和连读。",
+     "focus": [
+      {
+       "text": "Watch for",
+       "meaning": "留意；关注",
+       "note": "常用于提示听众关注后续消息。"
+      },
+      {
+       "text": "further details",
+       "meaning": "更多详情",
+       "note": "further 表示额外或进一步的。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How long had Jeff Klingner worked at Google?",
+     "options": [
+      "Four years",
+      "Ten years",
+      "Fourteen years",
+      "Twenty years"
+     ],
+     "answer": 2,
+     "explainZh": "报道说，克林格在谷歌工作了14年后辞职。"
+    },
+    {
+     "q": "What concerns did Klingner cite for resigning?",
+     "options": [
+      "The company’s AI weapons stance and development pace",
+      "A change in his job location",
+      "A new company leadership team",
+      "A disagreement about product prices"
+     ],
+     "answer": 0,
+     "explainZh": "报道提到，他反对谷歌在人工智能武器立场上的转变，也批评人工智能发展速度过快。"
+    }
+   ]
+  },
+  {
+   "id": "hmmhdp",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "publishedAt": "2026-12-10T14:58:02.000Z",
+   "title": "Nscale Pauses Construction on Anthropic Data Center",
+   "titleZh": "Nscale暂停建设为Anthropic打造的数据中心",
+   "summaryZh": "Nscale表示，将暂停一座为Anthropic建设的数据中心的施工。此举显示，英伟达的紧缩时期似乎正影响相关项目。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nscale says it is halting construction at a data center being built for Anthropic.",
+     "zh": "Nscale表示，将暂停一座正在为Anthropic建设的数据中心的施工。",
+     "tip": "主干是Nscale says it is halting construction；听：注意 halting construction 的重音。",
+     "focus": [
+      {
+       "text": "halting construction",
+       "meaning": "暂停施工",
+       "note": "常用来描述工程暂时停止。"
+      },
+      {
+       "text": "being built for Anthropic",
+       "meaning": "正在为Anthropic建设",
+       "note": "被动进行时，说明项目的用途。"
+      }
+     ]
+    },
+    {
+     "en": "The company has not said when work on the facility might resume.",
+     "zh": "该公司尚未说明这座设施何时可能恢复施工。",
+     "tip": "主干是The company has not said；听：注意 might resume 中的弱读。",
+     "focus": [
+      {
+       "text": "work on the facility",
+       "meaning": "这座设施的施工",
+       "note": "work on 表示从事或推进某项工作。"
+      },
+      {
+       "text": "might resume",
+       "meaning": "可能恢复",
+       "note": "might 表示不确定的可能性。"
+      }
+     ]
+    },
+    {
+     "en": "The project is a data center intended to serve Anthropic.",
+     "zh": "该项目是一座计划为Anthropic提供服务的数据中心。",
+     "tip": "主干是The project is a data center；听：注意 intended to 的连读。",
+     "focus": [
+      {
+       "text": "intended to serve",
+       "meaning": "计划为……提供服务",
+       "note": "表达项目原定的用途。"
+      }
+     ]
+    },
+    {
+     "en": "Nscale says the pause comes as Nvidia's austerity era appears to be taking hold.",
+     "zh": "Nscale表示，此次暂停发生之际，英伟达的紧缩时期似乎正开始产生影响。",
+     "tip": "主干是Nscale says the pause comes；听：注意 appears to be 的弱读。",
+     "focus": [
+      {
+       "text": "austerity era",
+       "meaning": "紧缩时期",
+       "note": "指削减支出或采取节制措施的时期。"
+      },
+      {
+       "text": "taking hold",
+       "meaning": "开始产生影响",
+       "note": "常用于描述趋势逐渐显现。"
+      }
+     ]
+    },
+    {
+     "en": "The report links that period of restraint with the halt in construction.",
+     "zh": "报道将这一紧缩时期与施工暂停联系起来。",
+     "tip": "主干是The report links A with B；听：留意 links that 中的连读。",
+     "focus": [
+      {
+       "text": "period of restraint",
+       "meaning": "紧缩时期",
+       "note": "restraint 可指支出或行动上的克制。"
+      },
+      {
+       "text": "halt in construction",
+       "meaning": "施工暂停",
+       "note": "halt 作名词，表示停止或暂停。"
+      }
+     ]
+    },
+    {
+     "en": "The available information does not explain the project's precise schedule or next steps.",
+     "zh": "目前提供的信息没有说明该项目的具体日程或后续步骤。",
+     "tip": "主干是The available information does not explain；听：注意 does not 的弱读。",
+     "focus": [
+      {
+       "text": "precise schedule",
+       "meaning": "具体日程",
+       "note": "precise 强调准确、明确。"
+      },
+      {
+       "text": "next steps",
+       "meaning": "后续步骤",
+       "note": "新闻中常用于指接下来的行动。"
+      }
+     ]
+    },
+    {
+     "en": "Data centers house computing systems that support digital services and artificial intelligence.",
+     "zh": "数据中心容纳支持数字服务和人工智能的计算系统。",
+     "tip": "主干是Data centers house computing systems；听：注意 that 后面的轻读。",
+     "focus": [
+      {
+       "text": "house computing systems",
+       "meaning": "容纳计算系统",
+       "note": "house 在此作动词，表示容纳。"
+      },
+      {
+       "text": "support digital services",
+       "meaning": "支持数字服务",
+       "note": "support 表示为服务提供技术支撑。"
+      }
+     ]
+    },
+    {
+     "en": "The pause matters because the facility was being built for a prominent AI company.",
+     "zh": "此次暂停值得关注，因为这座设施原本是为一家知名人工智能公司建设的。",
+     "tip": "主干是The pause matters because the facility was being built；听：注意 matters 的重音。",
+     "focus": [
+      {
+       "text": "The pause matters",
+       "meaning": "此次暂停值得关注",
+       "note": "简洁表达事件的重要性。"
+      },
+      {
+       "text": "built for a prominent AI company",
+       "meaning": "为一家知名人工智能公司建设",
+       "note": "说明建设项目的服务对象。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for updates from Nscale on whether construction will restart and when.",
+     "zh": "请关注Nscale是否会恢复施工以及何时恢复的最新消息。",
+     "tip": "主干是Watch for updates；听：注意 whether 和 when 的并列。",
+     "focus": [
+      {
+       "text": "Watch for updates",
+       "meaning": "关注最新消息",
+       "note": "新闻结尾常用来提示后续关注点。"
+      },
+      {
+       "text": "construction will restart",
+       "meaning": "施工将会重启",
+       "note": "restart 表示重新开始。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Nscale say it is doing at the data center?",
+     "options": [
+      "Halting construction",
+      "Opening the facility",
+      "Changing its location",
+      "Expanding the project"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，Nscale表示正在暂停这座数据中心的施工。"
+    },
+    {
+     "q": "What key detail about the project's future is not provided?",
+     "options": [
+      "The project's precise schedule and next steps",
+      "The name of the company building it",
+      "The type of facility involved",
+      "The company it was being built for"
+     ],
+     "answer": 0,
+     "explainZh": "现有信息没有说明项目的具体日程或后续步骤。"
+    }
+   ]
+  },
+  {
+   "id": "162jvw7",
+   "category": "ai",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "publishedAt": "2026-12-10T15:05:52.000Z",
+   "title": "Hugging Face Trains the Next Olmo with Google Cloud TPUs",
+   "titleZh": "Hugging Face 使用 Google Cloud TPU 训练下一代 Olmo",
+   "summaryZh": "Hugging Face 将使用 Google Cloud 的 TPU 训练下一代 Olmo。这个合作把云端计算资源用于 AI 模型训练，值得关注后续进展。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Hugging Face is using Google Cloud TPUs to train the next Olmo model.",
+     "zh": "Hugging Face 正在使用 Google Cloud TPU 训练下一代 Olmo 模型。",
+     "tip": "主干是 Hugging Face is using TPUs；听：注意 to train 表目的。",
+     "focus": [
+      {
+       "text": "using Google Cloud TPUs",
+       "meaning": "使用 Google Cloud TPU",
+       "note": "using 后接工具或资源。"
+      },
+      {
+       "text": "the next Olmo model",
+       "meaning": "下一代 Olmo 模型",
+       "note": "next 表示接下来推出的版本。"
+      }
+     ]
+    },
+    {
+     "en": "The headline brings together Hugging Face, an AI company, and Google Cloud, its computing platform.",
+     "zh": "这条消息涉及人工智能公司 Hugging Face 和云计算平台 Google Cloud。",
+     "tip": "主干是 The headline brings together A and B；听：留意同位语补充说明。",
+     "focus": [
+      {
+       "text": "brings together",
+       "meaning": "把……联系在一起",
+       "note": "常用于描述合作或联合。"
+      },
+      {
+       "text": "computing platform",
+       "meaning": "计算平台",
+       "note": "说明提供计算服务的平台。"
+      }
+     ]
+    },
+    {
+     "en": "The project will use specialized chips called TPUs for the model’s training work.",
+     "zh": "这个项目将使用名为 TPU 的专用芯片来训练模型。",
+     "tip": "主干是 The project will use chips；听：called 后接名称说明。",
+     "focus": [
+      {
+       "text": "specialized chips",
+       "meaning": "专用芯片",
+       "note": "specialized 表示为特定用途设计。"
+      },
+      {
+       "text": "training work",
+       "meaning": "训练工作",
+       "note": "简洁表达模型训练任务。"
+      }
+     ]
+    },
+    {
+     "en": "Olmo is a model from Hugging Face, and this effort concerns its next version.",
+     "zh": "Olmo 是 Hugging Face 的一个模型，而这项工作涉及它的下一代版本。",
+     "tip": "主干由 and 连接两个事实；听：注意 its 指代 Olmo。",
+     "focus": [
+      {
+       "text": "a model from Hugging Face",
+       "meaning": "Hugging Face 的一个模型",
+       "note": "from 表示来源或所属。"
+      },
+      {
+       "text": "next version",
+       "meaning": "下一代版本",
+       "note": "常用于软件和产品迭代。"
+      }
+     ]
+    },
+    {
+     "en": "Cloud computing lets organizations access powerful hardware without owning every machine themselves.",
+     "zh": "云计算让组织能够使用强大的硬件，而不必自己拥有每一台机器。",
+     "tip": "主干是 Cloud computing lets organizations access hardware；听：without 后常弱读。",
+     "focus": [
+      {
+       "text": "access powerful hardware",
+       "meaning": "使用强大的硬件",
+       "note": "access 在此作动词，表示使用或获取。"
+      },
+      {
+       "text": "owning every machine",
+       "meaning": "拥有每一台机器",
+       "note": "动名词短语作 without 的宾语。"
+      }
+     ]
+    },
+    {
+     "en": "TPUs are designed for demanding machine-learning tasks, including the training of AI models.",
+     "zh": "TPU 专为要求较高的机器学习任务设计，包括训练人工智能模型。",
+     "tip": "主干是 TPUs are designed for tasks；听：including 引出例子。",
+     "focus": [
+      {
+       "text": "designed for demanding",
+       "meaning": "为高要求的任务设计",
+       "note": "design for 表示用途；demanding 表示要求高。"
+      },
+      {
+       "text": "training of AI models",
+       "meaning": "人工智能模型的训练",
+       "note": "名词短语说明具体任务。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement matters because training large models can require substantial computing resources.",
+     "zh": "这项消息值得关注，因为训练大型模型可能需要大量计算资源。",
+     "tip": "主干是 The announcement matters because...；听：重读 substantial 和 resources。",
+     "focus": [
+      {
+       "text": "the announcement matters",
+       "meaning": "这项消息很重要",
+       "note": "适合简短说明新闻意义。"
+      },
+      {
+       "text": "substantial computing resources",
+       "meaning": "大量计算资源",
+       "note": "substantial 表示数量或程度可观。"
+      }
+     ]
+    },
+    {
+     "en": "The headline does not give technical details, costs, or a schedule for the work.",
+     "zh": "标题没有提供这项工作的技术细节、成本或时间安排。",
+     "tip": "主干是 The headline does not give...；听：注意否定词 does not。",
+     "focus": [
+      {
+       "text": "technical details",
+       "meaning": "技术细节",
+       "note": "常用于介绍项目具体信息。"
+      },
+      {
+       "text": "a schedule for the work",
+       "meaning": "这项工作的时间安排",
+       "note": "schedule 指计划或时间表。"
+      }
+     ]
+    },
+    {
+     "en": "Listeners can watch for further information about the training project and the next Olmo model.",
+     "zh": "听众可以关注这项训练项目和下一代 Olmo 模型的后续信息。",
+     "tip": "主干是 Listeners can watch for information；听：watch for 连读时注意 for。",
+     "focus": [
+      {
+       "text": "watch for further information",
+       "meaning": "关注后续信息",
+       "note": "watch for 表示留意即将出现的消息。"
+      },
+      {
+       "text": "the training project",
+       "meaning": "训练项目",
+       "note": "简洁指代相关训练工作。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Hugging Face using to train the next Olmo model?",
+     "options": [
+      "Google Cloud TPUs",
+      "Personal computers",
+      "Mobile phones",
+      "Traditional cameras"
+     ],
+     "answer": 0,
+     "explainZh": "标题说明 Hugging Face 将使用 Google Cloud TPU 训练下一代 Olmo。"
+    },
+    {
+     "q": "What does the headline leave unspecified?",
+     "options": [
+      "The model’s name",
+      "The companies involved",
+      "Technical details, costs, and schedule",
+      "The use of TPUs"
+     ],
+     "answer": 2,
+     "explainZh": "标题没有提供技术细节、成本或项目时间安排。"
+    }
+   ]
+  },
+  {
+   "id": "1inpcdp",
+   "category": "ai",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "title": "OpenAI and Ligo Test AI on Molecular Structures",
+   "titleZh": "OpenAI与Ligo测试AI重建分子结构",
+   "summaryZh": "OpenAI与Ligo Biosciences建立了CryoAnalysisBench，用100项冷冻电镜任务测试AI。GPT-6.2 Astra在一些较简单的分子结构任务上达到了专家水平，这为评估AI能力提供了参考。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and Ligo Biosciences have built a new benchmark to test AI on molecular structures.",
+     "zh": "OpenAI与Ligo Biosciences建立了一项新基准，用于测试AI处理分子结构的能力。",
+     "tip": "主干：两家公司建立了基准；听：注意 built a 连读。",
+     "focus": [
+      {
+       "text": "built a new benchmark",
+       "meaning": "建立了一项新基准",
+       "note": "常用于描述评测工具或标准的创建。"
+      },
+      {
+       "text": "test AI",
+       "meaning": "测试人工智能",
+       "note": "test 后可接受测对象或能力。"
+      }
+     ]
+    },
+    {
+     "en": "The project, called CryoAnalysisBench, includes one hundred cryo-electron microscopy tasks.",
+     "zh": "这项名为CryoAnalysisBench的项目包含100项冷冻电镜任务。",
+     "tip": "主干：项目包含任务；听：called 后是项目名称的补充说明。",
+     "focus": [
+      {
+       "text": "includes one hundred",
+       "meaning": "包含一百项",
+       "note": "include 后接所包含的内容。"
+      },
+      {
+       "text": "cryo-electron microscopy tasks",
+       "meaning": "冷冻电镜任务",
+       "note": "专业名词，注意分段听清。"
+      }
+     ]
+    },
+    {
+     "en": "Researchers use these tasks to see how well AI can reconstruct molecular structures.",
+     "zh": "研究人员利用这些任务来检验AI重建分子结构的能力。",
+     "tip": "主干：研究人员用任务检验能力；听：how well 引出程度。",
+     "focus": [
+      {
+       "text": "see how well",
+       "meaning": "了解……做得有多好",
+       "note": "常用于说明评估目的。"
+      },
+      {
+       "text": "reconstruct molecular structures",
+       "meaning": "重建分子结构",
+       "note": "reconstruct 表示根据资料重新构建。"
+      }
+     ]
+    },
+    {
+     "en": "One system tested was GPT-6.2 Astra, developed by OpenAI.",
+     "zh": "接受测试的系统之一是OpenAI开发的GPT-6.2 Astra。",
+     "tip": "主干：一个受测系统是Astra；听：句尾 developed by 补充开发者。",
+     "focus": [
+      {
+       "text": "One system tested",
+       "meaning": "一个接受测试的系统",
+       "note": "tested 作后置修饰，省略了 that was。"
+      },
+      {
+       "text": "developed by OpenAI",
+       "meaning": "由OpenAI开发",
+       "note": "过去分词短语表示被动关系。"
+      }
+     ]
+    },
+    {
+     "en": "GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+     "zh": "在一些较简单的分子结构任务上，GPT-6.2 Astra达到了专家水平。",
+     "tip": "主干：Astra达到了专家结果；听：重音落在 matched 和 simpler。",
+     "focus": [
+      {
+       "text": "matched expert results",
+       "meaning": "达到专家水平",
+       "note": "match 在此表示表现与……相当。"
+      },
+      {
+       "text": "some simpler molecular structures",
+       "meaning": "一些较简单的分子结构",
+       "note": "some 限定范围，并非所有结构。"
+      }
+     ]
+    },
+    {
+     "en": "The results show strong performance on some tasks, not every kind of structure.",
+     "zh": "结果显示，它在一些任务上表现出色，但并非适用于所有类型的结构。",
+     "tip": "主干：结果显示表现出色；听：not every 表示并非全部。",
+     "focus": [
+      {
+       "text": "strong performance",
+       "meaning": "出色的表现",
+       "note": "常用于概括测试或比赛成绩。"
+      },
+      {
+       "text": "not every kind",
+       "meaning": "并非每一种",
+       "note": "部分否定，不等于“没有一种”。"
+      }
+     ]
+    },
+    {
+     "en": "Cryo-electron microscopy helps scientists study the shapes of very small biological structures.",
+     "zh": "冷冻电镜帮助科学家研究非常微小的生物结构形态。",
+     "tip": "主干：冷冻电镜帮助科学家研究形态；听：helps scientists 中注意辅音连接。",
+     "focus": [
+      {
+       "text": "helps scientists study",
+       "meaning": "帮助科学家研究",
+       "note": "help 后可直接接动词原形。"
+      },
+      {
+       "text": "very small biological structures",
+       "meaning": "非常微小的生物结构",
+       "note": "形容词依次修饰 structures。"
+      }
+     ]
+    },
+    {
+     "en": "A benchmark gives researchers a shared way to compare AI systems on defined tasks.",
+     "zh": "基准测试为研究人员提供了一种共同方法，用来比较AI系统完成指定任务的表现。",
+     "tip": "主干：基准提供比较方法；听：a shared way to 连读自然。",
+     "focus": [
+      {
+       "text": "a shared way",
+       "meaning": "一种共同的方法",
+       "note": "shared 强调多人或机构共同使用。"
+      },
+      {
+       "text": "compare AI systems",
+       "meaning": "比较AI系统",
+       "note": "compare A on tasks 表示按任务比较。"
+      }
+     ]
+    },
+    {
+     "en": "The benchmark may help clarify where AI matches experts and where it still falls short.",
+     "zh": "这项基准有助于明确AI在哪些方面能达到专家水平，又在哪些方面仍有不足。",
+     "tip": "主干：基准有助于明确两方面；听：where 重复引出对比。",
+     "focus": [
+      {
+       "text": "matches experts",
+       "meaning": "达到专家水平",
+       "note": "matches 后直接接比较对象。"
+      },
+      {
+       "text": "falls short",
+       "meaning": "未达预期；有所不足",
+       "note": "常用于描述能力或表现的局限。"
+      }
+     ]
+    },
+    {
+     "en": "Researchers will watch how AI performs across the benchmark's full range of molecular tasks.",
+     "zh": "研究人员将关注AI在这项基准的全部分子任务范围内表现如何。",
+     "tip": "主干：研究人员将关注表现；听：watch how 引出关注的内容。",
+     "focus": [
+      {
+       "text": "will watch how",
+       "meaning": "将关注……如何",
+       "note": "用于引出未来持续观察的事项。"
+      },
+      {
+       "text": "full range of",
+       "meaning": "全部范围的",
+       "note": "表示涵盖从头到尾的范围。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did OpenAI and Ligo Biosciences build?",
+     "options": [
+      "A benchmark with 100 cryo-EM tasks",
+      "A new microscope",
+      "A database of expert quotes",
+      "A system for treating diseases"
+     ],
+     "answer": 0,
+     "explainZh": "他们建立了CryoAnalysisBench，用100项冷冻电镜任务测试AI。"
+    },
+    {
+     "q": "What result did GPT-6.2 Astra achieve?",
+     "options": [
+      "It matched expert results on some simpler structures.",
+      "It outperformed experts on every task.",
+      "It completed all tasks without errors.",
+      "It replaced cryo-electron microscopy."
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，Astra在一些较简单的分子结构任务上达到了专家水平。"
+    }
+   ]
+  },
+  {
+   "id": "jyuk03",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "publishedAt": "2026-12-11T09:07:13.000Z",
+   "title": "Chamberlain Reconsiders Its MyQ Data Terms After Public Outcry",
+   "titleZh": "遭遇公众反对后，Chamberlain重新考虑MyQ数据条款",
+   "summaryZh": "Chamberlain似乎重新考虑了MyQ服务条款中涉及用户数据的规定。此前，新条款曾引发关注，因为它看起来允许公司广泛使用数据，包括训练人工智能。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Chamberlain appears to have reconsidered its MyQ data terms after facing public outcry.",
+     "zh": "面对公众强烈反对，Chamberlain似乎重新考虑了MyQ数据条款。",
+     "tip": "主干是 Chamberlain reconsidered its terms；听：连读 to have。",
+     "focus": [
+      {
+       "text": "public outcry",
+       "meaning": "公众强烈反对",
+       "note": "常用于描述公众对某事的强烈反响。"
+      }
+     ]
+    },
+    {
+     "en": "The company makes garage door openers and cameras under the Chamberlain and LiftMaster brands.",
+     "zh": "这家公司以Chamberlain和LiftMaster品牌生产车库门开启器和摄像头。",
+     "tip": "主干是 The company makes openers and cameras；听：并列名词间的节奏。",
+     "focus": [
+      {
+       "text": "garage door openers",
+       "meaning": "车库门开启器",
+       "note": "指用于开启车库门的设备。"
+      }
+     ]
+    },
+    {
+     "en": "The controversy began with new MyQ terms of service announced for those products.",
+     "zh": "这场争议始于针对这些产品公布的新MyQ服务条款。",
+     "tip": "主干是 The controversy began；听：began with 连读。",
+     "focus": [
+      {
+       "text": "terms of service",
+       "meaning": "服务条款",
+       "note": "常指使用软件或服务时适用的规则。"
+      }
+     ]
+    },
+    {
+     "en": "Those terms were set to take effect on January sixth.",
+     "zh": "这些条款原定于1月6日生效。",
+     "tip": "主干是 Those terms were set；听：to take 中的 to 常弱读。",
+     "focus": [
+      {
+       "text": "take effect",
+       "meaning": "生效",
+       "note": "常用于法律、规定或政策开始实施。"
+      }
+     ]
+    },
+    {
+     "en": "They appeared to give Chamberlain a lasting license to use customer data broadly.",
+     "zh": "这些条款看起来赋予Chamberlain长期广泛使用客户数据的许可。",
+     "tip": "主干是 They appeared to give a license；听：to use 中 to 弱读。",
+     "focus": [
+      {
+       "text": "lasting license",
+       "meaning": "长期许可",
+       "note": "描述有效期很长的授权。"
+      },
+      {
+       "text": "customer data",
+       "meaning": "客户数据",
+       "note": "指与客户有关的信息。"
+      }
+     ]
+    },
+    {
+     "en": "The reported uses included training artificial intelligence systems.",
+     "zh": "据报道，其中包括用这些数据训练人工智能系统。",
+     "tip": "主干是 The uses included training；听：句末重读 artificial intelligence。",
+     "focus": [
+      {
+       "text": "training artificial intelligence systems",
+       "meaning": "训练人工智能系统",
+       "note": "说明数据可能被用于训练AI。"
+      }
+     ]
+    },
+    {
+     "en": "The new rules concerned Chamberlain and LiftMaster openers and cameras.",
+     "zh": "新规定涉及Chamberlain和LiftMaster的开启器与摄像头。",
+     "tip": "主干是 The new rules concerned products；听：品牌名后注意并列结构。",
+     "focus": [
+      {
+       "text": "openers and cameras",
+       "meaning": "开启器和摄像头",
+       "note": "用 and 连接两类产品。"
+      }
+     ]
+    },
+    {
+     "en": "After the criticism, the company seems to have thought better of its approach.",
+     "zh": "遭到批评后，公司似乎改变了原先的做法。",
+     "tip": "主干是 the company seems to have thought better；听：seems to 中 to 弱读。",
+     "focus": [
+      {
+       "text": "thought better of",
+       "meaning": "改变主意；重新考虑",
+       "note": "常表示决定不再继续原先的做法。"
+      }
+     ]
+    },
+    {
+     "en": "The available information does not explain exactly what the company will change.",
+     "zh": "现有信息没有具体说明公司将作出哪些改变。",
+     "tip": "主干是 The information does not explain；听：does not 常弱读为 doesn't。",
+     "focus": [
+      {
+       "text": "does not explain exactly",
+       "meaning": "没有具体说明",
+       "note": "用于指出细节尚未明确。"
+      }
+     ]
+    },
+    {
+     "en": "Users will be watching for clearer details about how their data may be used.",
+     "zh": "用户将关注公司是否会更清楚地说明其数据可能如何被使用。",
+     "tip": "主干是 Users will be watching；听：重读 clearer details 和 data。",
+     "focus": [
+      {
+       "text": "watching for clearer details",
+       "meaning": "关注更明确的细节",
+       "note": "watch for 表示留意某事是否出现。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the new MyQ terms appear to allow Chamberlain to do?",
+     "options": [
+      "Use customer data broadly, including for AI training",
+      "Sell garage door openers under a new brand",
+      "End support for all cameras",
+      "Share data only with LiftMaster"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，新条款看起来允许公司广泛使用客户数据，包括训练人工智能。"
+    },
+    {
+     "q": "What is still unclear after the company reconsidered its approach?",
+     "options": [
+      "Which products the company makes",
+      "When the terms were announced",
+      "Exactly what changes the company will make",
+      "Whether MyQ is a service"
+     ],
+     "answer": 2,
+     "explainZh": "现有信息没有具体说明公司将作出哪些改变。"
+    }
+   ]
+  },
+  {
+   "id": "o7aima",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+   "publishedAt": "2026-12-10T13:18:59.000Z",
+   "title": "Putin Boasts of Russia’s Position in Ukraine and Nuclear Arsenal",
+   "titleZh": "普京夸耀俄罗斯在乌克兰的战况与核武库",
+   "summaryZh": "普京在年终新闻发布会上夸耀俄罗斯拥有远多于北约的战场核武器，并称俄军正在乌克兰取得进展。与此同时，冲突正给俄罗斯经济带来越来越沉重的代价，这使战场与经济局势都值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "At his year-end news conference, Vladimir Putin boasted about Russia’s position in Ukraine and its nuclear arsenal.",
+     "zh": "在年终新闻发布会上，弗拉基米尔·普京夸耀俄罗斯在乌克兰的局势和核武库。",
+     "tip": "主干是 Putin boasted about...；听：注意 news conference 的重音。",
+     "focus": [
+      {
+       "text": "year-end news conference",
+       "meaning": "年终新闻发布会",
+       "note": "用于描述年度末举行的记者会。"
+      },
+      {
+       "text": "nuclear arsenal",
+       "meaning": "核武库",
+       "note": "指一个国家拥有的核武器。"
+      }
+     ]
+    },
+    {
+     "en": "He claimed Russia has far more battlefield nuclear weapons than NATO.",
+     "zh": "他声称，俄罗斯拥有的战场核武器远多于北约。",
+     "tip": "主干是 He claimed...；听：注意 far more than 表示数量差距。",
+     "focus": [
+      {
+       "text": "far more",
+       "meaning": "多得多",
+       "note": "用于强调数量或程度的明显差异。"
+      },
+      {
+       "text": "battlefield nuclear weapons",
+       "meaning": "战场核武器",
+       "note": "指用于战场情境的核武器。"
+      }
+     ]
+    },
+    {
+     "en": "Putin also said his forces are making gains in Ukraine.",
+     "zh": "普京还表示，俄军正在乌克兰取得进展。",
+     "tip": "主干是 Putin said...；听：注意 are making gains 的连读。",
+     "focus": [
+      {
+       "text": "making gains",
+       "meaning": "取得进展",
+       "note": "常用于描述军事或谈判方面的进展。"
+      },
+      {
+       "text": "his forces",
+       "meaning": "他的部队",
+       "note": "此处指普京领导的俄军。"
+      }
+     ]
+    },
+    {
+     "en": "His statements came as the conflict takes an increasing toll on Russia’s economy.",
+     "zh": "他发表这些言论之际，这场冲突正给俄罗斯经济带来越来越大的损害。",
+     "tip": "主干是 His statements came...；听：注意 increasing toll 的重音。",
+     "focus": [
+      {
+       "text": "takes an increasing toll",
+       "meaning": "造成越来越大的损害",
+       "note": "常用于描述持续加重的负面影响。"
+      },
+      {
+       "text": "Russia’s economy",
+       "meaning": "俄罗斯经济",
+       "note": "所有格 ’s 表示所属关系。"
+      }
+     ]
+    },
+    {
+     "en": "The claims present a confident picture of Russia’s military position.",
+     "zh": "这些说法描绘出一幅俄罗斯军事地位强势的图景。",
+     "tip": "主干是 The claims present...；听：注意 confident picture 的重音。",
+     "focus": [
+      {
+       "text": "present a confident picture",
+       "meaning": "描绘出强势的图景",
+       "note": "用于概括某种积极或自信的表述。"
+      },
+      {
+       "text": "military position",
+       "meaning": "军事地位",
+       "note": "指军事力量或处境。"
+      }
+     ]
+    },
+    {
+     "en": "But the economic cost of the conflict is growing, according to the summary.",
+     "zh": "但据报道摘要所述，这场冲突带来的经济代价正在增加。",
+     "tip": "主干是 the cost is growing；听：注意 But 后的转折。",
+     "focus": [
+      {
+       "text": "economic cost",
+       "meaning": "经济代价",
+       "note": "指某项行动造成的经济负担。"
+      },
+      {
+       "text": "is growing",
+       "meaning": "正在增加",
+       "note": "现在进行时表示变化正在发生。"
+      }
+     ]
+    },
+    {
+     "en": "Nuclear weapons are arms capable of causing immense destruction.",
+     "zh": "核武器是能够造成巨大破坏的武器。",
+     "tip": "主干是 Nuclear weapons are arms；听：注意 capable of 后接动名词。",
+     "focus": [
+      {
+       "text": "capable of",
+       "meaning": "能够……",
+       "note": "后面通常接名词或动名词。"
+      },
+      {
+       "text": "immense destruction",
+       "meaning": "巨大破坏",
+       "note": "immense 强调规模或程度极大。"
+      }
+     ]
+    },
+    {
+     "en": "The remarks matter because military claims and economic strain point to different pressures.",
+     "zh": "这些言论之所以重要，是因为军事方面的说法和经济压力反映出不同的挑战。",
+     "tip": "主干是 The remarks matter because...；听：注意 because 后列出的两个方面。",
+     "focus": [
+      {
+       "text": "economic strain",
+       "meaning": "经济压力",
+       "note": "常指长期或沉重的经济负担。"
+      },
+      {
+       "text": "point to different pressures",
+       "meaning": "反映出不同的压力",
+       "note": "point to 可表示显示或暗示。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further reports on Russia’s military progress and the toll on its economy.",
+     "zh": "请关注有关俄罗斯军事进展及其对经济造成影响的后续报道。",
+     "tip": "主干是 Watch for...；听：注意 and 连接的两个关注点。",
+     "focus": [
+      {
+       "text": "further reports",
+       "meaning": "后续报道",
+       "note": "指之后可能出现的新报道。"
+      },
+      {
+       "text": "the toll on its economy",
+       "meaning": "对其经济造成的损害",
+       "note": "toll on 表示对某事物造成的代价或影响。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Putin claim about Russia’s battlefield nuclear weapons?",
+     "options": [
+      "Russia has far more than NATO",
+      "Russia has fewer than NATO",
+      "Russia has no battlefield nuclear weapons",
+      "Russia has agreed to remove them"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，普京声称俄罗斯拥有的战场核武器远多于北约。"
+    },
+    {
+     "q": "What is happening to Russia’s economy as the conflict continues?",
+     "options": [
+      "It is taking an increasing toll",
+      "It is growing rapidly",
+      "It is no longer affected",
+      "It is being supported by NATO"
+     ],
+     "answer": 0,
+     "explainZh": "摘要说，这场冲突正给俄罗斯经济带来越来越沉重的代价。"
+    }
+   ]
+  },
+  {
+   "id": "1fs0vju",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-11T11:40:39.000Z",
+   "title": "Trump Invites New Israeli Prime Minister Eisenkot to the White House",
+   "titleZh": "特朗普邀请以色列新总理艾森科特访问白宫",
+   "summaryZh": "美国总统特朗普祝贺新任以色列总理加迪·艾森科特，并邀请他访问白宫。新政府在罢免本雅明·内塔尼亚胡后上台，而内塔尼亚胡誓言继续抗争。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "US President Donald Trump has congratulated Gadi Eisenkot on becoming Israel's new prime minister.",
+     "zh": "美国总统唐纳德·特朗普祝贺加迪·艾森科特成为以色列新任总理。",
+     "tip": "主干：Trump has congratulated Eisenkot；听：注意 has congratulated 的连读。",
+     "focus": [
+      {
+       "text": "congratulated Gadi Eisenkot",
+       "meaning": "祝贺加迪·艾森科特",
+       "note": "congratulate someone on something 表示祝贺某人某事。"
+      }
+     ]
+    },
+    {
+     "en": "He has also invited Eisenkot to visit the White House.",
+     "zh": "他还邀请艾森科特访问白宫。",
+     "tip": "主干：He has invited Eisenkot；听：to visit 中的 to 通常弱读。",
+     "focus": [
+      {
+       "text": "invited Eisenkot to visit",
+       "meaning": "邀请艾森科特访问",
+       "note": "invite someone to do something 表示邀请某人做某事。"
+      }
+     ]
+    },
+    {
+     "en": "The invitation comes as Israel's new government takes office.",
+     "zh": "这项邀请正值以色列新政府上台之际。",
+     "tip": "主干：The invitation comes；听：重读 invitation 和 takes office。",
+     "focus": [
+      {
+       "text": "takes office",
+       "meaning": "上任；开始执政",
+       "note": "常用于政府或官员正式开始履职。"
+      }
+     ]
+    },
+    {
+     "en": "That government took power after Benjamin Netanyahu was ousted.",
+     "zh": "该政府是在本雅明·内塔尼亚胡被罢免后掌权的。",
+     "tip": "主干：That government took power；听：注意被动语态 was ousted。",
+     "focus": [
+      {
+       "text": "took power",
+       "meaning": "掌权",
+       "note": "指取得或开始行使政治权力。"
+      },
+      {
+       "text": "was ousted",
+       "meaning": "被罢免；被赶下台",
+       "note": "被动表达，强调某人失去职位。"
+      }
+     ]
+    },
+    {
+     "en": "Netanyahu, however, has vowed to fight on.",
+     "zh": "然而，内塔尼亚胡誓言继续抗争。",
+     "tip": "主干：Netanyahu has vowed；听：however 前后有明显语义转折。",
+     "focus": [
+      {
+       "text": "vowed to fight on",
+       "meaning": "誓言继续抗争",
+       "note": "fight on 表示不放弃、继续斗争。"
+      }
+     ]
+    },
+    {
+     "en": "The political change marks a new chapter for Israel's leadership.",
+     "zh": "这次政治变动标志着以色列领导层进入新篇章。",
+     "tip": "主干：The political change marks a new chapter；听：重读 marks 和 new chapter。",
+     "focus": [
+      {
+       "text": "marks a new chapter",
+       "meaning": "标志着新的篇章",
+       "note": "比喻某领域出现新的阶段或局面。"
+      }
+     ]
+    },
+    {
+     "en": "Trump's invitation also puts the new prime minister in the international spotlight.",
+     "zh": "特朗普的邀请也让这位新总理受到国际关注。",
+     "tip": "主干：Trump's invitation puts the prime minister；听：also 通常弱读。",
+     "focus": [
+      {
+       "text": "international spotlight",
+       "meaning": "国际关注",
+       "note": "常指受到国际媒体或公众的密切关注。"
+      }
+     ]
+    },
+    {
+     "en": "The next step to watch is whether Eisenkot visits the White House.",
+     "zh": "接下来值得关注的是艾森科特是否会访问白宫。",
+     "tip": "主干：The next step is whether Eisenkot visits；听：whether 引出间接疑问。",
+     "focus": [
+      {
+       "text": "next step to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "新闻中常用来引出后续发展。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Trump invite Gadi Eisenkot to do?",
+     "options": [
+      "Visit the White House",
+      "Join the US government",
+      "Return to Israel",
+      "Meet Benjamin Netanyahu"
+     ],
+     "answer": 0,
+     "explainZh": "特朗普邀请艾森科特访问白宫。"
+    },
+    {
+     "q": "What did Netanyahu vow to do?",
+     "options": [
+      "Take office again immediately",
+      "Visit the White House",
+      "Fight on",
+      "Congratulate Eisenkot"
+     ],
+     "answer": 2,
+     "explainZh": "摘要说，内塔尼亚胡誓言继续抗争。"
+    }
+   ]
+  },
+  {
+   "id": "k3hr7p",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-11T00:42:04.000Z",
+   "title": "India-Bangladesh Water Treaty Nears Expiry Without a Renewal Deal",
+   "titleZh": "印孟水资源条约即将到期，续约协议仍无望达成",
+   "summaryZh": "孟加拉国指责印度拖延续约谈判，而两国水资源共享条约本周即将到期。条约若到期而没有续约协议，两国共享水资源的安排将面临不确定性。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A water-sharing treaty between India and Bangladesh is set to expire this week, with no renewal deal in sight.",
+     "zh": "印度和孟加拉国之间的一项水资源共享条约将于本周到期，目前看不到续约协议的迹象。",
+     "tip": "主干是 treaty is set to expire；听：注意 set to 连读。",
+     "focus": [
+      {
+       "text": "water-sharing treaty",
+       "meaning": "水资源共享条约",
+       "note": "描述国家间分配或共享水资源的协议。"
+      },
+      {
+       "text": "in sight",
+       "meaning": "可望出现；看得到",
+       "note": "常用于 no ... in sight，表示看不到某事的迹象。"
+      }
+     ]
+    },
+    {
+     "en": "Bangladesh accuses India of stalling negotiations to renew the agreement.",
+     "zh": "孟加拉国指责印度拖延续约谈判。",
+     "tip": "主干是 Bangladesh accuses India；听：注意 of 后接动名词 stalling。",
+     "focus": [
+      {
+       "text": "accuses India of",
+       "meaning": "指责印度……",
+       "note": "常用结构：accuse someone of doing something。"
+      },
+      {
+       "text": "stalling negotiations",
+       "meaning": "拖延谈判",
+       "note": "stall 表示故意拖延进程。"
+      }
+     ]
+    },
+    {
+     "en": "The treaty concerns how the two neighbours share water, according to the report.",
+     "zh": "据报道，这项条约涉及这两个邻国如何共享水资源。",
+     "tip": "主干是 The treaty concerns；听：弱读 how the。",
+     "focus": [
+      {
+       "text": "the two neighbours",
+       "meaning": "两个邻国",
+       "note": "neighbour 指相邻的国家或地区。"
+      },
+      {
+       "text": "share water",
+       "meaning": "共享水资源",
+       "note": "简洁表达共同使用水资源。"
+      }
+     ]
+    },
+    {
+     "en": "The report says negotiations have not produced a renewal agreement before the treaty's expected expiry.",
+     "zh": "报道说，在条约预计到期之前，谈判尚未达成续约协议。",
+     "tip": "主干是 negotiations have not produced；听：注意 have not 的重音。",
+     "focus": [
+      {
+       "text": "produced a renewal agreement",
+       "meaning": "达成续约协议",
+       "note": "produce 在此表示促成或达成结果。"
+      },
+      {
+       "text": "expected expiry",
+       "meaning": "预计到期",
+       "note": "expiry 是名词，指到期或失效。"
+      }
+     ]
+    },
+    {
+     "en": "Bangladesh says India is delaying talks, but the summary gives no response from India.",
+     "zh": "孟加拉国称印度正在拖延谈判，但摘要没有提到印度方面的回应。",
+     "tip": "主干由 but 连接两部分；听：but 后的对比信息要留意。",
+     "focus": [
+      {
+       "text": "delaying talks",
+       "meaning": "拖延谈判",
+       "note": "talks 常指正式讨论或谈判。"
+      },
+      {
+       "text": "no response from India",
+       "meaning": "没有来自印度的回应",
+       "note": "用来说明报道未提供对方回应。"
+      }
+     ]
+    },
+    {
+     "en": "The treaty's deadline makes the stalled negotiations especially urgent for both countries.",
+     "zh": "条约的期限使停滞的谈判对两国来说格外紧迫。",
+     "tip": "主干是 deadline makes negotiations urgent；听：重读 urgent。",
+     "focus": [
+      {
+       "text": "stalled negotiations",
+       "meaning": "停滞的谈判",
+       "note": "stalled 描述进展暂时停止。"
+      },
+      {
+       "text": "especially urgent",
+       "meaning": "格外紧迫",
+       "note": "especially 用于加强 urgent 的程度。"
+      }
+     ]
+    },
+    {
+     "en": "Water-sharing arrangements can matter greatly when neighbouring countries depend on shared resources.",
+     "zh": "当邻国依赖共同资源时，水资源共享安排可能至关重要。",
+     "tip": "主干是 arrangements can matter；听：注意 depend on 的连读。",
+     "focus": [
+      {
+       "text": "water-sharing arrangements",
+       "meaning": "水资源共享安排",
+       "note": "arrangements 指具体的安排或机制。"
+      },
+      {
+       "text": "depend on shared resources",
+       "meaning": "依赖共同资源",
+       "note": "depend on 后接名词，表示依靠。"
+      }
+     ]
+    },
+    {
+     "en": "Without a deal, the future of this water-sharing arrangement remains uncertain as expiry approaches.",
+     "zh": "如果没有协议，随着到期日临近，这项水资源共享安排的未来仍不确定。",
+     "tip": "主干是 the future remains uncertain；听：句首 without 表示条件。",
+     "focus": [
+      {
+       "text": "remains uncertain",
+       "meaning": "仍不确定",
+       "note": "常用于概括未来尚无定论。"
+      },
+      {
+       "text": "as expiry approaches",
+       "meaning": "随着到期日临近",
+       "note": "as 在此表示随着某事发生。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for any progress in negotiations and whether the two countries reach a deal before expiry.",
+     "zh": "请关注谈判是否取得进展，以及两国能否在到期前达成协议。",
+     "tip": "祈使句 Watch for；听：注意 whether 引出的第二个关注点。",
+     "focus": [
+      {
+       "text": "progress in negotiations",
+       "meaning": "谈判进展",
+       "note": "progress in 后接具体领域或事项。"
+      },
+      {
+       "text": "reach a deal",
+       "meaning": "达成协议",
+       "note": "常用口语表达，表示谈妥协议。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Bangladesh accuse India of doing?",
+     "options": [
+      "Stalling negotiations to renew the treaty",
+      "Ending the water-sharing treaty early",
+      "Rejecting a deal proposed by Bangladesh",
+      "Changing the treaty's expiry date"
+     ],
+     "answer": 0,
+     "explainZh": "摘要明确说，孟加拉国指责印度拖延续约谈判。"
+    },
+    {
+     "q": "When is the treaty set to expire?",
+     "options": [
+      "This week",
+      "Next month",
+      "At the end of the year",
+      "The summary does not say"
+     ],
+     "answer": 0,
+     "explainZh": "报道标题和摘要都指出，条约本周到期。"
+    }
+   ]
+  },
+  {
+   "id": "l2jrok",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-11T11:15:53.000Z",
+   "title": "Huang’s Testimony Angers US Lawmakers Over Nvidia Chip Sales",
+   "titleZh": "黄仁勋证词激怒美国议员，英伟达芯片销售承诺未能平息争议",
+   "summaryZh": "黄仁勋向美国议员作证时，尽管承诺彻底改革英伟达芯片销售，仍令议员感到愤怒。此前几天，他承认该公司的人工智能芯片被走私到中国，引发国家安全担忧。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia chief Jensen Huang’s testimony has angered US lawmakers, despite his vow to overhaul the company’s chip sales.",
+     "zh": "英伟达负责人黄仁勋的证词激怒了美国议员，尽管他承诺彻底改革公司的芯片销售。",
+     "tip": "主干是“testimony has angered lawmakers”；听：连读 despite his。",
+     "focus": [
+      {
+       "text": "angered US lawmakers",
+       "meaning": "激怒美国议员",
+       "note": "anger在这里作动词，表示使人愤怒。"
+      },
+      {
+       "text": "vow to overhaul",
+       "meaning": "承诺彻底改革",
+       "note": "常用于描述对制度或做法的重大调整。"
+      }
+     ]
+    },
+    {
+     "en": "Huang made the remarks while answering questions from lawmakers in the United States.",
+     "zh": "黄仁勋是在回答美国议员提问时作出这些表态的。",
+     "tip": "主干是“Huang made the remarks”；听：弱读 while answering。",
+     "focus": [
+      {
+       "text": "answering questions",
+       "meaning": "回答问题",
+       "note": "常见表达，可用于采访或听证场合。"
+      },
+      {
+       "text": "in the United States",
+       "meaning": "在美国",
+       "note": "表示事件发生的地点。"
+      }
+     ]
+    },
+    {
+     "en": "His appearance came just days after he admitted that Nvidia’s AI chips were smuggled into China.",
+     "zh": "就在他承认英伟达的人工智能芯片被走私到中国的几天后，他出席了这场问询。",
+     "tip": "主干是“His appearance came”；听：注意 after 后接 admitted。",
+     "focus": [
+      {
+       "text": "just days after",
+       "meaning": "就在几天后",
+       "note": "突出两件事发生时间接近。"
+      },
+      {
+       "text": "were smuggled into China",
+       "meaning": "被走私到中国",
+       "note": "被动语态，说明芯片被非法运入。"
+      }
+     ]
+    },
+    {
+     "en": "The admission has fuelled concerns about national security among US lawmakers.",
+     "zh": "这一承认加剧了美国议员对国家安全的担忧。",
+     "tip": "主干是“The admission has fuelled concerns”；听：重读 fuelled 和 security。",
+     "focus": [
+      {
+       "text": "fuelled concerns",
+       "meaning": "加剧担忧",
+       "note": "fuel在此表示助长某种情绪或问题。"
+      },
+      {
+       "text": "national security",
+       "meaning": "国家安全",
+       "note": "讨论国家防务与安全风险时的常用词组。"
+      }
+     ]
+    },
+    {
+     "en": "The latest dispute centres on how Nvidia’s chips are sold and where they ultimately go.",
+     "zh": "最新争议的焦点是英伟达芯片如何销售，以及最终流向何处。",
+     "tip": "主干是“The dispute centres on”；听：where和how引导的内容注意分组。",
+     "focus": [
+      {
+       "text": "centres on",
+       "meaning": "围绕；焦点在于",
+       "note": "常用来引出讨论的核心问题。"
+      },
+      {
+       "text": "ultimately go",
+       "meaning": "最终流向",
+       "note": "描述商品最后到达的地方。"
+      }
+     ]
+    },
+    {
+     "en": "AI chips are powerful computing tools, so their movement can raise wider security questions.",
+     "zh": "人工智能芯片是强大的计算工具，因此它们的流向可能引发更广泛的安全问题。",
+     "tip": "主干是“AI chips are tools”；听：so连接原因与结果。",
+     "focus": [
+      {
+       "text": "powerful computing tools",
+       "meaning": "强大的计算工具",
+       "note": "说明芯片的功能和能力。"
+      },
+      {
+       "text": "raise wider security questions",
+       "meaning": "引发更广泛的安全问题",
+       "note": "raise questions表示引出或造成疑问。"
+      }
+     ]
+    },
+    {
+     "en": "Huang’s vow to overhaul sales has not stopped lawmakers from expressing anger.",
+     "zh": "黄仁勋承诺改革销售，但这并未阻止议员表达愤怒。",
+     "tip": "主干是“vow has not stopped lawmakers”；听：注意 stop后接from。",
+     "focus": [
+      {
+       "text": "vow to overhaul sales",
+       "meaning": "承诺改革销售",
+       "note": "简洁概括他的承诺内容。"
+      },
+      {
+       "text": "expressing anger",
+       "meaning": "表达愤怒",
+       "note": "express后接情绪名词，表示表达某种情绪。"
+      }
+     ]
+    },
+    {
+     "en": "The coming focus will be whether changes to sales can address concerns about chip smuggling.",
+     "zh": "接下来的关注点将是，销售方式的改变能否解决对芯片走私的担忧。",
+     "tip": "主干是“The focus will be whether…”；听：whether引出待确认的问题。",
+     "focus": [
+      {
+       "text": "the coming focus",
+       "meaning": "接下来的关注点",
+       "note": "用于引出后续值得关注的事情。"
+      },
+      {
+       "text": "address concerns",
+       "meaning": "解决担忧",
+       "note": "address作动词，表示着手处理问题。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Huang admit just days before his remarks to US lawmakers?",
+     "options": [
+      "Nvidia’s AI chips were smuggled into China.",
+      "Nvidia would stop making AI chips.",
+      "Lawmakers had approved a new sales plan.",
+      "The company had moved its headquarters."
+     ],
+     "answer": 0,
+     "explainZh": "报道摘要说，黄仁勋几天前承认英伟达人工智能芯片被走私到中国。"
+    },
+    {
+     "q": "Why have Huang’s remarks raised concern among US lawmakers?",
+     "options": [
+      "They fear the issue may affect national security.",
+      "They want Nvidia to build more factories.",
+      "They disagree about where the company is based.",
+      "They are concerned about the price of computers."
+     ],
+     "answer": 0,
+     "explainZh": "芯片被走私到中国一事引发了对国家安全的担忧。"
+    }
+   ]
+  }
+ ]
+}
