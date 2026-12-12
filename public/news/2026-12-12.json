@@ -1,0 +1,1830 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T12:04:23.445Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "2udeon",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "publishedAt": "2026-12-11T19:00:00.000Z",
+   "title": "OpenAI Says GPT-6.3 Astra Understands Audio and Video Natively",
+   "titleZh": "OpenAI称GPT-6.3 Astra可原生理解音频和视频",
+   "summaryZh": "OpenAI正在推出新旗舰模型GPT-6.3 Astra，公司称它首次能原生处理音频和视频。它可以直接处理这些信息，而不必先把动态画面和声音转换成静态图像与文字记录。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI is rolling out GPT-6.3 Astra, a new flagship model designed to be more efficient.",
+     "zh": "OpenAI正在推出GPT-6.3 Astra，这是一款旨在提升效率的新旗舰模型。",
+     "tip": "主干是OpenAI正在推出模型；听：注意连读“rolling out”。",
+     "focus": [
+      {
+       "text": "rolling out",
+       "meaning": "推出、逐步发布",
+       "note": "常用于新产品或服务上市。"
+      },
+      {
+       "text": "flagship model",
+       "meaning": "旗舰模型",
+       "note": "指公司重点推出的产品或模型。"
+      }
+     ]
+    },
+    {
+     "en": "The company says the model can understand audio and video natively for the first time.",
+     "zh": "该公司称，这款模型首次能够原生理解音频和视频。",
+     "tip": "主干是公司称模型能理解音视频；听：重读“for the first time”。",
+     "focus": [
+      {
+       "text": "understand audio and video",
+       "meaning": "理解音频和视频",
+       "note": "说明模型处理的信息类型。"
+      },
+      {
+       "text": "for the first time",
+       "meaning": "首次",
+       "note": "强调此前没有发生过。"
+      }
+     ]
+    },
+    {
+     "en": "That means Astra can process sound and moving images directly, rather than relying on extra tools.",
+     "zh": "这意味着Astra可以直接处理声音和动态图像，而不必依赖额外工具。",
+     "tip": "主干是Astra能直接处理；听：留意rather than引出的对比。",
+     "focus": [
+      {
+       "text": "process sound and moving images",
+       "meaning": "处理声音和动态图像",
+       "note": "process表示对信息进行处理。"
+      },
+      {
+       "text": "rather than relying on",
+       "meaning": "而不是依赖",
+       "note": "用于对比两种做法。"
+      }
+     ]
+    },
+    {
+     "en": "Earlier systems first broke motion into still images and sound into written transcripts.",
+     "zh": "早期系统会先把动态画面拆分成静态图像，把声音转成文字记录。",
+     "tip": "主干是早期系统先拆分信息；听：注意“broke ... into”的结构。",
+     "focus": [
+      {
+       "text": "broke motion into",
+       "meaning": "把动态画面拆分成",
+       "note": "break into表示拆解为不同部分。"
+      },
+      {
+       "text": "written transcripts",
+       "meaning": "文字记录",
+       "note": "指由语音转写成的文本。"
+      }
+     ]
+    },
+    {
+     "en": "Those separate steps could lose details about how sounds and images fit together.",
+     "zh": "这些分开的步骤可能会丢失声音与图像如何相互配合的细节。",
+     "tip": "主干是这些步骤可能丢失细节；听：弱读could，重读“lose details”。",
+     "focus": [
+      {
+       "text": "separate steps",
+       "meaning": "分开的步骤",
+       "note": "描述彼此分离的处理过程。"
+      },
+      {
+       "text": "fit together",
+       "meaning": "相互配合、结合",
+       "note": "说明不同信息之间的关联。"
+      }
+     ]
+    },
+    {
+     "en": "Native processing could help the model connect what it hears with what it sees.",
+     "zh": "原生处理可能帮助模型把听到的内容与看到的内容联系起来。",
+     "tip": "主干是处理能力帮助模型建立联系；听：注意what it hears的连读。",
+     "focus": [
+      {
+       "text": "Native processing",
+       "meaning": "原生处理",
+       "note": "指直接处理输入信息，而非先转换格式。"
+      }
+     ]
+    },
+    {
+     "en": "OpenAI presents Astra as both more efficient and capable of handling these media directly.",
+     "zh": "OpenAI将Astra描述为效率更高、并能直接处理这些媒体内容的模型。",
+     "tip": "主干是OpenAI将Astra描述为；听：留意both…and…并列结构。",
+     "focus": [
+      {
+       "text": "more efficient",
+       "meaning": "效率更高",
+       "note": "比较模型处理任务时的效率。"
+      },
+      {
+       "text": "handling these media directly",
+       "meaning": "直接处理这些媒体内容",
+       "note": "handling在这里指处理信息。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement matters because audio and video carry information that text alone may not capture.",
+     "zh": "这项发布很重要，因为音频和视频包含的信息可能无法仅靠文字呈现。",
+     "tip": "主干是发布很重要，因为……；听：注意because后的原因。",
+     "focus": [
+      {
+       "text": "The announcement matters",
+       "meaning": "这项发布很重要",
+       "note": "用于说明事件的重要性。"
+      },
+      {
+       "text": "text alone",
+       "meaning": "仅靠文字",
+       "note": "alone强调只有文字这一种方式。"
+      }
+     ]
+    },
+    {
+     "en": "The next thing to watch is how the new model performs when working with audio and video.",
+     "zh": "接下来值得关注的是，这款新模型处理音频和视频时的表现如何。",
+     "tip": "主干是接下来值得关注的是模型表现；听：注意“to watch”后的内容。",
+     "focus": [
+      {
+       "text": "The next thing to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "常用于引出后续观察重点。"
+      },
+      {
+       "text": "performs when working with",
+       "meaning": "处理……时的表现",
+       "note": "说明模型在特定任务中的效果。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How does GPT-6.3 Astra process audio and video, according to OpenAI?",
+     "options": [
+      "It processes them directly.",
+      "It turns them into text only.",
+      "It handles video but not audio.",
+      "It sends them to separate tools."
+     ],
+     "answer": 0,
+     "explainZh": "OpenAI称Astra能够原生处理音频和视频，不必先转换成其他格式。"
+    },
+    {
+     "q": "What did earlier systems do before processing motion and sound?",
+     "options": [
+      "They removed all sound.",
+      "They broke motion into still images and sound into transcripts.",
+      "They combined everything into one video.",
+      "They converted text into audio."
+     ],
+     "answer": 1,
+     "explainZh": "早期系统会先把动态画面拆成静态图像，并把声音转成文字记录。"
+    }
+   ]
+  },
+  {
+   "id": "tpzuit",
+   "category": "ai",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "publishedAt": "2026-12-11T00:00:00.000Z",
+   "title": "How Mozilla Found 146 Firefox Bugs with GPT-6 Cyber",
+   "titleZh": "Mozilla 如何借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+   "summaryZh": "Mozilla 在约三周的 GPT-6 Cyber 测试中发现了 146 个 Firefox 漏洞。浏览器工程师会评估这些发现并审查修复方案，确保修复发布给用户前经过检查。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Mozilla reported finding 146 bugs in Firefox after about three weeks of testing with GPT-6 Cyber.",
+     "zh": "Mozilla 报告称，在使用 GPT-6 Cyber 进行约三周测试后，发现了 Firefox 中的 146 个漏洞。",
+     "tip": "主干：Mozilla reported finding bugs；听：注意数字后的停顿。",
+     "focus": [
+      {
+       "text": "about three weeks",
+       "meaning": "约三周",
+       "note": "表示大致的时间长度。"
+      },
+      {
+       "text": "testing with GPT-6 Cyber",
+       "meaning": "使用 GPT-6 Cyber 进行测试",
+       "note": "with 表示使用某种工具。"
+      }
+     ]
+    },
+    {
+     "en": "The findings came from work involving Mozilla's browser engineers and an AI system.",
+     "zh": "这些发现来自 Mozilla 浏览器工程师与一套人工智能系统参与的工作。",
+     "tip": "主干：The findings came from work；听：注意 involving 的弱读。",
+     "focus": [
+      {
+       "text": "browser engineers",
+       "meaning": "浏览器工程师",
+       "note": "描述从事浏览器开发的工程人员。"
+      },
+      {
+       "text": "an AI system",
+       "meaning": "一套人工智能系统",
+       "note": "AI 是 artificial intelligence 的缩写。"
+      }
+     ]
+    },
+    {
+     "en": "GPT-6 Cyber helped identify issues, while engineers assess what the results mean.",
+     "zh": "GPT-6 Cyber 帮助识别问题，而工程师会评估这些结果意味着什么。",
+     "tip": "主干：GPT-6 Cyber helped；听：while 连接两个对比动作。",
+     "focus": [
+      {
+       "text": "helped identify issues",
+       "meaning": "帮助识别问题",
+       "note": "help 后可接动词原形。"
+      },
+      {
+       "text": "assess what the results mean",
+       "meaning": "评估结果意味着什么",
+       "note": "what 引导一个名词性从句。"
+      }
+     ]
+    },
+    {
+     "en": "The reported total was 146 bugs, found during a short testing period.",
+     "zh": "报告中的漏洞总数为 146 个，是在一段较短的测试期内发现的。",
+     "tip": "主干：The reported total was 146 bugs；听：重读 total 和 146。",
+     "focus": [
+      {
+       "text": "reported total",
+       "meaning": "报告的总数",
+       "note": "reported 表示已公布或报告的。"
+      },
+      {
+       "text": "during a short testing period",
+       "meaning": "在一段较短的测试期内",
+       "note": "during 后接一段时间。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not say that every identified bug has already been fixed.",
+     "zh": "报告并未表示每个已发现的漏洞都已经修复。",
+     "tip": "主干：The report does not say；听：注意 does not 的弱读与重音。",
+     "focus": [
+      {
+       "text": "does not say",
+       "meaning": "并未表示",
+       "note": "用来说明信息没有作出某项承诺。"
+      },
+      {
+       "text": "has already been fixed",
+       "meaning": "已经被修复",
+       "note": "现在完成时的被动语态。"
+      }
+     ]
+    },
+    {
+     "en": "Mozilla's browser engineers assess the findings and review proposed fixes.",
+     "zh": "Mozilla 的浏览器工程师会评估这些发现，并审查拟议的修复方案。",
+     "tip": "主干：engineers assess and review；听：并列动词 assess、review 要听清。",
+     "focus": [
+      {
+       "text": "assess the findings",
+       "meaning": "评估这些发现",
+       "note": "assess 表示仔细判断或评价。"
+      },
+      {
+       "text": "review proposed fixes",
+       "meaning": "审查拟议的修复方案",
+       "note": "review 表示检查或复核。"
+      }
+     ]
+    },
+    {
+     "en": "Those checks happen before fixes reach users, according to the summary.",
+     "zh": "根据摘要，这些检查会在修复方案发布给用户之前进行。",
+     "tip": "主干：Those checks happen before fixes reach users；听：注意 before 后的连读。",
+     "focus": [
+      {
+       "text": "before fixes reach users",
+       "meaning": "在修复发布给用户之前",
+       "note": "before 引出先于另一动作的时间。"
+      },
+      {
+       "text": "according to the summary",
+       "meaning": "根据摘要",
+       "note": "用于说明信息来源。"
+      }
+     ]
+    },
+    {
+     "en": "This process matters because engineers, not the testing system alone, review the fixes.",
+     "zh": "这一流程很重要，因为审查修复方案的不只是测试系统，还有工程师。",
+     "tip": "主干：This process matters because engineers review；听：not 与 alone 构成强调。",
+     "focus": [
+      {
+       "text": "This process matters",
+       "meaning": "这一流程很重要",
+       "note": "用于引出事情的重要性。"
+      },
+      {
+       "text": "review the fixes",
+       "meaning": "审查修复方案",
+       "note": "review 强调检查，而非直接实施。"
+      }
+     ]
+    },
+    {
+     "en": "The next point to watch is how engineers assess the findings and review fixes before release.",
+     "zh": "接下来值得关注的是，工程师如何在发布前评估这些发现并审查修复方案。",
+     "tip": "主干：The next point is how engineers assess and review；听：重读 next、assess、review。",
+     "focus": [
+      {
+       "text": "the next point to watch",
+       "meaning": "接下来值得关注的事项",
+       "note": "常用于新闻中引出后续观察重点。"
+      },
+      {
+       "text": "before release",
+       "meaning": "发布之前",
+       "note": "release 在此指向用户发布。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How long was the testing period described in the report?",
+     "options": [
+      "About three weeks",
+      "About three months",
+      "One full year",
+      "The report did not say"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，测试持续了约三周。"
+    },
+    {
+     "q": "What do Mozilla's browser engineers do with the findings and fixes?",
+     "options": [
+      "They publish every finding immediately.",
+      "They assess the findings and review fixes before they reach users.",
+      "They ask users to review the fixes first.",
+      "They replace Firefox with GPT-6 Cyber."
+     ],
+     "answer": 1,
+     "explainZh": "摘要说，浏览器工程师会评估发现并审查修复方案，之后才会让修复到达用户。"
+    }
+   ]
+  },
+  {
+   "id": "1bkpqcr",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "publishedAt": "2026-12-10T21:14:59.000Z",
+   "title": "Google Engineer Resigns Over AI Development Pace",
+   "titleZh": "谷歌工程师因人工智能发展速度辞职",
+   "summaryZh": "在谷歌工作14年后，工程师杰夫·克林格公开辞职，原因是公司不再坚持不研发人工智能武器的立场，以及他所说的人工智能发展速度过于鲁莽。这一辞职让人关注谷歌的人工智能政策，以及科技公司如何处理人工智能武器问题。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A Google engineer has publicly resigned, citing concerns about the company’s artificial intelligence policies.",
+     "zh": "一名谷歌工程师公开辞职，理由是担心公司的人工智能政策。",
+     "tip": "主干是“engineer has resigned”；听：注意 has publicly 的连读。",
+     "focus": [
+      {
+       "text": "publicly resigned",
+       "meaning": "公开辞职",
+       "note": "副词说明辞职的公开性质。"
+      }
+     ]
+    },
+    {
+     "en": "Jeff Klingner left after 14 years at the technology company.",
+     "zh": "杰夫·克林格在这家科技公司工作14年后离职。",
+     "tip": "主干是“Jeff Klingner left”；听：重读 after 14 years。",
+     "focus": [
+      {
+       "text": "after 14 years",
+       "meaning": "在14年之后",
+       "note": "常用于说明某段经历结束的时间。"
+      }
+     ]
+    },
+    {
+     "en": "He objected to Google’s break with its earlier stance on building AI weapons.",
+     "zh": "他反对谷歌不再坚持此前关于研发人工智能武器的立场。",
+     "tip": "主干是“He objected”；听：break with 连读，注意后接立场。",
+     "focus": [
+      {
+       "text": "break with its earlier stance",
+       "meaning": "不再坚持此前的立场",
+       "note": "break with 表示放弃或偏离原有做法。"
+      },
+      {
+       "text": "building AI weapons",
+       "meaning": "研发人工智能武器",
+       "note": "动名词短语，说明相关立场的内容。"
+      }
+     ]
+    },
+    {
+     "en": "Klingner also described the company’s AI development pace as reckless.",
+     "zh": "克林格还将公司的人工智能发展速度描述为鲁莽。",
+     "tip": "主干是“Klingner described the pace as reckless”；听：重读 reckless。",
+     "focus": [
+      {
+       "text": "development pace",
+       "meaning": "发展速度",
+       "note": "名词组合，常用于讨论进展快慢。"
+      }
+     ]
+    },
+    {
+     "en": "His resignation follows 14 years of work at Google, according to the report.",
+     "zh": "据报道，他在谷歌工作14年后辞职。",
+     "tip": "主干是“His resignation follows”；听：according to the report 是补充信息。",
+     "focus": [
+      {
+       "text": "14 years of work",
+       "meaning": "14年的工作",
+       "note": "of 后接经历或活动的名词。"
+      },
+      {
+       "text": "according to the report",
+       "meaning": "据报道",
+       "note": "用于指出信息来源。"
+      }
+     ]
+    },
+    {
+     "en": "The dispute centers on the company’s position on AI weapons and development speed.",
+     "zh": "这场分歧围绕公司对人工智能武器的立场及发展速度展开。",
+     "tip": "主干是“The dispute centers on”；听：注意 position 后的介词 on。",
+     "focus": [
+      {
+       "text": "centers on",
+       "meaning": "围绕；重点在于",
+       "note": "常用于概括争论或讨论的核心。"
+      },
+      {
+       "text": "the company’s position",
+       "meaning": "公司的立场",
+       "note": "position 可指对某议题的态度。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not provide further details about Google’s response to his resignation.",
+     "zh": "报道没有提供谷歌对此次辞职的回应详情。",
+     "tip": "主干是“The report does not provide”；听：弱读 does not。",
+     "focus": [
+      {
+       "text": "provide further details",
+       "meaning": "提供更多详情",
+       "note": "常用于说明信息是否充分。"
+      },
+      {
+       "text": "response to his resignation",
+       "meaning": "对他辞职的回应",
+       "note": "response to 表示针对某事的回应。"
+      }
+     ]
+    },
+    {
+     "en": "The case highlights questions about how technology firms approach AI weapons.",
+     "zh": "这一事件凸显了科技公司如何看待人工智能武器的问题。",
+     "tip": "主干是“The case highlights questions”；听：how 引导的从句说明问题内容。",
+     "focus": [
+      {
+       "text": "highlights questions",
+       "meaning": "凸显问题",
+       "note": "highlight 表示强调或使某事受到关注。"
+      },
+      {
+       "text": "approach AI weapons",
+       "meaning": "看待人工智能武器",
+       "note": "approach 作动词时表示处理或看待某事。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for any further details about Google’s policies or its response.",
+     "zh": "请关注谷歌政策或回应方面是否出现更多详情。",
+     "tip": "主干是“Watch for details”；听：注意 any further 的弱读和连读。",
+     "focus": [
+      {
+       "text": "Watch for",
+       "meaning": "留意；关注",
+       "note": "常用于提示听众关注后续消息。"
+      },
+      {
+       "text": "further details",
+       "meaning": "更多详情",
+       "note": "further 表示额外或进一步的。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How long had Jeff Klingner worked at Google?",
+     "options": [
+      "Four years",
+      "Ten years",
+      "Fourteen years",
+      "Twenty years"
+     ],
+     "answer": 2,
+     "explainZh": "报道说，克林格在谷歌工作了14年后辞职。"
+    },
+    {
+     "q": "What concerns did Klingner cite for resigning?",
+     "options": [
+      "The company’s AI weapons stance and development pace",
+      "A change in his job location",
+      "A new company leadership team",
+      "A disagreement about product prices"
+     ],
+     "answer": 0,
+     "explainZh": "报道提到，他反对谷歌在人工智能武器立场上的转变，也批评人工智能发展速度过快。"
+    }
+   ]
+  },
+  {
+   "id": "1hwli7s",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "publishedAt": "2026-12-10T21:28:16.000Z",
+   "title": "Nvidia Will Keep Ownership of AI Cloud Systems to Curb Chip Smuggling",
+   "titleZh": "英伟达将保留人工智能云系统所有权以遏制芯片走私",
+   "summaryZh": "英伟达首席执行官黄仁勋表示，公司将保留提供给区域云服务商的计算机系统所有权，以回应芯片走私担忧。新合规政策的具体内容及其能否有效应对走私问题，仍值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia says it will keep ownership of the AI cloud systems it supplies to regional providers.",
+     "zh": "英伟达表示，将保留其提供给区域服务商的人工智能云系统的所有权。",
+     "tip": "主干是 Nvidia says it will keep ownership；听：连读 it will。",
+     "focus": [
+      {
+       "text": "keep ownership",
+       "meaning": "保留所有权",
+       "note": "常用于说明资产或系统的归属。"
+      },
+      {
+       "text": "regional providers",
+       "meaning": "区域服务商",
+       "note": "指在特定地区提供服务的公司。"
+      }
+     ]
+    },
+    {
+     "en": "The policy comes as the company responds to concerns about chip smuggling.",
+     "zh": "这项政策出台之际，公司正回应有关芯片走私的担忧。",
+     "tip": "主干是 The policy comes；听：重读 responds 和 chip smuggling。",
+     "focus": [
+      {
+       "text": "responds to concerns",
+       "meaning": "回应担忧",
+       "note": "常用于描述机构对疑虑采取行动。"
+      },
+      {
+       "text": "chip smuggling",
+       "meaning": "芯片走私",
+       "note": "指非法运输芯片。"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia CEO Jensen Huang described the plan in prepared remarks for a US House hearing.",
+     "zh": "英伟达首席执行官黄仁勋在为美国众议院听证会准备的发言中介绍了该计划。",
+     "tip": "主干是 Jensen Huang described the plan；听：prepared remarks 连读较快。",
+     "focus": [
+      {
+       "text": "prepared remarks",
+       "meaning": "准备好的发言",
+       "note": "指事先写好或准备的讲话内容。"
+      },
+      {
+       "text": "House hearing",
+       "meaning": "众议院听证会",
+       "note": "指众议院举行的正式听证活动。"
+      }
+     ]
+    },
+    {
+     "en": "The hearing is before the House Intelligence Committee and is closed to the public.",
+     "zh": "这场听证会由众议院情报委员会举行，不对公众开放。",
+     "tip": "主干是 The hearing is closed；听：is before 中的 is 弱读。",
+     "focus": [
+      {
+       "text": "Intelligence Committee",
+       "meaning": "情报委员会",
+       "note": "此处指美国众议院的相关委员会。"
+      },
+      {
+       "text": "closed to the public",
+       "meaning": "不对公众开放",
+       "note": "用于说明活动不向公众开放。"
+      }
+     ]
+    },
+    {
+     "en": "Bloomberg had earlier reported that Nvidia planned to retain ownership of these systems.",
+     "zh": "彭博社此前报道，英伟达计划保留这些系统的所有权。",
+     "tip": "主干是 Bloomberg had reported；听：had earlier 中的 had 弱读。",
+     "focus": [
+      {
+       "text": "had earlier reported",
+       "meaning": "此前曾报道",
+       "note": "用于标明消息先前已被报道。"
+      },
+      {
+       "text": "retain ownership",
+       "meaning": "保留所有权",
+       "note": "retain 表示继续持有或保有。"
+      }
+     ]
+    },
+    {
+     "en": "Regional cloud providers receive the computer systems from Nvidia for their services.",
+     "zh": "区域云服务商从英伟达获得这些计算机系统，用于提供服务。",
+     "tip": "主干是 providers receive the systems；听：receive the 中的 the 弱读。",
+     "focus": [
+      {
+       "text": "regional cloud providers",
+       "meaning": "区域云服务商",
+       "note": "指在特定地区提供云服务的公司。"
+      },
+      {
+       "text": "computer systems",
+       "meaning": "计算机系统",
+       "note": "指用于处理和运行任务的计算设备。"
+      }
+     ]
+    },
+    {
+     "en": "Keeping ownership is part of Nvidia's new compliance policy, according to Huang's remarks.",
+     "zh": "根据黄仁勋的发言，保留所有权是英伟达新合规政策的一部分。",
+     "tip": "主干是 Keeping ownership is part；听：句首动名词短语作主语。",
+     "focus": [
+      {
+       "text": "new compliance policy",
+       "meaning": "新的合规政策",
+       "note": "指确保遵守规定的政策。"
+      },
+      {
+       "text": "part of",
+       "meaning": "……的一部分",
+       "note": "用于说明某项内容属于整体。"
+      }
+     ]
+    },
+    {
+     "en": "The move matters because it directly addresses concerns about illegal chip shipments.",
+     "zh": "这一举措很重要，因为它直接回应了有关芯片非法运输的担忧。",
+     "tip": "主干是 The move matters；听：because 后说明原因，重读 directly。",
+     "focus": [
+      {
+       "text": "directly addresses",
+       "meaning": "直接回应",
+       "note": "表示针对问题作出回应。"
+      },
+      {
+       "text": "illegal chip shipments",
+       "meaning": "非法芯片运输",
+       "note": "指违反规定运送芯片。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about how Nvidia will put the ownership policy into practice.",
+     "zh": "接下来应关注英伟达将如何落实所有权政策的更多细节。",
+     "tip": "主干是 Watch for further details；听：how 引导具体内容，注意句末重音。",
+     "focus": [
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "常用于提示后续信息。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Nvidia say it will retain ownership of?",
+     "options": [
+      "AI cloud systems it supplies",
+      "The House Intelligence Committee",
+      "All regional cloud providers",
+      "The computer chips reported by Bloomberg"
+     ],
+     "answer": 0,
+     "explainZh": "黄仁勋表示，英伟达将保留其提供给区域云服务商的计算机系统所有权。"
+    },
+    {
+     "q": "Why is Nvidia adopting the new compliance policy?",
+     "options": [
+      "To open its hearing to the public",
+      "To respond to concerns about chip smuggling",
+      "To replace regional cloud providers",
+      "To change the House committee"
+     ],
+     "answer": 1,
+     "explainZh": "材料指出，这项新政策是为了回应对芯片走私的担忧。"
+    }
+   ]
+  },
+  {
+   "id": "162jvw7",
+   "category": "ai",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "publishedAt": "2026-12-10T15:05:52.000Z",
+   "title": "Hugging Face Trains the Next Olmo with Google Cloud TPUs",
+   "titleZh": "Hugging Face 使用 Google Cloud TPU 训练下一代 Olmo",
+   "summaryZh": "Hugging Face 将使用 Google Cloud 的 TPU 训练下一代 Olmo。这个合作把云端计算资源用于 AI 模型训练，值得关注后续进展。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Hugging Face is using Google Cloud TPUs to train the next Olmo model.",
+     "zh": "Hugging Face 正在使用 Google Cloud TPU 训练下一代 Olmo 模型。",
+     "tip": "主干是 Hugging Face is using TPUs；听：注意 to train 表目的。",
+     "focus": [
+      {
+       "text": "using Google Cloud TPUs",
+       "meaning": "使用 Google Cloud TPU",
+       "note": "using 后接工具或资源。"
+      },
+      {
+       "text": "the next Olmo model",
+       "meaning": "下一代 Olmo 模型",
+       "note": "next 表示接下来推出的版本。"
+      }
+     ]
+    },
+    {
+     "en": "The headline brings together Hugging Face, an AI company, and Google Cloud, its computing platform.",
+     "zh": "这条消息涉及人工智能公司 Hugging Face 和云计算平台 Google Cloud。",
+     "tip": "主干是 The headline brings together A and B；听：留意同位语补充说明。",
+     "focus": [
+      {
+       "text": "brings together",
+       "meaning": "把……联系在一起",
+       "note": "常用于描述合作或联合。"
+      },
+      {
+       "text": "computing platform",
+       "meaning": "计算平台",
+       "note": "说明提供计算服务的平台。"
+      }
+     ]
+    },
+    {
+     "en": "The project will use specialized chips called TPUs for the model’s training work.",
+     "zh": "这个项目将使用名为 TPU 的专用芯片来训练模型。",
+     "tip": "主干是 The project will use chips；听：called 后接名称说明。",
+     "focus": [
+      {
+       "text": "specialized chips",
+       "meaning": "专用芯片",
+       "note": "specialized 表示为特定用途设计。"
+      },
+      {
+       "text": "training work",
+       "meaning": "训练工作",
+       "note": "简洁表达模型训练任务。"
+      }
+     ]
+    },
+    {
+     "en": "Olmo is a model from Hugging Face, and this effort concerns its next version.",
+     "zh": "Olmo 是 Hugging Face 的一个模型，而这项工作涉及它的下一代版本。",
+     "tip": "主干由 and 连接两个事实；听：注意 its 指代 Olmo。",
+     "focus": [
+      {
+       "text": "a model from Hugging Face",
+       "meaning": "Hugging Face 的一个模型",
+       "note": "from 表示来源或所属。"
+      },
+      {
+       "text": "next version",
+       "meaning": "下一代版本",
+       "note": "常用于软件和产品迭代。"
+      }
+     ]
+    },
+    {
+     "en": "Cloud computing lets organizations access powerful hardware without owning every machine themselves.",
+     "zh": "云计算让组织能够使用强大的硬件，而不必自己拥有每一台机器。",
+     "tip": "主干是 Cloud computing lets organizations access hardware；听：without 后常弱读。",
+     "focus": [
+      {
+       "text": "access powerful hardware",
+       "meaning": "使用强大的硬件",
+       "note": "access 在此作动词，表示使用或获取。"
+      },
+      {
+       "text": "owning every machine",
+       "meaning": "拥有每一台机器",
+       "note": "动名词短语作 without 的宾语。"
+      }
+     ]
+    },
+    {
+     "en": "TPUs are designed for demanding machine-learning tasks, including the training of AI models.",
+     "zh": "TPU 专为要求较高的机器学习任务设计，包括训练人工智能模型。",
+     "tip": "主干是 TPUs are designed for tasks；听：including 引出例子。",
+     "focus": [
+      {
+       "text": "designed for demanding",
+       "meaning": "为高要求的任务设计",
+       "note": "design for 表示用途；demanding 表示要求高。"
+      },
+      {
+       "text": "training of AI models",
+       "meaning": "人工智能模型的训练",
+       "note": "名词短语说明具体任务。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement matters because training large models can require substantial computing resources.",
+     "zh": "这项消息值得关注，因为训练大型模型可能需要大量计算资源。",
+     "tip": "主干是 The announcement matters because...；听：重读 substantial 和 resources。",
+     "focus": [
+      {
+       "text": "the announcement matters",
+       "meaning": "这项消息很重要",
+       "note": "适合简短说明新闻意义。"
+      },
+      {
+       "text": "substantial computing resources",
+       "meaning": "大量计算资源",
+       "note": "substantial 表示数量或程度可观。"
+      }
+     ]
+    },
+    {
+     "en": "The headline does not give technical details, costs, or a schedule for the work.",
+     "zh": "标题没有提供这项工作的技术细节、成本或时间安排。",
+     "tip": "主干是 The headline does not give...；听：注意否定词 does not。",
+     "focus": [
+      {
+       "text": "technical details",
+       "meaning": "技术细节",
+       "note": "常用于介绍项目具体信息。"
+      },
+      {
+       "text": "a schedule for the work",
+       "meaning": "这项工作的时间安排",
+       "note": "schedule 指计划或时间表。"
+      }
+     ]
+    },
+    {
+     "en": "Listeners can watch for further information about the training project and the next Olmo model.",
+     "zh": "听众可以关注这项训练项目和下一代 Olmo 模型的后续信息。",
+     "tip": "主干是 Listeners can watch for information；听：watch for 连读时注意 for。",
+     "focus": [
+      {
+       "text": "watch for further information",
+       "meaning": "关注后续信息",
+       "note": "watch for 表示留意即将出现的消息。"
+      },
+      {
+       "text": "the training project",
+       "meaning": "训练项目",
+       "note": "简洁指代相关训练工作。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Hugging Face using to train the next Olmo model?",
+     "options": [
+      "Google Cloud TPUs",
+      "Personal computers",
+      "Mobile phones",
+      "Traditional cameras"
+     ],
+     "answer": 0,
+     "explainZh": "标题说明 Hugging Face 将使用 Google Cloud TPU 训练下一代 Olmo。"
+    },
+    {
+     "q": "What does the headline leave unspecified?",
+     "options": [
+      "The model’s name",
+      "The companies involved",
+      "Technical details, costs, and schedule",
+      "The use of TPUs"
+     ],
+     "answer": 2,
+     "explainZh": "标题没有提供技术细节、成本或项目时间安排。"
+    }
+   ]
+  },
+  {
+   "id": "18sueq3",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "publishedAt": "2026-12-11T16:05:06.000Z",
+   "title": "Security Clearances Could Complicate U.S. Plans for AI",
+   "titleZh": "安全审查或给美国的人工智能计划带来难题",
+   "summaryZh": "美国官员正在探讨对人工智能实行“软性国有化”，但一些顶尖研究人员可能难以通过安全审查。外国国籍、吸毒和非传统生活方式都可能影响审查，进而使相关计划复杂化。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "U.S. officials are exploring a policy sometimes described as “soft nationalization” of artificial intelligence.",
+     "zh": "美国官员正在探讨一项有时被称为人工智能“软性国有化”的政策。",
+     "tip": "主干是官员正在探讨一项政策；听：注意 exploring 后接 a policy。",
+     "focus": [
+      {
+       "text": "are exploring",
+       "meaning": "正在探讨",
+       "note": "常用于描述仍在研究的方案。"
+      },
+      {
+       "text": "soft nationalization",
+       "meaning": "软性国有化",
+       "note": "此处指政府对行业施加更大影响。"
+      }
+     ]
+    },
+    {
+     "en": "The idea could bring parts of the frontier AI sector closer to government oversight.",
+     "zh": "这一构想可能使前沿人工智能行业的部分领域受到更多政府监管。",
+     "tip": "主干是构想可能使部分领域更接近监管；听：重读 frontier AI sector。",
+     "focus": [
+      {
+       "text": "closer to government oversight",
+       "meaning": "更接近政府监管",
+       "note": "closer to 后接名词或名词短语。"
+      },
+      {
+       "text": "frontier AI sector",
+       "meaning": "前沿人工智能行业",
+       "note": "指开发先进人工智能的领域。"
+      }
+     ]
+    },
+    {
+     "en": "But security clearances may pose a serious challenge for some highly sought-after researchers.",
+     "zh": "但对一些备受追捧的研究人员来说，安全审查可能构成重大挑战。",
+     "tip": "主干是安全审查可能构成挑战；听：may pose 连读，重读 serious challenge。",
+     "focus": [
+      {
+       "text": "pose a serious challenge",
+       "meaning": "构成重大挑战",
+       "note": "pose a challenge 是常见搭配。"
+      },
+      {
+       "text": "highly sought-after researchers",
+       "meaning": "备受追捧的研究人员",
+       "note": "sought-after 表示很受欢迎或需求很高。"
+      }
+     ]
+    },
+    {
+     "en": "Some of Silicon Valley’s leading AI experts may have backgrounds that complicate the process.",
+     "zh": "硅谷一些顶尖人工智能专家的个人背景可能使审查过程复杂化。",
+     "tip": "主干是专家的背景可能使过程复杂；听：注意 that 引导的定语从句。",
+     "focus": [
+      {
+       "text": "leading AI experts",
+       "meaning": "顶尖人工智能专家",
+       "note": "leading 在这里表示处于领先地位的。"
+      },
+      {
+       "text": "complicate the process",
+       "meaning": "使过程复杂化",
+       "note": "complicate 后可直接接宾语。"
+      }
+     ]
+    },
+    {
+     "en": "Foreign citizenship is one factor that could affect whether an applicant receives clearance.",
+     "zh": "外国国籍是可能影响申请人能否获得许可的一个因素。",
+     "tip": "主干是外国国籍是一个因素；听：whether 引导“是否”从句。",
+     "focus": [
+      {
+       "text": "Foreign citizenship",
+       "meaning": "外国国籍",
+       "note": "citizenship 指公民身份或国籍。"
+      },
+      {
+       "text": "receives clearance",
+       "meaning": "获得许可",
+       "note": "clearance 在此指安全许可。"
+      }
+     ]
+    },
+    {
+     "en": "Drug use and unconventional lifestyles could also raise questions during security reviews.",
+     "zh": "吸毒和非传统生活方式也可能在安全审查期间引发疑问。",
+     "tip": "主干是两项因素可能引发疑问；听：注意 and 连接两个主语。",
+     "focus": [
+      {
+       "text": "unconventional lifestyles",
+       "meaning": "非传统生活方式",
+       "note": "unconventional 表示不按常规的。"
+      },
+      {
+       "text": "raise questions",
+       "meaning": "引发疑问",
+       "note": "常用于表示某事带来顾虑或争议。"
+      }
+     ]
+    },
+    {
+     "en": "Security clearances are checks used to decide who can access sensitive government information.",
+     "zh": "安全许可审查用于决定谁可以接触政府敏感信息。",
+     "tip": "主干是审查用于决定谁能接触信息；听：who can access 是嵌入式疑问从句。",
+     "focus": [
+      {
+       "text": "sensitive government information",
+       "meaning": "政府敏感信息",
+       "note": "sensitive 表示需要谨慎保护的。"
+      },
+      {
+       "text": "can access",
+       "meaning": "可以接触",
+       "note": "access 在这里作动词，表示进入或获取。"
+      }
+     ]
+    },
+    {
+     "en": "The issue matters because advanced AI researchers are among Silicon Valley’s most sought-after specialists.",
+     "zh": "这个问题很重要，因为先进人工智能研究人员是硅谷最受追捧的专业人才之一。",
+     "tip": "主干是问题很重要，因为研究人员很受追捧；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "The issue matters",
+       "meaning": "这个问题很重要",
+       "note": "常用于简明说明事件的重要性。"
+      },
+      {
+       "text": "most sought-after specialists",
+       "meaning": "最受追捧的专业人才",
+       "note": "most 表示最高程度。"
+      }
+     ]
+    },
+    {
+     "en": "The next question is how officials might pursue the policy while addressing clearance concerns.",
+     "zh": "接下来要关注的是，官员可能如何推进这项政策，同时处理安全审查方面的顾虑。",
+     "tip": "主干是接下来要看官员如何推进政策；听：while 后补充同时进行的事。",
+     "focus": [
+      {
+       "text": "pursue the policy",
+       "meaning": "推进这项政策",
+       "note": "pursue 可表示继续推行计划。"
+      },
+      {
+       "text": "addressing clearance concerns",
+       "meaning": "处理安全审查方面的顾虑",
+       "note": "address 在此意为着手解决。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What policy are U.S. officials exploring?",
+     "options": [
+      "A ban on frontier AI research",
+      "Soft nationalization of artificial intelligence",
+      "A new system for foreign citizenship",
+      "A change to drug laws"
+     ],
+     "answer": 1,
+     "explainZh": "材料说，美国官员正在探讨人工智能的“软性国有化”。"
+    },
+    {
+     "q": "Which factors could complicate security clearances for some researchers?",
+     "options": [
+      "Their education and job titles",
+      "Their research topics and salaries",
+      "Foreign citizenship, drug use, and unconventional lifestyles",
+      "Their access to government information"
+     ],
+     "answer": 2,
+     "explainZh": "摘要指出，外国国籍、吸毒和非传统生活方式可能使一些研究人员的安全审查复杂化。"
+    }
+   ]
+  },
+  {
+   "id": "1hbrn1r",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-12T06:02:14.000Z",
+   "title": "Ukraine and Russia Signal Support for Holiday Ceasefires",
+   "titleZh": "乌克兰和俄罗斯表示支持节日期间停火",
+   "summaryZh": "普京和泽连斯基分别与特朗普通话，讨论计划中的换俘安排和停火提议。节日期间停火可能为双方带来暂时喘息，接下来应关注提议是否落实。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Ukraine and Russia have signalled support for ceasefires during Christmas and the New Year.",
+     "zh": "乌克兰和俄罗斯已表示支持圣诞节和新年期间停火。",
+     "tip": "主干是“双方表示支持停火”；听：注意 have signalled 的连读。",
+     "focus": [
+      {
+       "text": "signalled support for",
+       "meaning": "表示支持",
+       "note": "常用于描述对某项计划或提议的态度。"
+      },
+      {
+       "text": "during Christmas and the New Year",
+       "meaning": "在圣诞节和新年期间",
+       "note": "during 后接一段时间。"
+      }
+     ]
+    },
+    {
+     "en": "The proposals are backed by US President Donald Trump, according to the report.",
+     "zh": "据报道，这些提议得到美国总统唐纳德·特朗普的支持。",
+     "tip": "主干是“这些提议得到支持”；听：弱读 are，重读 backed 和 Trump。",
+     "focus": [
+      {
+       "text": "are backed by",
+       "meaning": "得到……支持",
+       "note": "被动表达，后接支持者。"
+      },
+      {
+       "text": "according to the report",
+       "meaning": "据报道",
+       "note": "用于说明信息来源。"
+      }
+     ]
+    },
+    {
+     "en": "Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky spoke with Trump separately.",
+     "zh": "俄罗斯总统弗拉基米尔·普京和乌克兰总统弗拉基米尔·泽连斯基分别与特朗普通话。",
+     "tip": "主干是“两位领导人分别通话”；听：注意 spoke with 的连读。",
+     "focus": [
+      {
+       "text": "spoke with Trump",
+       "meaning": "与特朗普交谈",
+       "note": "可用于电话或面对面谈话。"
+      },
+      {
+       "text": "separately",
+       "meaning": "分别地",
+       "note": "强调两次通话并非共同进行。"
+      }
+     ]
+    },
+    {
+     "en": "Their calls focused on a planned prisoner swap and proposals for a ceasefire.",
+     "zh": "他们的通话重点讨论了计划中的换俘安排和停火提议。",
+     "tip": "主干是“通话聚焦于两件事”；听：重读 prisoner swap 和 ceasefire。",
+     "focus": [
+      {
+       "text": "focused on",
+       "meaning": "重点关注",
+       "note": "后面可接名词或动名词。"
+      },
+      {
+       "text": "a planned prisoner swap",
+       "meaning": "计划中的换俘安排",
+       "note": "planned 表示已有计划，但不代表已经完成。"
+      }
+     ]
+    },
+    {
+     "en": "The report says the leaders discussed these issues in separate conversations with Trump.",
+     "zh": "报道说，两位领导人分别与特朗普讨论了这些问题。",
+     "tip": "主干是“领导人讨论了这些问题”；听：弱读 the 和 with。",
+     "focus": [
+      {
+       "text": "discussed these issues",
+       "meaning": "讨论了这些问题",
+       "note": "issues 指前文提到的事项。"
+      },
+      {
+       "text": "separate conversations",
+       "meaning": "分别进行的谈话",
+       "note": "说明谈话是分开进行的。"
+      }
+     ]
+    },
+    {
+     "en": "A ceasefire means a pause in fighting, though it does not necessarily end a conflict.",
+     "zh": "停火意味着暂时停止战斗，但不一定会结束冲突。",
+     "tip": "主干是“停火意味着暂停”；听：though 引出转折，注意句尾重音。",
+     "focus": [
+      {
+       "text": "a pause in fighting",
+       "meaning": "战斗暂停",
+       "note": "pause 表示暂时中止。"
+      },
+      {
+       "text": "does not necessarily end",
+       "meaning": "不一定会结束",
+       "note": "necessarily 表示“必然地”。"
+      }
+     ]
+    },
+    {
+     "en": "Holiday ceasefires can offer people a brief break from the dangers of war.",
+     "zh": "节日期间停火可以让人们暂时远离战争危险。",
+     "tip": "主干是“停火可以带来短暂喘息”；听：重读 brief break 和 dangers。",
+     "focus": [
+      {
+       "text": "offer people a brief break",
+       "meaning": "让人们短暂喘息",
+       "note": "offer 在此表示提供机会或帮助。"
+      },
+      {
+       "text": "the dangers of war",
+       "meaning": "战争的危险",
+       "note": "of 连接危险与其来源。"
+      }
+     ]
+    },
+    {
+     "en": "The discussions matter because they connect a possible prisoner swap with holiday ceasefire proposals.",
+     "zh": "这些讨论很重要，因为它们把可能的换俘安排与节日期间停火提议联系起来。",
+     "tip": "主干是“讨论很重要”；听：because 后是原因，重读 prisoner swap。",
+     "focus": [
+      {
+       "text": "The discussions matter",
+       "meaning": "这些讨论很重要",
+       "note": "matter 表示有重要性。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not say whether either ceasefire proposal has been agreed or put into effect.",
+     "zh": "报道没有说明任何一项停火提议是否已获同意或付诸实施。",
+     "tip": "主干是“报道没有说明”；听：whether 引出间接疑问，注意 agreed 与 effect。",
+     "focus": [
+      {
+       "text": "does not say whether",
+       "meaning": "没有说明是否",
+       "note": "whether 引出尚未确定的问题。"
+      },
+      {
+       "text": "put into effect",
+       "meaning": "付诸实施",
+       "note": "表示让计划或政策开始生效。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Putin and Zelensky discuss with Trump?",
+     "options": [
+      "A planned prisoner swap and ceasefire proposals",
+      "A new trade agreement",
+      "A meeting in Kyiv",
+      "A change of holiday dates"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，他们与特朗普讨论了计划中的换俘安排和停火提议。"
+    },
+    {
+     "q": "What does the report say about the ceasefire proposals?",
+     "options": [
+      "They have already ended the conflict",
+      "They were discussed, but it does not say they were agreed or implemented",
+      "They were rejected by both leaders",
+      "They apply only to prisoner exchanges"
+     ],
+     "answer": 1,
+     "explainZh": "报道提到双方讨论了停火提议，但没有说明提议是否获同意或付诸实施。"
+    }
+   ]
+  },
+  {
+   "id": "hr1gie",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-12T03:54:14.000Z",
+   "title": "Senate Passes Funding Bill to Avert US Shutdown",
+   "titleZh": "参议院通过拨款法案，避免美国政府停摆",
+   "summaryZh": "美国参议院通过了一项众议院此前已通过的拨款法案，并将其送交特朗普总统。该法案旨在避免政府停摆，接下来将关注总统如何处理这项法案。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The US Senate has passed a funding bill aimed at averting a government shutdown.",
+     "zh": "美国参议院通过了一项旨在避免政府停摆的拨款法案。",
+     "tip": "主干是 Senate has passed a bill；听：重读 passed 和 shutdown。",
+     "focus": [
+      {
+       "text": "passed a funding bill",
+       "meaning": "通过拨款法案",
+       "note": "描述立法机构批准拨款方案。"
+      },
+      {
+       "text": "averting a government shutdown",
+       "meaning": "避免政府停摆",
+       "note": "aimed at 后接动名词短语，说明目标。"
+      }
+     ]
+    },
+    {
+     "en": "The measure had already won approval in the House before the Senate vote.",
+     "zh": "在参议院投票之前，这项议案已经获得众议院批准。",
+     "tip": "主干是 measure had won approval；听：注意 had already 的连读。",
+     "focus": [
+      {
+       "text": "won approval in the House",
+       "meaning": "在众议院获得批准",
+       "note": "常用于描述议案通过某一院。"
+      },
+      {
+       "text": "before the Senate vote",
+       "meaning": "参议院投票之前",
+       "note": "用 before 引出先后顺序。"
+      }
+     ]
+    },
+    {
+     "en": "The Senate's vote sends the legislation to President Trump.",
+     "zh": "参议院的投票使这项立法送交特朗普总统。",
+     "tip": "主干是 vote sends legislation；听：注意 sends the 的连读。",
+     "focus": [
+      {
+       "text": "sends the legislation",
+       "meaning": "将这项立法送交",
+       "note": "send 可表示把法案推进到下一环节。"
+      }
+     ]
+    },
+    {
+     "en": "The bill now awaits action from the president.",
+     "zh": "这项法案现在等待总统采取行动。",
+     "tip": "主干是 bill awaits action；听：重读 awaits 和 president。",
+     "focus": [
+      {
+       "text": "awaits action",
+       "meaning": "等待采取行动",
+       "note": "简洁表达某事尚待处理。"
+      }
+     ]
+    },
+    {
+     "en": "In the United States, Congress considers spending legislation as part of its work on federal funding.",
+     "zh": "在美国，国会将审议拨款立法作为联邦资金工作的一部分。",
+     "tip": "主干是 Congress considers legislation；听：注意 as part of 的弱读。",
+     "focus": [
+      {
+       "text": "spending legislation",
+       "meaning": "拨款立法",
+       "note": "指涉及政府支出的法律或法案。"
+      },
+      {
+       "text": "federal funding",
+       "meaning": "联邦资金",
+       "note": "指由美国联邦政府提供的资金。"
+      }
+     ]
+    },
+    {
+     "en": "A shutdown can happen when the government lacks approved funding to continue some operations.",
+     "zh": "如果政府没有获批资金继续开展部分工作，就可能发生停摆。",
+     "tip": "主干是 shutdown can happen；听：注意 when 后面的条件内容。",
+     "focus": [
+      {
+       "text": "approved funding",
+       "meaning": "获批资金",
+       "note": "approved 作形容词，表示已经批准的。"
+      },
+      {
+       "text": "continue some operations",
+       "meaning": "继续开展部分工作",
+       "note": "operations 指机构的日常运作。"
+      }
+     ]
+    },
+    {
+     "en": "The Senate's approval brings the bill closer to taking effect, but it does not explain what happens next.",
+     "zh": "参议院的批准使法案更接近生效，但并未说明接下来会发生什么。",
+     "tip": "主干由 but 连接两部分；听：注意转折词 but 后的信息。",
+     "focus": [
+      {
+       "text": "brings the bill closer",
+       "meaning": "使法案更接近",
+       "note": "bring ... closer 表示推动某事接近目标。"
+      },
+      {
+       "text": "what happens next",
+       "meaning": "接下来会发生什么",
+       "note": "常用于提出后续进展问题。"
+      }
+     ]
+    },
+    {
+     "en": "The key development to watch is the president's next move on the bill.",
+     "zh": "值得关注的关键进展是总统对这项法案的下一步行动。",
+     "tip": "主干是 development is the next move；听：重读 watch 和 next move。",
+     "focus": [
+      {
+       "text": "key development to watch",
+       "meaning": "值得关注的关键进展",
+       "note": "新闻中常用于引出后续看点。"
+      },
+      {
+       "text": "next move on the bill",
+       "meaning": "对法案的下一步行动",
+       "note": "move 在此指采取的行动。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the Senate do?",
+     "options": [
+      "It passed a funding bill.",
+      "It rejected a House bill.",
+      "It announced a new election.",
+      "It ended the president's term."
+     ],
+     "answer": 0,
+     "explainZh": "报道说参议院投票支持拨款法案。"
+    },
+    {
+     "q": "What is the next step mentioned in the report?",
+     "options": [
+      "The bill goes to President Trump.",
+      "The House votes on the bill again.",
+      "The Senate writes a new bill.",
+      "The government begins a new election."
+     ],
+     "answer": 0,
+     "explainZh": "法案已送交特朗普总统，接下来将关注总统如何处理。"
+    }
+   ]
+  },
+  {
+   "id": "6wg71x",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-12T11:25:39.000Z",
+   "title": "Gaza Doctors Save Baby After Mother Is Killed in Air Strike",
+   "titleZh": "加沙医生救下空袭中遇难母亲所生的婴儿",
+   "summaryZh": "加沙医生救下了一名婴儿；婴儿的母亲在以色列空袭中遇难。最新袭击打破了以色列新任总理加迪·艾森科特上任时，人们谨慎乐观的气氛。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Doctors in Gaza saved a baby delivered after the child’s mother was killed in an Israeli air strike.",
+     "zh": "加沙的医生救下了一名婴儿；这名婴儿是在母亲于以色列空袭中遇难后出生的。",
+     "tip": "主干是 Doctors saved a baby；听：注意 delivered after 的连接。",
+     "focus": [
+      {
+       "text": "saved a baby",
+       "meaning": "救下了一名婴儿",
+       "note": "常见的“动词+宾语”表达。"
+      },
+      {
+       "text": "air strike",
+       "meaning": "空袭",
+       "note": "报道冲突时常用的词组。"
+      }
+     ]
+    },
+    {
+     "en": "The report describes the baby’s survival, while the mother did not survive the attack.",
+     "zh": "报道讲述了婴儿幸存的情况，而母亲没能在袭击中幸存。",
+     "tip": "主干是 The report describes；听：重读 survival 和 attack。",
+     "focus": [
+      {
+       "text": "the baby’s survival",
+       "meaning": "婴儿的幸存",
+       "note": "名词 survival 表示“幸存”。"
+      },
+      {
+       "text": "did not survive",
+       "meaning": "没能幸存",
+       "note": "用 survive 表示在危险中活下来。"
+      }
+     ]
+    },
+    {
+     "en": "The attack was part of the latest strikes in Gaza, according to the report.",
+     "zh": "据报道，这次袭击是加沙最近一轮袭击的一部分。",
+     "tip": "主干是 The attack was part；听：注意 part of 连读。",
+     "focus": [
+      {
+       "text": "part of the latest strikes",
+       "meaning": "最近一轮袭击的一部分",
+       "note": "part of 用来说明所属或构成。"
+      },
+      {
+       "text": "according to the report",
+       "meaning": "据报道",
+       "note": "常用于说明消息来源。"
+      }
+     ]
+    },
+    {
+     "en": "Those attacks have shattered cautious optimism surrounding Israel’s new prime minister, Gadi Eisenkot.",
+     "zh": "这些袭击打破了围绕以色列新任总理加迪·艾森科特的谨慎乐观气氛。",
+     "tip": "主干是 Those attacks have shattered optimism；听：注意 have shattered 的重音。",
+     "focus": [
+      {
+       "text": "shattered cautious optimism",
+       "meaning": "打破了谨慎乐观的气氛",
+       "note": "shatter 在此表示严重破坏一种情绪或希望。"
+      },
+      {
+       "text": "new prime minister",
+       "meaning": "新任总理",
+       "note": "描述刚上任的政府领导人。"
+      }
+     ]
+    },
+    {
+     "en": "The sense of hope had been cautious, rather than strong or certain.",
+     "zh": "这种希望原本就很谨慎，并非强烈或确定。",
+     "tip": "主干是 The sense had been cautious；听：注意 rather than 的对比。",
+     "focus": [
+      {
+       "text": "sense of hope",
+       "meaning": "希望感",
+       "note": "sense of 描述一种感觉或氛围。"
+      },
+      {
+       "text": "rather than",
+       "meaning": "而不是",
+       "note": "用于表达对比或选择。"
+      }
+     ]
+    },
+    {
+     "en": "The report links the latest violence with a difficult moment for Israel’s new leadership.",
+     "zh": "报道将最近的暴力事件与以色列新领导层面临的艰难时刻联系起来。",
+     "tip": "主干是 The report links violence with a moment；听：注意 links...with...结构。",
+     "focus": [
+      {
+       "text": "latest violence",
+       "meaning": "最近的暴力事件",
+       "note": "latest 表示最近发生的。"
+      },
+      {
+       "text": "new leadership",
+       "meaning": "新领导层",
+       "note": "可指新上任的领导人或团队。"
+      }
+     ]
+    },
+    {
+     "en": "The story matters because it shows the human cost of the attacks in Gaza.",
+     "zh": "这个新闻之所以重要，是因为它展现了加沙袭击造成的人道代价。",
+     "tip": "主干是 The story matters；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "human cost",
+       "meaning": "人道代价",
+       "note": "指冲突给人们带来的伤亡与苦难。"
+      },
+      {
+       "text": "attacks in Gaza",
+       "meaning": "加沙的袭击",
+       "note": "地点放在名词后补充说明。"
+      }
+     ]
+    },
+    {
+     "en": "The available details do not explain what may happen to the baby next.",
+     "zh": "目前提供的细节没有说明婴儿接下来可能会怎样。",
+     "tip": "主干是 The details do not explain；听：注意 may happen 的弱读。",
+     "focus": [
+      {
+       "text": "available details",
+       "meaning": "现有细节",
+       "note": "available 表示目前能够获得的。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further updates on the baby and the situation in Gaza.",
+     "zh": "请关注有关婴儿和加沙局势的后续消息。",
+     "tip": "主干是 Watch for updates；听：注意 updates on 的连读。",
+     "focus": [
+      {
+       "text": "further updates",
+       "meaning": "后续消息",
+       "note": "新闻报道中常用来指新的进展。"
+      },
+      {
+       "text": "situation in Gaza",
+       "meaning": "加沙局势",
+       "note": "situation 描述某地的整体情况。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did doctors in Gaza save?",
+     "options": [
+      "A baby",
+      "A hospital",
+      "A newborn mother",
+      "A government team"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，加沙医生救下了一名婴儿。"
+    },
+    {
+     "q": "What did the latest attacks shatter?",
+     "options": [
+      "A ceasefire agreement",
+      "Cautious optimism around Israel’s new prime minister",
+      "The doctors’ report",
+      "The baby’s medical care"
+     ],
+     "answer": 1,
+     "explainZh": "摘要指出，最新袭击打破了以色列新任总理上任时谨慎乐观的气氛。"
+    }
+   ]
+  },
+  {
+   "id": "rd5dz4",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+   "publishedAt": "2026-12-11T13:55:39.000Z",
+   "title": "Indonesia Elects New Vice President Amid Probe Into Alleged Plot",
+   "titleZh": "印尼选出新副总统，当局调查涉嫌阴谋",
+   "summaryZh": "印尼选出新副总统之际，当局正在调查几名高级官员涉嫌监视普拉博沃通话一事。这一变化是更广泛政治重组的一部分，普拉博沃正寻求巩固权力。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Indonesia has elected a new vice president as authorities investigate an alleged plot.",
+     "zh": "印尼选出了一位新副总统，与此同时，当局正在调查一起涉嫌阴谋的事件。",
+     "tip": "主干是 Indonesia has elected a vice president；听：注意 elected 与 a 的连读。",
+     "focus": [
+      {
+       "text": "elected a new vice president",
+       "meaning": "选出一位新副总统",
+       "note": "常见选举结果表达"
+      },
+      {
+       "text": "investigate an alleged plot",
+       "meaning": "调查一起涉嫌阴谋的事件",
+       "note": "alleged 表示尚未证实"
+      }
+     ]
+    },
+    {
+     "en": "The political change comes as Prabowo seeks to consolidate his power.",
+     "zh": "这一政治变化发生之际，普拉博沃正寻求巩固自己的权力。",
+     "tip": "主干是 The change comes；听：弱读 as，重读 consolidate。",
+     "focus": [
+      {
+       "text": "political change",
+       "meaning": "政治变化",
+       "note": "概括权力或局势变化"
+      },
+      {
+       "text": "consolidate his power",
+       "meaning": "巩固他的权力",
+       "note": "常用于政治语境"
+      }
+     ]
+    },
+    {
+     "en": "Several senior allies of Widodo are under investigation.",
+     "zh": "维多多的几名高级盟友正在接受调查。",
+     "tip": "主干是 allies are under investigation；听：注意 allies are 的连读。",
+     "focus": [
+      {
+       "text": "senior allies",
+       "meaning": "高级盟友",
+       "note": "指地位较高的支持者"
+      },
+      {
+       "text": "under investigation",
+       "meaning": "正在接受调查",
+       "note": "表示调查仍在进行"
+      }
+     ]
+    },
+    {
+     "en": "Authorities suspect they may have spied on Prabowo's calls.",
+     "zh": "当局怀疑他们可能监视了普拉博沃的通话。",
+     "tip": "主干是 Authorities suspect；听：弱读 may have，重读 spied。",
+     "focus": [
+      {
+       "text": "may have spied on",
+       "meaning": "可能监视了",
+       "note": "may have 表示对过去行为的推测"
+      },
+      {
+       "text": "Prabowo's calls",
+       "meaning": "普拉博沃的通话",
+       "note": "所有格表示通话属于普拉博沃"
+      }
+     ]
+    },
+    {
+     "en": "The alleged spying is part of a broader political realignment.",
+     "zh": "这起涉嫌监视事件是更广泛政治重组的一部分。",
+     "tip": "主干是 The spying is part of...；听：重读 broader 和 realignment。",
+     "focus": [
+      {
+       "text": "alleged spying",
+       "meaning": "涉嫌监视",
+       "note": "alleged 表示尚未证实"
+      },
+      {
+       "text": "broader political realignment",
+       "meaning": "更广泛的政治重组",
+       "note": "描述政治力量重新排列"
+      }
+     ]
+    },
+    {
+     "en": "The summary links this realignment to Prabowo's effort to strengthen his position.",
+     "zh": "摘要将这场重组与普拉博沃增强自身地位的努力联系起来。",
+     "tip": "主干是 The summary links...；听：注意 links this 的连读。",
+     "focus": [
+      {
+       "text": "links this realignment to",
+       "meaning": "将这场重组与……联系起来",
+       "note": "link A to B 表示把两者关联"
+      },
+      {
+       "text": "strengthen his position",
+       "meaning": "增强他的地位",
+       "note": "常用于权力与竞争语境"
+      }
+     ]
+    },
+    {
+     "en": "The investigation could draw attention to ties among Indonesia's political leaders.",
+     "zh": "这项调查可能会让人关注印尼政治领导人之间的关系。",
+     "tip": "主干是 The investigation could draw attention；听：弱读 could，重读 ties。",
+     "focus": [
+      {
+       "text": "draw attention to",
+       "meaning": "引起对……的关注",
+       "note": "常用来说明某事受到关注"
+      },
+      {
+       "text": "political leaders",
+       "meaning": "政治领导人",
+       "note": "概括政治领域的领导者"
+      }
+     ]
+    },
+    {
+     "en": "The next development to watch is what authorities uncover in their probe.",
+     "zh": "接下来值得关注的是，当局在调查中会发现什么。",
+     "tip": "主干是 The next development is...；听：注意 watch is 的连读。",
+     "focus": [
+      {
+       "text": "next development to watch",
+       "meaning": "接下来值得关注的进展",
+       "note": "常见新闻展望表达"
+      },
+      {
+       "text": "uncover in their probe",
+       "meaning": "在调查中查明",
+       "note": "uncover 表示揭露或发现"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are several senior allies of Widodo being investigated for allegedly doing?",
+     "options": [
+      "Spying on Prabowo's calls",
+      "Choosing the new vice president",
+      "Seeking to leave Indonesia",
+      "Leading a political campaign"
+     ],
+     "answer": 0,
+     "explainZh": "摘要称，几名维多多的高级盟友因涉嫌监视普拉博沃的通话而接受调查。"
+    },
+    {
+     "q": "How does the summary describe the political realignment?",
+     "options": [
+      "As part of Prabowo's effort to consolidate power",
+      "As a response to a confirmed election result",
+      "As a plan to end the investigation",
+      "As an effort to change Indonesia's borders"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，这场更广泛的政治重组是普拉博沃寻求巩固权力的一部分。"
+    }
+   ]
+  }
+ ]
+}

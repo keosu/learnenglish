@@ -1,7 +1,15 @@
 {
- "latest": "2026-12-11",
- "updatedAt": "2026-12-11T11:56:48.511Z",
+ "latest": "2026-12-12",
+ "updatedAt": "2026-12-12T12:04:23.446Z",
  "days": [
+  {
+   "date": "2026-12-12",
+   "count": 10,
+   "ai": 6,
+   "world": 4,
+   "sentences": 88,
+   "headline": "OpenAI称GPT-6.3 Astra可原生理解音频和视频"
+  },
   {
    "date": "2026-12-11",
    "count": 10,
