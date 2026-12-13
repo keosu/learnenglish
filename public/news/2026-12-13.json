@@ -1,0 +1,1782 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T09:57:36.757Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "2udeon",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "publishedAt": "2026-12-11T19:00:00.000Z",
+   "title": "OpenAI Says GPT-6.3 Astra Understands Audio and Video Natively",
+   "titleZh": "OpenAI称GPT-6.3 Astra可原生理解音频和视频",
+   "summaryZh": "OpenAI正在推出新旗舰模型GPT-6.3 Astra，公司称它首次能原生处理音频和视频。它可以直接处理这些信息，而不必先把动态画面和声音转换成静态图像与文字记录。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI is rolling out GPT-6.3 Astra, a new flagship model designed to be more efficient.",
+     "zh": "OpenAI正在推出GPT-6.3 Astra，这是一款旨在提升效率的新旗舰模型。",
+     "tip": "主干是OpenAI正在推出模型；听：注意连读“rolling out”。",
+     "focus": [
+      {
+       "text": "rolling out",
+       "meaning": "推出、逐步发布",
+       "note": "常用于新产品或服务上市。"
+      },
+      {
+       "text": "flagship model",
+       "meaning": "旗舰模型",
+       "note": "指公司重点推出的产品或模型。"
+      }
+     ]
+    },
+    {
+     "en": "The company says the model can understand audio and video natively for the first time.",
+     "zh": "该公司称，这款模型首次能够原生理解音频和视频。",
+     "tip": "主干是公司称模型能理解音视频；听：重读“for the first time”。",
+     "focus": [
+      {
+       "text": "understand audio and video",
+       "meaning": "理解音频和视频",
+       "note": "说明模型处理的信息类型。"
+      },
+      {
+       "text": "for the first time",
+       "meaning": "首次",
+       "note": "强调此前没有发生过。"
+      }
+     ]
+    },
+    {
+     "en": "That means Astra can process sound and moving images directly, rather than relying on extra tools.",
+     "zh": "这意味着Astra可以直接处理声音和动态图像，而不必依赖额外工具。",
+     "tip": "主干是Astra能直接处理；听：留意rather than引出的对比。",
+     "focus": [
+      {
+       "text": "process sound and moving images",
+       "meaning": "处理声音和动态图像",
+       "note": "process表示对信息进行处理。"
+      },
+      {
+       "text": "rather than relying on",
+       "meaning": "而不是依赖",
+       "note": "用于对比两种做法。"
+      }
+     ]
+    },
+    {
+     "en": "Earlier systems first broke motion into still images and sound into written transcripts.",
+     "zh": "早期系统会先把动态画面拆分成静态图像，把声音转成文字记录。",
+     "tip": "主干是早期系统先拆分信息；听：注意“broke ... into”的结构。",
+     "focus": [
+      {
+       "text": "broke motion into",
+       "meaning": "把动态画面拆分成",
+       "note": "break into表示拆解为不同部分。"
+      },
+      {
+       "text": "written transcripts",
+       "meaning": "文字记录",
+       "note": "指由语音转写成的文本。"
+      }
+     ]
+    },
+    {
+     "en": "Those separate steps could lose details about how sounds and images fit together.",
+     "zh": "这些分开的步骤可能会丢失声音与图像如何相互配合的细节。",
+     "tip": "主干是这些步骤可能丢失细节；听：弱读could，重读“lose details”。",
+     "focus": [
+      {
+       "text": "separate steps",
+       "meaning": "分开的步骤",
+       "note": "描述彼此分离的处理过程。"
+      },
+      {
+       "text": "fit together",
+       "meaning": "相互配合、结合",
+       "note": "说明不同信息之间的关联。"
+      }
+     ]
+    },
+    {
+     "en": "Native processing could help the model connect what it hears with what it sees.",
+     "zh": "原生处理可能帮助模型把听到的内容与看到的内容联系起来。",
+     "tip": "主干是处理能力帮助模型建立联系；听：注意what it hears的连读。",
+     "focus": [
+      {
+       "text": "Native processing",
+       "meaning": "原生处理",
+       "note": "指直接处理输入信息，而非先转换格式。"
+      }
+     ]
+    },
+    {
+     "en": "OpenAI presents Astra as both more efficient and capable of handling these media directly.",
+     "zh": "OpenAI将Astra描述为效率更高、并能直接处理这些媒体内容的模型。",
+     "tip": "主干是OpenAI将Astra描述为；听：留意both…and…并列结构。",
+     "focus": [
+      {
+       "text": "more efficient",
+       "meaning": "效率更高",
+       "note": "比较模型处理任务时的效率。"
+      },
+      {
+       "text": "handling these media directly",
+       "meaning": "直接处理这些媒体内容",
+       "note": "handling在这里指处理信息。"
+      }
+     ]
+    },
+    {
+     "en": "The announcement matters because audio and video carry information that text alone may not capture.",
+     "zh": "这项发布很重要，因为音频和视频包含的信息可能无法仅靠文字呈现。",
+     "tip": "主干是发布很重要，因为……；听：注意because后的原因。",
+     "focus": [
+      {
+       "text": "The announcement matters",
+       "meaning": "这项发布很重要",
+       "note": "用于说明事件的重要性。"
+      },
+      {
+       "text": "text alone",
+       "meaning": "仅靠文字",
+       "note": "alone强调只有文字这一种方式。"
+      }
+     ]
+    },
+    {
+     "en": "The next thing to watch is how the new model performs when working with audio and video.",
+     "zh": "接下来值得关注的是，这款新模型处理音频和视频时的表现如何。",
+     "tip": "主干是接下来值得关注的是模型表现；听：注意“to watch”后的内容。",
+     "focus": [
+      {
+       "text": "The next thing to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "常用于引出后续观察重点。"
+      },
+      {
+       "text": "performs when working with",
+       "meaning": "处理……时的表现",
+       "note": "说明模型在特定任务中的效果。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How does GPT-6.3 Astra process audio and video, according to OpenAI?",
+     "options": [
+      "It processes them directly.",
+      "It turns them into text only.",
+      "It handles video but not audio.",
+      "It sends them to separate tools."
+     ],
+     "answer": 0,
+     "explainZh": "OpenAI称Astra能够原生处理音频和视频，不必先转换成其他格式。"
+    },
+    {
+     "q": "What did earlier systems do before processing motion and sound?",
+     "options": [
+      "They removed all sound.",
+      "They broke motion into still images and sound into transcripts.",
+      "They combined everything into one video.",
+      "They converted text into audio."
+     ],
+     "answer": 1,
+     "explainZh": "早期系统会先把动态画面拆成静态图像，并把声音转成文字记录。"
+    }
+   ]
+  },
+  {
+   "id": "d9b7ti",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "publishedAt": "2026-12-12T17:27:55.000Z",
+   "title": "OpenAI Reportedly Misses Most November Revenue Targets",
+   "titleZh": "报道称，OpenAI多数11月营收目标未达成",
+   "summaryZh": "报道称，OpenAI在11月未能达到大部分营收目标。营收目标表现可能反映公司的业务进展，后续值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI reportedly missed most of its revenue targets in November.",
+     "zh": "报道称，OpenAI在11月未能达到大部分营收目标。",
+     "tip": "主干是 OpenAI missed targets；听：reportedly 与 missed 连读。",
+     "focus": [
+      {
+       "text": "missed most of",
+       "meaning": "未能达到大部分",
+       "note": "常用于表示未达成多数目标。"
+      },
+      {
+       "text": "revenue targets",
+       "meaning": "营收目标",
+       "note": "指预期或设定的收入水平。"
+      }
+     ]
+    },
+    {
+     "en": "The report describes a major slowdown in the company's revenue growth.",
+     "zh": "报道描述了该公司营收增长大幅放缓。",
+     "tip": "主干是 The report describes a slowdown；听：重读 major slowdown。",
+     "focus": [
+      {
+       "text": "major slowdown",
+       "meaning": "大幅放缓",
+       "note": "用于描述速度或增长明显减慢。"
+      },
+      {
+       "text": "revenue growth",
+       "meaning": "营收增长",
+       "note": "指收入随时间增加的情况。"
+      }
+     ]
+    },
+    {
+     "en": "The information comes from a report about OpenAI's financial performance.",
+     "zh": "这则消息来自一篇有关OpenAI财务表现的报道。",
+     "tip": "主干是 The information comes from a report；听：about 常弱读。",
+     "focus": [
+      {
+       "text": "comes from a report",
+       "meaning": "来自一篇报道",
+       "note": "用于说明消息来源。"
+      },
+      {
+       "text": "financial performance",
+       "meaning": "财务表现",
+       "note": "概括公司的收入等财务情况。"
+      }
+     ]
+    },
+    {
+     "en": "The summary does not give figures or explain why the targets were missed.",
+     "zh": "摘要没有提供具体数字，也没有解释目标未达成的原因。",
+     "tip": "主干是 The summary does not give or explain；听：does not 常弱读。",
+     "focus": [
+      {
+       "text": "give figures",
+       "meaning": "提供数字",
+       "note": "figures 在此指具体数据。"
+      },
+      {
+       "text": "why the targets were missed",
+       "meaning": "目标为何未达成",
+       "note": "被动结构说明目标未完成。"
+      }
+     ]
+    },
+    {
+     "en": "It also does not say which parts of the business fell short.",
+     "zh": "摘要也没有说明公司哪些业务未达到预期。",
+     "tip": "主干是 It does not say；听：which parts 连读，注意 fell short。",
+     "focus": [
+      {
+       "text": "parts of the business",
+       "meaning": "业务的部分领域",
+       "note": "用于指公司的不同业务板块。"
+      },
+      {
+       "text": "fell short",
+       "meaning": "未达到预期",
+       "note": "常表示表现不如目标或要求。"
+      }
+     ]
+    },
+    {
+     "en": "Revenue targets are planned income goals that companies use to track progress.",
+     "zh": "营收目标是公司用来追踪进展的预期收入指标。",
+     "tip": "主干是 Revenue targets are goals；听：that 后接用途说明。",
+     "focus": [
+      {
+       "text": "planned income goals",
+       "meaning": "预期收入目标",
+       "note": "用简单表达说明营收目标。"
+      },
+      {
+       "text": "track progress",
+       "meaning": "追踪进展",
+       "note": "常用于衡量工作或业务进度。"
+      }
+     ]
+    },
+    {
+     "en": "Missing most targets may raise questions about the company's business progress.",
+     "zh": "大部分目标未达成，可能会引发对公司业务进展的疑问。",
+     "tip": "主干是 Missing targets may raise questions；听：may 弱读，重读 raise questions。",
+     "focus": [
+      {
+       "text": "raise questions",
+       "meaning": "引发疑问",
+       "note": "表示某件事让人产生疑虑。"
+      },
+      {
+       "text": "business progress",
+       "meaning": "业务进展",
+       "note": "指公司业务发展的情况。"
+      }
+     ]
+    },
+    {
+     "en": "However, the report alone does not establish the reasons for the slowdown.",
+     "zh": "不过，仅凭这篇报道还无法确定增长放缓的原因。",
+     "tip": "主干是 the report does not establish；听：does not 弱读，重读 reasons。",
+     "focus": [
+      {
+       "text": "the report alone",
+       "meaning": "仅凭这篇报道",
+       "note": "alone 表示单凭这一信息。"
+      },
+      {
+       "text": "reasons for the slowdown",
+       "meaning": "放缓的原因",
+       "note": "for 后接需要解释的现象。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about the targets and the company's revenue growth.",
+     "zh": "请关注有关这些目标以及公司营收增长的更多细节。",
+     "tip": "主干是 Watch for further details；听：关注 targets 和 revenue growth 的重音。",
+     "focus": [
+      {
+       "text": "Watch for further details",
+       "meaning": "关注更多细节",
+       "note": "新闻播报中常用于提示后续关注点。"
+      },
+      {
+       "text": "revenue growth",
+       "meaning": "营收增长",
+       "note": "关注的重点之一是收入增长情况。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the report say OpenAI missed in November?",
+     "options": [
+      "Most of its revenue targets",
+      "All of its product launches",
+      "A set of hiring targets",
+      "Its annual spending plan"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，OpenAI在11月未能达到大部分营收目标。"
+    },
+    {
+     "q": "What does the summary say about the reasons for the missed targets?",
+     "options": [
+      "It explains them in detail",
+      "It blames lower demand",
+      "It gives no explanation",
+      "It links them to a new product"
+     ],
+     "answer": 2,
+     "explainZh": "摘要只提到目标未达成，没有说明原因。"
+    }
+   ]
+  },
+  {
+   "id": "4qkot5",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "publishedAt": "2026-12-11T20:57:05.000Z",
+   "title": "SpaceX Builds a 64-Foot Wall Around Its Data Center",
+   "titleZh": "SpaceX在数据中心周围建造64英尺高的墙",
+   "summaryZh": "SpaceX正在其Colossus数据中心周围建造一道64英尺高的墙，此前这些设施因噪音问题遭到诉讼。人们关注这道墙能否减少投诉并缓解噪音争议。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "SpaceX is building a 64-foot wall around one of its data centers.",
+     "zh": "SpaceX正在其一座数据中心周围建造一道64英尺高的墙。",
+     "tip": "主干：SpaceX is building a wall；听：注意连读building a。",
+     "focus": []
+    },
+    {
+     "en": "The facility is part of the company's Colossus data center operations.",
+     "zh": "该设施属于这家公司的Colossus数据中心业务。",
+     "tip": "主干：The facility is part；听：重读Colossus和operations。",
+     "focus": [
+      {
+       "text": "part of the company's",
+       "meaning": "属于这家公司的",
+       "note": "用于说明所属关系。"
+      },
+      {
+       "text": "data center operations",
+       "meaning": "数据中心业务",
+       "note": "operations指运营或业务活动。"
+      }
+     ]
+    },
+    {
+     "en": "The Colossus data centers have faced lawsuits over alleged noise nuisances.",
+     "zh": "Colossus数据中心因被指造成噪音滋扰而面临诉讼。",
+     "tip": "主干：The data centers have faced lawsuits；听：注意have faced的连读。",
+     "focus": [
+      {
+       "text": "faced lawsuits",
+       "meaning": "面临诉讼",
+       "note": "描述遭遇法律诉讼。"
+      },
+      {
+       "text": "noise nuisances",
+       "meaning": "噪音滋扰",
+       "note": "指令人困扰的噪音问题。"
+      }
+     ]
+    },
+    {
+     "en": "The lawsuits claim that noise from the facilities is disturbing people nearby.",
+     "zh": "诉讼称，这些设施发出的噪音正在打扰附近的人。",
+     "tip": "主干：The lawsuits claim that noise is disturbing people；听：that后留意从句。",
+     "focus": [
+      {
+       "text": "claim that noise",
+       "meaning": "声称噪音",
+       "note": "claim that后接一项说法。"
+      },
+      {
+       "text": "people nearby",
+       "meaning": "附近的人",
+       "note": "nearby放在名词后作修饰语。"
+      }
+     ]
+    },
+    {
+     "en": "A tall wall may help reduce the sound reaching nearby areas.",
+     "zh": "一道高墙或许能减少传到附近区域的声音。",
+     "tip": "主干：A wall may help reduce the sound；听：may help弱读，reduce重读。",
+     "focus": [
+      {
+       "text": "may help reduce",
+       "meaning": "可能有助于减少",
+       "note": "may表示可能性，语气不确定。"
+      },
+      {
+       "text": "nearby areas",
+       "meaning": "附近区域",
+       "note": "常用于描述周边地点。"
+      }
+     ]
+    },
+    {
+     "en": "Walls are sometimes used to block or limit noise from large facilities.",
+     "zh": "大型设施有时会用墙来阻挡或减弱噪音。",
+     "tip": "主干：Walls are sometimes used；听：注意被动结构are used。",
+     "focus": [
+      {
+       "text": "block or limit noise",
+       "meaning": "阻挡或减弱噪音",
+       "note": "两个动词表达降低噪音的方式。"
+      },
+      {
+       "text": "large facilities",
+       "meaning": "大型设施",
+       "note": "用于泛指规模较大的场所或设备。"
+      }
+     ]
+    },
+    {
+     "en": "The wall's height is notable, but its effectiveness has not been established.",
+     "zh": "这道墙的高度引人注目，但其效果尚未得到证实。",
+     "tip": "主干：The height is notable, but its effectiveness has not been established；听：but前后对比。",
+     "focus": [
+      {
+       "text": "is notable",
+       "meaning": "值得注意",
+       "note": "用于强调某特点显眼。"
+      },
+      {
+       "text": "has not been established",
+       "meaning": "尚未得到证实",
+       "note": "现在完成时的被动结构。"
+      }
+     ]
+    },
+    {
+     "en": "The dispute matters because residents have raised concerns about noise.",
+     "zh": "这场争议值得关注，因为居民已对噪音提出担忧。",
+     "tip": "主干：The dispute matters because residents have raised concerns；听：because引出原因。",
+     "focus": [
+      {
+       "text": "matters because",
+       "meaning": "重要，因为",
+       "note": "用于说明事情重要的原因。"
+      },
+      {
+       "text": "raised concerns",
+       "meaning": "提出担忧",
+       "note": "常用于描述公开表达顾虑。"
+      }
+     ]
+    },
+    {
+     "en": "The key question is whether the barrier will ease complaints about the facilities.",
+     "zh": "关键问题是，这道屏障能否缓解人们对这些设施的投诉。",
+     "tip": "主干：The key question is whether the barrier will ease complaints；听：whether引出间接疑问。",
+     "focus": [
+      {
+       "text": "The key question",
+       "meaning": "关键问题",
+       "note": "常用于引出接下来要关注的事。"
+      },
+      {
+       "text": "ease complaints",
+       "meaning": "缓解投诉",
+       "note": "ease表示减轻或缓和。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why have the Colossus data centers faced lawsuits?",
+     "options": [
+      "Over alleged noise nuisances",
+      "Over water shortages",
+      "Over high electricity prices",
+      "Over building delays"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，这些数据中心因被指造成噪音滋扰而遭到诉讼。"
+    },
+    {
+     "q": "What is the key question about the wall?",
+     "options": [
+      "Whether it will ease complaints",
+      "Whether it will increase data capacity",
+      "Whether it will connect two facilities",
+      "Whether it will be moved elsewhere"
+     ],
+     "answer": 0,
+     "explainZh": "报道提出的问题是，这道墙能否解决或缓解噪音投诉。"
+    }
+   ]
+  },
+  {
+   "id": "2wbzli",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "publishedAt": "2026-12-11T16:10:27.000Z",
+   "title": "Karman Raises $320 Million for Data Center Cooling",
+   "titleZh": "Karman融资3.2亿美元，为数据中心降温",
+   "summaryZh": "受SpaceX启发的热泵初创公司Karman融资3.2亿美元，推动数据中心冷却技术发展。该公司称，其设备可搬运1000万瓦热量，替代五台传统冷水机，并少用10%的电力。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Karman, a heat pump startup inspired by SpaceX, has raised $320 million to cool data centers.",
+     "zh": "受SpaceX启发的热泵初创公司Karman已融资3.2亿美元，用于给数据中心降温。",
+     "tip": "主干：Karman has raised $320 million；听：注意 startup inspired 连读。",
+     "focus": [
+      {
+       "text": "heat pump startup",
+       "meaning": "热泵初创公司",
+       "note": "描述从事热泵技术的新公司。"
+      },
+      {
+       "text": "cool data centers",
+       "meaning": "给数据中心降温",
+       "note": "动词 cool 表示使温度降低。"
+      }
+     ]
+    },
+    {
+     "en": "The company says its HPU can move ten megawatts of heat.",
+     "zh": "该公司称，其HPU能够搬运1000万瓦的热量。",
+     "tip": "主干：its HPU can move heat；听：重读 ten megawatts。",
+     "focus": [
+      {
+       "text": "move ten megawatts of heat",
+       "meaning": "搬运1000万瓦的热量",
+       "note": "move 在此描述转移热量。"
+      }
+     ]
+    },
+    {
+     "en": "Karman claims the system could replace five conventional chillers.",
+     "zh": "Karman称，这套系统可以替代五台传统冷水机。",
+     "tip": "主干：the system could replace chillers；听：claims 后留意弱读的 the。",
+     "focus": [
+      {
+       "text": "replace five conventional chillers",
+       "meaning": "替代五台传统冷水机",
+       "note": "replace A 表示用某物替代A。"
+      }
+     ]
+    },
+    {
+     "en": "The company also says the HPU uses ten percent less power.",
+     "zh": "该公司还称，HPU的耗电量少百分之十。",
+     "tip": "主干：the HPU uses less power；听：注意 ten percent less 的重音。",
+     "focus": [
+      {
+       "text": "ten percent less power",
+       "meaning": "少百分之十的电力",
+       "note": "less power 表示更低的耗电量。"
+      }
+     ]
+    },
+    {
+     "en": "Data centers need cooling because their equipment produces substantial heat.",
+     "zh": "数据中心需要冷却，因为其中的设备会产生大量热量。",
+     "tip": "主干：Data centers need cooling；听：because 后连接原因。",
+     "focus": [
+      {
+       "text": "need cooling",
+       "meaning": "需要冷却",
+       "note": "need 后接名词，说明必要需求。"
+      },
+      {
+       "text": "produces substantial heat",
+       "meaning": "产生大量热量",
+       "note": "描述设备运行产生的热量。"
+      }
+     ]
+    },
+    {
+     "en": "Traditional chillers are one established way to manage that heat.",
+     "zh": "传统冷水机是管理这类热量的一种成熟方式。",
+     "tip": "主干：Traditional chillers are one way；听：注意 manage that 的连读。",
+     "focus": [
+      {
+       "text": "manage that heat",
+       "meaning": "管理这类热量",
+       "note": "manage 在此指控制或处理。"
+      }
+     ]
+    },
+    {
+     "en": "If Karman's performance claims hold up, its system could reduce cooling power needs.",
+     "zh": "如果Karman所称的性能经得起检验，其系统就可能降低冷却所需的电力。",
+     "tip": "主干：its system could reduce needs；听：if 从句后注意语调转折。",
+     "focus": [
+      {
+       "text": "performance claims hold up",
+       "meaning": "性能说法经得起检验",
+       "note": "hold up 表示经受住检验。"
+      },
+      {
+       "text": "reduce cooling power needs",
+       "meaning": "降低冷却所需电力",
+       "note": "reduce needs 表示减少需求。"
+      }
+     ]
+    },
+    {
+     "en": "The key comparison is its heat capacity and power use against conventional chillers.",
+     "zh": "关键比较点是它的热处理能力和耗电量，与传统冷水机相比如何。",
+     "tip": "主干：The key comparison is capacity and use；听：重读 comparison。",
+     "focus": [
+      {
+       "text": "heat capacity and power use",
+       "meaning": "热处理能力和耗电量",
+       "note": "并列说明两个比较指标。"
+      },
+      {
+       "text": "against conventional chillers",
+       "meaning": "与传统冷水机相比",
+       "note": "against 在此表示拿来对比。"
+      }
+     ]
+    },
+    {
+     "en": "For now, Karman's figures are company claims, and further performance details remain to be seen.",
+     "zh": "目前，这些数据仍是Karman公司的说法，更多性能细节还有待观察。",
+     "tip": "主干：figures are claims；听：注意 and 连接两项信息。",
+     "focus": [
+      {
+       "text": "company claims",
+       "meaning": "公司说法",
+       "note": "claims 表示尚未独立确认的主张。"
+      },
+      {
+       "text": "remain to be seen",
+       "meaning": "仍有待观察",
+       "note": "常用于尚未确定的后续情况。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How much heat does Karman say its HPU can move?",
+     "options": [
+      "One megawatt",
+      "Five megawatts",
+      "Ten megawatts",
+      "Twenty megawatts"
+     ],
+     "answer": 2,
+     "explainZh": "摘要称，Karman的HPU能够搬运1000万瓦，也就是10兆瓦的热量。"
+    },
+    {
+     "q": "According to Karman, how does the HPU compare with conventional chillers?",
+     "options": [
+      "It replaces five and uses ten percent less power.",
+      "It replaces ten and uses five percent less power.",
+      "It replaces five and uses ten percent more power.",
+      "It replaces one and uses the same power."
+     ],
+     "answer": 0,
+     "explainZh": "Karman称，HPU可替代五台传统冷水机，并少用百分之十的电力。"
+    }
+   ]
+  },
+  {
+   "id": "18sueq3",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "publishedAt": "2026-12-11T16:05:06.000Z",
+   "title": "Security Clearances Could Complicate U.S. Plans for AI",
+   "titleZh": "安全审查或给美国的人工智能计划带来难题",
+   "summaryZh": "美国官员正在探讨对人工智能实行“软性国有化”，但一些顶尖研究人员可能难以通过安全审查。外国国籍、吸毒和非传统生活方式都可能影响审查，进而使相关计划复杂化。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "U.S. officials are exploring a policy sometimes described as “soft nationalization” of artificial intelligence.",
+     "zh": "美国官员正在探讨一项有时被称为人工智能“软性国有化”的政策。",
+     "tip": "主干是官员正在探讨一项政策；听：注意 exploring 后接 a policy。",
+     "focus": [
+      {
+       "text": "are exploring",
+       "meaning": "正在探讨",
+       "note": "常用于描述仍在研究的方案。"
+      },
+      {
+       "text": "soft nationalization",
+       "meaning": "软性国有化",
+       "note": "此处指政府对行业施加更大影响。"
+      }
+     ]
+    },
+    {
+     "en": "The idea could bring parts of the frontier AI sector closer to government oversight.",
+     "zh": "这一构想可能使前沿人工智能行业的部分领域受到更多政府监管。",
+     "tip": "主干是构想可能使部分领域更接近监管；听：重读 frontier AI sector。",
+     "focus": [
+      {
+       "text": "closer to government oversight",
+       "meaning": "更接近政府监管",
+       "note": "closer to 后接名词或名词短语。"
+      },
+      {
+       "text": "frontier AI sector",
+       "meaning": "前沿人工智能行业",
+       "note": "指开发先进人工智能的领域。"
+      }
+     ]
+    },
+    {
+     "en": "But security clearances may pose a serious challenge for some highly sought-after researchers.",
+     "zh": "但对一些备受追捧的研究人员来说，安全审查可能构成重大挑战。",
+     "tip": "主干是安全审查可能构成挑战；听：may pose 连读，重读 serious challenge。",
+     "focus": [
+      {
+       "text": "pose a serious challenge",
+       "meaning": "构成重大挑战",
+       "note": "pose a challenge 是常见搭配。"
+      },
+      {
+       "text": "highly sought-after researchers",
+       "meaning": "备受追捧的研究人员",
+       "note": "sought-after 表示很受欢迎或需求很高。"
+      }
+     ]
+    },
+    {
+     "en": "Some of Silicon Valley’s leading AI experts may have backgrounds that complicate the process.",
+     "zh": "硅谷一些顶尖人工智能专家的个人背景可能使审查过程复杂化。",
+     "tip": "主干是专家的背景可能使过程复杂；听：注意 that 引导的定语从句。",
+     "focus": [
+      {
+       "text": "leading AI experts",
+       "meaning": "顶尖人工智能专家",
+       "note": "leading 在这里表示处于领先地位的。"
+      },
+      {
+       "text": "complicate the process",
+       "meaning": "使过程复杂化",
+       "note": "complicate 后可直接接宾语。"
+      }
+     ]
+    },
+    {
+     "en": "Foreign citizenship is one factor that could affect whether an applicant receives clearance.",
+     "zh": "外国国籍是可能影响申请人能否获得许可的一个因素。",
+     "tip": "主干是外国国籍是一个因素；听：whether 引导“是否”从句。",
+     "focus": [
+      {
+       "text": "Foreign citizenship",
+       "meaning": "外国国籍",
+       "note": "citizenship 指公民身份或国籍。"
+      },
+      {
+       "text": "receives clearance",
+       "meaning": "获得许可",
+       "note": "clearance 在此指安全许可。"
+      }
+     ]
+    },
+    {
+     "en": "Drug use and unconventional lifestyles could also raise questions during security reviews.",
+     "zh": "吸毒和非传统生活方式也可能在安全审查期间引发疑问。",
+     "tip": "主干是两项因素可能引发疑问；听：注意 and 连接两个主语。",
+     "focus": [
+      {
+       "text": "unconventional lifestyles",
+       "meaning": "非传统生活方式",
+       "note": "unconventional 表示不按常规的。"
+      },
+      {
+       "text": "raise questions",
+       "meaning": "引发疑问",
+       "note": "常用于表示某事带来顾虑或争议。"
+      }
+     ]
+    },
+    {
+     "en": "Security clearances are checks used to decide who can access sensitive government information.",
+     "zh": "安全许可审查用于决定谁可以接触政府敏感信息。",
+     "tip": "主干是审查用于决定谁能接触信息；听：who can access 是嵌入式疑问从句。",
+     "focus": [
+      {
+       "text": "sensitive government information",
+       "meaning": "政府敏感信息",
+       "note": "sensitive 表示需要谨慎保护的。"
+      },
+      {
+       "text": "can access",
+       "meaning": "可以接触",
+       "note": "access 在这里作动词，表示进入或获取。"
+      }
+     ]
+    },
+    {
+     "en": "The issue matters because advanced AI researchers are among Silicon Valley’s most sought-after specialists.",
+     "zh": "这个问题很重要，因为先进人工智能研究人员是硅谷最受追捧的专业人才之一。",
+     "tip": "主干是问题很重要，因为研究人员很受追捧；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "The issue matters",
+       "meaning": "这个问题很重要",
+       "note": "常用于简明说明事件的重要性。"
+      },
+      {
+       "text": "most sought-after specialists",
+       "meaning": "最受追捧的专业人才",
+       "note": "most 表示最高程度。"
+      }
+     ]
+    },
+    {
+     "en": "The next question is how officials might pursue the policy while addressing clearance concerns.",
+     "zh": "接下来要关注的是，官员可能如何推进这项政策，同时处理安全审查方面的顾虑。",
+     "tip": "主干是接下来要看官员如何推进政策；听：while 后补充同时进行的事。",
+     "focus": [
+      {
+       "text": "pursue the policy",
+       "meaning": "推进这项政策",
+       "note": "pursue 可表示继续推行计划。"
+      },
+      {
+       "text": "addressing clearance concerns",
+       "meaning": "处理安全审查方面的顾虑",
+       "note": "address 在此意为着手解决。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What policy are U.S. officials exploring?",
+     "options": [
+      "A ban on frontier AI research",
+      "Soft nationalization of artificial intelligence",
+      "A new system for foreign citizenship",
+      "A change to drug laws"
+     ],
+     "answer": 1,
+     "explainZh": "材料说，美国官员正在探讨人工智能的“软性国有化”。"
+    },
+    {
+     "q": "Which factors could complicate security clearances for some researchers?",
+     "options": [
+      "Their education and job titles",
+      "Their research topics and salaries",
+      "Foreign citizenship, drug use, and unconventional lifestyles",
+      "Their access to government information"
+     ],
+     "answer": 2,
+     "explainZh": "摘要指出，外国国籍、吸毒和非传统生活方式可能使一些研究人员的安全审查复杂化。"
+    }
+   ]
+  },
+  {
+   "id": "99o6ev",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "publishedAt": "2026-12-12T20:50:56.000Z",
+   "title": "Google May Have Paused Work With Data Labeling Startup Mercor",
+   "titleZh": "谷歌可能已暂停与数据标注初创公司 Mercor 的合作",
+   "summaryZh": "据报道，谷歌可能已暂停与数据标注初创公司 Mercor 的合作。这一消息表面上与针对 Mercor 在中国业务的指控无关。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Google may have paused its work with data labeling startup Mercor.",
+     "zh": "谷歌可能已暂停与数据标注初创公司 Mercor 的合作。",
+     "tip": "主干是 Google may have paused its work；听：注意 may have 连读。",
+     "focus": [
+      {
+       "text": "paused its work",
+       "meaning": "暂停其工作",
+       "note": "常用于描述暂时停止某项合作或活动。"
+      },
+      {
+       "text": "data labeling startup",
+       "meaning": "数据标注初创公司",
+       "note": "名词短语，说明公司的类型。"
+      }
+     ]
+    },
+    {
+     "en": "The report describes a possible pause, rather than a confirmed end to the relationship.",
+     "zh": "报道描述的是可能暂停，而不是确认双方关系已经结束。",
+     "tip": "主干是 The report describes a possible pause；听：重读 possible 和 confirmed。",
+     "focus": [
+      {
+       "text": "a possible pause",
+       "meaning": "可能的暂停",
+       "note": "possible 表示事情尚未得到确认。"
+      },
+      {
+       "text": "a confirmed end",
+       "meaning": "已确认的结束",
+       "note": "confirmed 强调已有明确证实。"
+      }
+     ]
+    },
+    {
+     "en": "Mercor is the data labeling company named in the report.",
+     "zh": "报道中提到的公司是数据标注公司 Mercor。",
+     "tip": "主干是 Mercor is the company；听：注意 named in 连读。",
+     "focus": [
+      {
+       "text": "data labeling company",
+       "meaning": "数据标注公司",
+       "note": "用来说明公司的业务类别。"
+      },
+      {
+       "text": "named in the report",
+       "meaning": "在报道中被提及",
+       "note": "过去分词短语修饰 company。"
+      }
+     ]
+    },
+    {
+     "en": "The summary says the news is ostensibly unrelated to accusations about Mercor's business in China.",
+     "zh": "摘要称，这则消息表面上与针对 Mercor 在中国业务的指控无关。",
+     "tip": "主干是 the news is unrelated；听：注意 ostensibly 的重音。",
+     "focus": [
+      {
+       "text": "ostensibly unrelated",
+       "meaning": "表面上无关",
+       "note": "表示表面看来没有关联。"
+      },
+      {
+       "text": "business in China",
+       "meaning": "在中国的业务",
+       "note": "简洁描述公司在某地的经营活动。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not say that those accusations caused Google to pause its work.",
+     "zh": "报道并未说那些指控导致谷歌暂停合作。",
+     "tip": "主干是 The report does not say；听：注意 does not 的弱读。",
+     "focus": [
+      {
+       "text": "does not say",
+       "meaning": "并未说",
+       "note": "用于指出报道没有作出某项说明。"
+      },
+      {
+       "text": "caused Google to pause",
+       "meaning": "导致谷歌暂停",
+       "note": "cause + 人或机构 + to do 表示造成某结果。"
+      }
+     ]
+    },
+    {
+     "en": "The available details leave the reason for the possible pause unclear.",
+     "zh": "现有信息没有说明可能暂停合作的原因。",
+     "tip": "主干是 the details leave the reason unclear；听：重读 reason 和 unclear。",
+     "focus": [
+      {
+       "text": "available details",
+       "meaning": "现有细节",
+       "note": "指目前可以获得的信息。"
+      }
+     ]
+    },
+    {
+     "en": "The story matters because it concerns Google's work with a data labeling startup.",
+     "zh": "这则报道值得关注，因为它涉及谷歌与一家数据标注初创公司的合作。",
+     "tip": "主干是 The story matters；听：注意 because 后的信息重音。",
+     "focus": [
+      {
+       "text": "The story matters",
+       "meaning": "这则报道值得关注",
+       "note": "简洁说明某件事的重要性。"
+      }
+     ]
+    },
+    {
+     "en": "For now, readers should treat the pause as possible, not certain.",
+     "zh": "目前，读者应将暂停合作视为一种可能，而非定论。",
+     "tip": "主干是 readers should treat the pause as possible；听：注意 not certain 的对比重音。",
+     "focus": [
+      {
+       "text": "For now",
+       "meaning": "目前",
+       "note": "用于限定当前阶段或现有信息。"
+      },
+      {
+       "text": "not certain",
+       "meaning": "并非确定",
+       "note": "用于提醒听众不要把可能性当作事实。"
+      }
+     ]
+    },
+    {
+     "en": "The next thing to watch is whether more details clarify Google's decision.",
+     "zh": "接下来值得关注的是，是否会有更多细节说明谷歌的决定。",
+     "tip": "主干是 The next thing to watch is whether...；听：注意 whether 后面的语调。",
+     "focus": [
+      {
+       "text": "The next thing to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "新闻报道中常用于引出后续进展。"
+      },
+      {
+       "text": "more details clarify",
+       "meaning": "更多细节说明",
+       "note": "clarify 表示使情况更清楚。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the report say Google may have done?",
+     "options": [
+      "Paused its work with Mercor",
+      "Bought Mercor",
+      "Started a new business in China",
+      "Confirmed an end to all data labeling"
+     ],
+     "answer": 0,
+     "explainZh": "报道说谷歌可能暂停了与 Mercor 的合作；并未确认合作彻底结束。"
+    },
+    {
+     "q": "How does the summary describe the connection between the news and accusations about Mercor's China business?",
+     "options": [
+      "It says the news is ostensibly unrelated to them.",
+      "It says the accusations caused the pause.",
+      "It confirms the accusations are true.",
+      "It says Google made the accusations."
+     ],
+     "answer": 0,
+     "explainZh": "摘要称，这则消息表面上与针对 Mercor 中国业务的指控无关。"
+    }
+   ]
+  },
+  {
+   "id": "39joh1",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+   "publishedAt": "2026-12-12T22:35:46.000Z",
+   "title": "Russian Strikes Make Life Unpredictable in Kyiv",
+   "titleZh": "俄罗斯袭击令基辅生活充满不确定性",
+   "summaryZh": "俄罗斯不断加大对基辅市中心的导弹和喷气式无人机袭击。袭击损坏了一些使馆，也让居民和外交官面临危险。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Russian missile and jet-powered drone strikes on central Kyiv are escalating.",
+     "zh": "俄罗斯对基辅市中心的导弹和喷气式无人机袭击正在升级。",
+     "tip": "主干是袭击正在升级；听：注意 missile and 之间的连读。",
+     "focus": [
+      {
+       "text": "strikes on central Kyiv",
+       "meaning": "对基辅市中心的袭击",
+       "note": "常用来说明袭击发生的地点。"
+      }
+     ]
+    },
+    {
+     "en": "The attacks have made daily life dangerously unpredictable for people in Ukraine's capital.",
+     "zh": "这些袭击让乌克兰首都居民的日常生活变得危险而难以预测。",
+     "tip": "主干是袭击让生活难以预测；听：重读 dangerously 和 unpredictable。",
+     "focus": [
+      {
+       "text": "daily life",
+       "meaning": "日常生活",
+       "note": "常用于描述平时的生活状况。"
+      },
+      {
+       "text": "dangerously unpredictable",
+       "meaning": "危险且难以预测",
+       "note": "形容局势或生活难以预料。"
+      }
+     ]
+    },
+    {
+     "en": "Residents face uncertainty as missiles and drones hit the city.",
+     "zh": "导弹和无人机袭击这座城市，居民面临着不确定性。",
+     "tip": "主干是居民面临不确定性；听：注意 as 引导的背景部分。",
+     "focus": [
+      {
+       "text": "face uncertainty",
+       "meaning": "面临不确定性",
+       "note": "常用于描述局势不明朗。"
+      },
+      {
+       "text": "hit the city",
+       "meaning": "袭击这座城市",
+       "note": "简洁表达袭击城市。"
+      }
+     ]
+    },
+    {
+     "en": "Diplomats are also affected, with some embassies damaged by the attacks.",
+     "zh": "外交官也受到影响，一些使馆在袭击中受损。",
+     "tip": "主干是外交官也受影响；听：注意 with 后补充说明使馆受损。",
+     "focus": [
+      {
+       "text": "also affected",
+       "meaning": "也受到影响",
+       "note": "用于补充说明其他受影响者。"
+      },
+      {
+       "text": "embassies damaged",
+       "meaning": "使馆受损",
+       "note": "简短表达建筑遭到破坏。"
+      }
+     ]
+    },
+    {
+     "en": "The damage has raised concerns about the safety of diplomatic staff in Kyiv.",
+     "zh": "这些破坏引发了人们对驻基辅外交人员安全的担忧。",
+     "tip": "主干是破坏引发担忧；听：注意 concerns about 连读。",
+     "focus": [
+      {
+       "text": "raised concerns",
+       "meaning": "引发担忧",
+       "note": "常用于描述问题引起关注。"
+      },
+      {
+       "text": "diplomatic staff",
+       "meaning": "外交人员",
+       "note": "指在外交机构工作的人员。"
+      }
+     ]
+    },
+    {
+     "en": "Russia says diplomats remain in the city at their own peril.",
+     "zh": "俄罗斯称，外交官留在这座城市将自行承担风险。",
+     "tip": "主干是俄罗斯称外交官自行承担风险；听：重读 own peril。",
+     "focus": [
+      {
+       "text": "at their own peril",
+       "meaning": "自行承担风险",
+       "note": "表示某人需要承担行动带来的风险。"
+      }
+     ]
+    },
+    {
+     "en": "The attacks are part of an escalating threat to Ukraine's capital.",
+     "zh": "这些袭击构成了对乌克兰首都不断升级的威胁。",
+     "tip": "主干是袭击构成威胁；听：注意 part of 后的弱读。",
+     "focus": [
+      {
+       "text": "escalating threat",
+       "meaning": "不断升级的威胁",
+       "note": "形容威胁程度正在加重。"
+      },
+      {
+       "text": "Ukraine's capital",
+       "meaning": "乌克兰首都",
+       "note": "指基辅。"
+      }
+     ]
+    },
+    {
+     "en": "For residents and diplomats alike, the danger is no longer predictable.",
+     "zh": "对居民和外交官来说，危险如今都变得难以预测。",
+     "tip": "主干是危险不再可预测；听：注意 alike 表示两者都如此。",
+     "focus": [
+      {
+       "text": "residents and diplomats",
+       "meaning": "居民和外交官",
+       "note": "并列指出两类受影响的人。"
+      },
+      {
+       "text": "no longer predictable",
+       "meaning": "不再可预测",
+       "note": "表示某种状态已经改变。"
+      }
+     ]
+    },
+    {
+     "en": "Watch whether strikes continue and how they affect life around embassies.",
+     "zh": "接下来要关注袭击是否持续，以及它们如何影响使馆周边生活。",
+     "tip": "主干是关注两件事；听：whether 和 how 分别引出关注点。",
+     "focus": [
+      {
+       "text": "strikes continue",
+       "meaning": "袭击持续",
+       "note": "用于关注事件是否继续发生。"
+      },
+      {
+       "text": "around embassies",
+       "meaning": "使馆周边",
+       "note": "说明受影响的地点范围。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What has made life in Kyiv dangerously unpredictable?",
+     "options": [
+      "Escalating missile and drone strikes",
+      "A change in diplomatic staff",
+      "A planned embassy move",
+      "A new city transport policy"
+     ],
+     "answer": 0,
+     "explainZh": "材料指出，升级的导弹和喷气式无人机袭击让基辅生活变得难以预测。"
+    },
+    {
+     "q": "What happened to some embassies in Kyiv?",
+     "options": [
+      "They were damaged by attacks",
+      "They were moved outside the city",
+      "They closed permanently",
+      "They were newly built"
+     ],
+     "answer": 0,
+     "explainZh": "摘要说，一些外交官所在的使馆在袭击中受损。"
+    }
+   ]
+  },
+  {
+   "id": "6wg71x",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-12T12:44:39.000Z",
+   "title": "Gaza Doctors Save Baby After Mother Is Killed in Air Strike",
+   "titleZh": "加沙医生救下空袭中遇难母亲的宝宝",
+   "summaryZh": "加沙医生救下了一名从空袭中遇难母亲体内接生出来的婴儿。最新袭击打破了人们对以色列新任总理加迪·艾森科特上任时谨慎乐观的期待。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Doctors in Gaza have saved a baby delivered from a mother killed in an Israeli air strike.",
+     "zh": "加沙的医生救下了一名婴儿；这名婴儿是从一位在以色列空袭中遇难的母亲体内接生出来的。",
+     "tip": "主干是医生救下了婴儿；听：saved a baby 连读。",
+     "focus": [
+      {
+       "text": "saved a baby",
+       "meaning": "救下一个婴儿",
+       "note": "save 可表示救助或挽救生命。"
+      },
+      {
+       "text": "air strike",
+       "meaning": "空袭",
+       "note": "常用于报道军事行动。"
+      }
+     ]
+    },
+    {
+     "en": "The mother was killed in the attack, while doctors managed to deliver the baby.",
+     "zh": "这位母亲在袭击中遇难，而医生设法接生了婴儿。",
+     "tip": "主干是母亲遇难、医生接生；听：while 前后形成对比。",
+     "focus": [
+      {
+       "text": "was killed in the attack",
+       "meaning": "在袭击中遇难",
+       "note": "被动语态，说明遭遇的结果。"
+      },
+      {
+       "text": "deliver the baby",
+       "meaning": "接生婴儿",
+       "note": "deliver 在此指助产、接生。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not provide further details about the baby or the mother's condition.",
+     "zh": "报道没有提供关于婴儿或母亲情况的更多细节。",
+     "tip": "主干是报道没有提供细节；听：does not 中 not 弱读。",
+     "focus": [
+      {
+       "text": "provide further details",
+       "meaning": "提供更多细节",
+       "note": "新闻报道中常见搭配。"
+      }
+     ]
+    },
+    {
+     "en": "The latest attacks have shaken a sense of cautious optimism in Israel.",
+     "zh": "最新袭击动摇了以色列国内谨慎乐观的情绪。",
+     "tip": "主干是袭击动摇了乐观情绪；听：latest attacks 的词尾衔接。",
+     "focus": [
+      {
+       "text": "latest attacks",
+       "meaning": "最新袭击",
+       "note": "latest 表示最近发生的。"
+      },
+      {
+       "text": "cautious optimism",
+       "meaning": "谨慎乐观",
+       "note": "指抱有希望但仍保持审慎。"
+      }
+     ]
+    },
+    {
+     "en": "That optimism had been linked to the arrival of Israel's new prime minister, Gadi Eisenkot.",
+     "zh": "这种乐观情绪与以色列新任总理加迪·艾森科特上任有关。",
+     "tip": "主干是乐观情绪与上任有关；听：had been linked to 重音落在 linked。",
+     "focus": [
+      {
+       "text": "arrival of Israel's new prime minister",
+       "meaning": "以色列新任总理上任",
+       "note": "arrival 在此指到任或上任。"
+      }
+     ]
+    },
+    {
+     "en": "The report connects the new attacks with a setback in that hopeful mood.",
+     "zh": "报道将新一轮袭击与这种乐观情绪受挫联系起来。",
+     "tip": "主干是报道把袭击与情绪受挫联系起来；听：connects with 连读。",
+     "focus": [
+      {
+       "text": "a setback in",
+       "meaning": "在……方面受挫",
+       "note": "setback 指阻碍或挫折。"
+      },
+      {
+       "text": "hopeful mood",
+       "meaning": "乐观情绪",
+       "note": "描述人们对未来的积极期待。"
+      }
+     ]
+    },
+    {
+     "en": "The story highlights the human cost of the violence and the fragile hopes surrounding the change in leadership.",
+     "zh": "这则报道凸显了暴力带来的人道代价，以及围绕领导层更替的脆弱希望。",
+     "tip": "主干是报道凸显代价与希望；听：cost 和 hopes 是重点重音。",
+     "focus": [
+      {
+       "text": "human cost of the violence",
+       "meaning": "暴力带来的人道代价",
+       "note": "human cost 强调对人的伤害。"
+      },
+      {
+       "text": "change in leadership",
+       "meaning": "领导层更替",
+       "note": "常用于政治新闻。"
+      }
+     ]
+    },
+    {
+     "en": "The report gives no further account of what the latest attacks may mean for the new government's next steps.",
+     "zh": "报道没有进一步说明最新袭击可能会对新政府的下一步行动产生什么影响。",
+     "tip": "主干是报道没有说明袭击的影响；听：may mean for 中 may 弱读。",
+     "focus": [
+      {
+       "text": "next steps",
+       "meaning": "下一步行动",
+       "note": "常用于讨论计划或应对措施。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did doctors in Gaza save?",
+     "options": [
+      "A baby delivered from a mother killed in an air strike",
+      "A new medical centre",
+      "A group of aid workers",
+      "A mother injured in a road accident"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，加沙医生救下了一名从空袭中遇难母亲体内接生出来的婴儿。"
+    },
+    {
+     "q": "What happened to the sense of cautious optimism linked to Israel's new prime minister?",
+     "options": [
+      "It grew stronger after the attacks",
+      "It was shaken by the latest attacks",
+      "It was replaced by a new agreement",
+      "It was not mentioned in the report"
+     ],
+     "answer": 1,
+     "explainZh": "摘要指出，最新袭击打破了人们对新任总理上任时谨慎乐观的期待。"
+    }
+   ]
+  },
+  {
+   "id": "c7n9tf",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-12T19:03:04.000Z",
+   "title": "Belgium's Prime Minister Resigns After Budget Talks Fail",
+   "titleZh": "预算谈判失败后，比利时首相辞职",
+   "summaryZh": "比利时首相巴特·德韦弗在数月预算谈判失败后辞职。此事关系到该国预算问题的后续走向。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Belgium's prime minister has resigned after budget negotiations failed.",
+     "zh": "比利时首相在预算谈判失败后辞职。",
+     "tip": "主干：首相已辞职；听：注意 resigned 的重音。",
+     "focus": [
+      {
+       "text": "has resigned",
+       "meaning": "已经辞职",
+       "note": "现在完成时，强调近期发生的结果"
+      },
+      {
+       "text": "budget negotiations",
+       "meaning": "预算谈判",
+       "note": "常见政策与财政话题搭配"
+      }
+     ]
+    },
+    {
+     "en": "Bart De Wever quit after months of talks over the country's budget.",
+     "zh": "巴特·德韦弗在数月的该国预算谈判后辞职。",
+     "tip": "主干：德韦弗辞职；听：注意 quit after 连读。",
+     "focus": [
+      {
+       "text": "months of talks",
+       "meaning": "数月谈判",
+       "note": "表示谈判持续了较长时间"
+      },
+      {
+       "text": "over the country's budget",
+       "meaning": "围绕该国预算",
+       "note": "over 表示讨论或争议的主题"
+      }
+     ]
+    },
+    {
+     "en": "The negotiations failed to produce an agreement on the budget.",
+     "zh": "谈判未能就预算达成协议。",
+     "tip": "主干：谈判未能达成协议；听：注意 failed to 连读。",
+     "focus": [
+      {
+       "text": "failed to produce",
+       "meaning": "未能达成；未能产生",
+       "note": "常用于说明努力没有取得结果"
+      },
+      {
+       "text": "an agreement on the budget",
+       "meaning": "一项预算协议",
+       "note": "agreement on 后接议题"
+      }
+     ]
+    },
+    {
+     "en": "The talks had continued for months before De Wever stepped down.",
+     "zh": "德韦弗辞职前，谈判已持续数月。",
+     "tip": "主干：谈判持续数月；听：注意 had continued 的重音。",
+     "focus": [
+      {
+       "text": "continued for months",
+       "meaning": "持续了数月",
+       "note": "for 加时间长度，说明持续多久"
+      },
+      {
+       "text": "stepped down",
+       "meaning": "辞职；卸任",
+       "note": "较委婉地表达离职"
+      }
+     ]
+    },
+    {
+     "en": "The dispute centered on Belgium's national budget.",
+     "zh": "争议围绕比利时的国家预算展开。",
+     "tip": "主干：争议围绕国家预算；听：重读 centered 和 budget。",
+     "focus": [
+      {
+       "text": "centered on",
+       "meaning": "围绕；集中于",
+       "note": "用于指出讨论或争议的核心"
+      },
+      {
+       "text": "national budget",
+       "meaning": "国家预算",
+       "note": "政府收入和支出计划"
+      }
+     ]
+    },
+    {
+     "en": "Budget negotiations can shape how a government plans its spending.",
+     "zh": "预算谈判可能影响政府如何规划开支。",
+     "tip": "主干：谈判影响政府规划开支；听：注意 how 引出的从句。",
+     "focus": [
+      {
+       "text": "shape how",
+       "meaning": "影响……的方式",
+       "note": "shape 表示塑造或影响"
+      },
+      {
+       "text": "plans its spending",
+       "meaning": "规划其开支",
+       "note": "spending 指支出或花费"
+      }
+     ]
+    },
+    {
+     "en": "A resignation does not, by itself, settle the budget dispute.",
+     "zh": "辞职本身并不能解决预算争议。",
+     "tip": "主干：辞职不能解决争议；听：by itself 通常轻读。",
+     "focus": [
+      {
+       "text": "by itself",
+       "meaning": "单凭它本身",
+       "note": "用于强调某事独自发挥作用"
+      },
+      {
+       "text": "settle the budget dispute",
+       "meaning": "解决预算争议",
+       "note": "settle dispute 表示解决争端"
+      }
+     ]
+    },
+    {
+     "en": "The key question is what happens next in the budget talks.",
+     "zh": "关键问题是预算谈判接下来会如何发展。",
+     "tip": "主干：关键问题是接下来会怎样；听：注意 what happens 的重音。",
+     "focus": [
+      {
+       "text": "The key question",
+       "meaning": "关键问题",
+       "note": "常用于引出后续关注点"
+      },
+      {
+       "text": "what happens next",
+       "meaning": "接下来会发生什么",
+       "note": "用于询问下一步发展"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why did Bart De Wever resign?",
+     "options": [
+      "After months of failed budget negotiations",
+      "Because the budget had been approved",
+      "After an election result",
+      "Because talks had not yet begun"
+     ],
+     "answer": 0,
+     "explainZh": "材料指出，德韦弗在数月预算谈判失败后辞职。"
+    },
+    {
+     "q": "What is the key issue mentioned in the briefing?",
+     "options": [
+      "Belgium's national budget",
+      "A change in spending currency",
+      "A new election date",
+      "A disagreement over trade"
+     ],
+     "answer": 0,
+     "explainZh": "报道的核心是比利时预算谈判及预算争议。"
+    }
+   ]
+  },
+  {
+   "id": "r2674f",
+   "category": "world",
+   "source": "NPR Politics",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+   "publishedAt": "2026-12-12T12:40:42.000Z",
+   "title": "Senate Passes Stopgap Bill to Avert Government Shutdown",
+   "titleZh": "参议院通过临时拨款法案，避免政府停摆",
+   "summaryZh": "参议院通过一项临时拨款法案，使联邦政府避免资金耗尽。法案将为政府提供资金至三月中旬，暂时防止政府停摆。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The Senate passed a stopgap bill, narrowly averting a government shutdown.",
+     "zh": "参议院通过了一项临时拨款法案，险些避免了政府停摆。",
+     "tip": "主干是 Senate passed a bill；听：连读 passed a。",
+     "focus": [
+      {
+       "text": "stopgap bill",
+       "meaning": "临时法案",
+       "note": "指短期措施，常用于拨款或政策。"
+      },
+      {
+       "text": "averting a government shutdown",
+       "meaning": "避免政府停摆",
+       "note": "avert意为成功防止不利事件。"
+      }
+     ]
+    },
+    {
+     "en": "The vote came just before the federal government risked running out of funding on Friday.",
+     "zh": "这次投票发生在联邦政府可能于周五资金耗尽之前。",
+     "tip": "主干是 The vote came；听：risked running out 连读较快。",
+     "focus": [
+      {
+       "text": "running out of funding",
+       "meaning": "资金即将耗尽",
+       "note": "run out of表示用完、耗尽。"
+      },
+      {
+       "text": "on Friday",
+       "meaning": "在周五",
+       "note": "时间短语放在句末。"
+      }
+     ]
+    },
+    {
+     "en": "The Senate approved funding for the government through mid-March.",
+     "zh": "参议院批准为政府提供资金，期限至三月中旬。",
+     "tip": "主干是 Senate approved funding；听：through重读，表示期限终点。",
+     "focus": [
+      {
+       "text": "approved funding",
+       "meaning": "批准拨款",
+       "note": "approve后可接名词，表示正式同意。"
+      },
+      {
+       "text": "through mid-March",
+       "meaning": "直到三月中旬",
+       "note": "through表示覆盖一段时间直至终点。"
+      }
+     ]
+    },
+    {
+     "en": "The measure is a temporary solution rather than a long-term funding plan.",
+     "zh": "这项措施是临时解决方案，而不是长期拨款计划。",
+     "tip": "主干是 The measure is a solution；听：rather than前后形成对比。",
+     "focus": [
+      {
+       "text": "temporary solution",
+       "meaning": "临时解决方案",
+       "note": "temporary表示暂时的、非长期的。"
+      },
+      {
+       "text": "long-term funding plan",
+       "meaning": "长期拨款计划",
+       "note": "long-term常用来描述长期安排。"
+      }
+     ]
+    },
+    {
+     "en": "A government shutdown can happen when federal funding is not approved in time.",
+     "zh": "如果联邦拨款未能及时获批，政府就可能停摆。",
+     "tip": "主干是 A shutdown can happen；听：when引出发生条件。",
+     "focus": [
+      {
+       "text": "federal funding",
+       "meaning": "联邦拨款",
+       "note": "指联邦政府运作所需的资金。"
+      },
+      {
+       "text": "approved in time",
+       "meaning": "及时获批",
+       "note": "in time表示赶在太晚之前。"
+      }
+     ]
+    },
+    {
+     "en": "This vote matters because it keeps federal funding available for now.",
+     "zh": "这次投票很重要，因为它暂时确保联邦政府仍有资金可用。",
+     "tip": "主干是 This vote matters；听：because后解释原因。",
+     "focus": [
+      {
+       "text": "keeps federal funding available",
+       "meaning": "确保联邦拨款仍可用",
+       "note": "keep something available表示使某物继续可用。"
+      }
+     ]
+    },
+    {
+     "en": "The bill prevents an immediate funding lapse, but it does not settle long-term needs.",
+     "zh": "该法案避免了眼下拨款中断，但没有解决长期需求。",
+     "tip": "主干是 The bill prevents a lapse；听：but标出转折。",
+     "focus": [
+      {
+       "text": "immediate funding lapse",
+       "meaning": "眼下的拨款中断",
+       "note": "lapse在此指资金授权中断。"
+      },
+      {
+       "text": "long-term needs",
+       "meaning": "长期需求",
+       "note": "用于指未来仍需处理的问题。"
+      }
+     ]
+    },
+    {
+     "en": "The next question is what funding decisions lawmakers will make before mid-March.",
+     "zh": "接下来要关注的是，议员们会在三月中旬前作出哪些拨款决定。",
+     "tip": "主干是 The next question is what；听：what后接间接问句语序。",
+     "focus": [
+      {
+       "text": "funding decisions",
+       "meaning": "拨款决定",
+       "note": "decision与funding搭配，指资金安排。"
+      },
+      {
+       "text": "before mid-March",
+       "meaning": "三月中旬之前",
+       "note": "before表示某个时间点以前。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How long will the approved funding last?",
+     "options": [
+      "Through mid-March",
+      "Until the end of the year",
+      "For one week",
+      "Through next summer"
+     ],
+     "answer": 0,
+     "explainZh": "新闻说明参议院批准的拨款将持续至三月中旬。"
+    },
+    {
+     "q": "What does the bill do?",
+     "options": [
+      "It averts an immediate government shutdown.",
+      "It permanently changes federal taxes.",
+      "It ends all long-term funding needs.",
+      "It closes the Senate until March."
+     ],
+     "answer": 0,
+     "explainZh": "这项临时法案使政府避免资金耗尽，因此暂时避免了政府停摆。"
+    }
+   ]
+  }
+ ]
+}
