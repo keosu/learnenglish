@@ -1,0 +1,1880 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T10:22:24.845Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "d9b7ti",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "publishedAt": "2026-12-12T17:27:55.000Z",
+   "title": "OpenAI Reportedly Misses Most November Revenue Targets",
+   "titleZh": "报道称，OpenAI多数11月营收目标未达成",
+   "summaryZh": "报道称，OpenAI在11月未能达到大部分营收目标。营收目标表现可能反映公司的业务进展，后续值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI reportedly missed most of its revenue targets in November.",
+     "zh": "报道称，OpenAI在11月未能达到大部分营收目标。",
+     "tip": "主干是 OpenAI missed targets；听：reportedly 与 missed 连读。",
+     "focus": [
+      {
+       "text": "missed most of",
+       "meaning": "未能达到大部分",
+       "note": "常用于表示未达成多数目标。"
+      },
+      {
+       "text": "revenue targets",
+       "meaning": "营收目标",
+       "note": "指预期或设定的收入水平。"
+      }
+     ]
+    },
+    {
+     "en": "The report describes a major slowdown in the company's revenue growth.",
+     "zh": "报道描述了该公司营收增长大幅放缓。",
+     "tip": "主干是 The report describes a slowdown；听：重读 major slowdown。",
+     "focus": [
+      {
+       "text": "major slowdown",
+       "meaning": "大幅放缓",
+       "note": "用于描述速度或增长明显减慢。"
+      },
+      {
+       "text": "revenue growth",
+       "meaning": "营收增长",
+       "note": "指收入随时间增加的情况。"
+      }
+     ]
+    },
+    {
+     "en": "The information comes from a report about OpenAI's financial performance.",
+     "zh": "这则消息来自一篇有关OpenAI财务表现的报道。",
+     "tip": "主干是 The information comes from a report；听：about 常弱读。",
+     "focus": [
+      {
+       "text": "comes from a report",
+       "meaning": "来自一篇报道",
+       "note": "用于说明消息来源。"
+      },
+      {
+       "text": "financial performance",
+       "meaning": "财务表现",
+       "note": "概括公司的收入等财务情况。"
+      }
+     ]
+    },
+    {
+     "en": "The summary does not give figures or explain why the targets were missed.",
+     "zh": "摘要没有提供具体数字，也没有解释目标未达成的原因。",
+     "tip": "主干是 The summary does not give or explain；听：does not 常弱读。",
+     "focus": [
+      {
+       "text": "give figures",
+       "meaning": "提供数字",
+       "note": "figures 在此指具体数据。"
+      },
+      {
+       "text": "why the targets were missed",
+       "meaning": "目标为何未达成",
+       "note": "被动结构说明目标未完成。"
+      }
+     ]
+    },
+    {
+     "en": "It also does not say which parts of the business fell short.",
+     "zh": "摘要也没有说明公司哪些业务未达到预期。",
+     "tip": "主干是 It does not say；听：which parts 连读，注意 fell short。",
+     "focus": [
+      {
+       "text": "parts of the business",
+       "meaning": "业务的部分领域",
+       "note": "用于指公司的不同业务板块。"
+      },
+      {
+       "text": "fell short",
+       "meaning": "未达到预期",
+       "note": "常表示表现不如目标或要求。"
+      }
+     ]
+    },
+    {
+     "en": "Revenue targets are planned income goals that companies use to track progress.",
+     "zh": "营收目标是公司用来追踪进展的预期收入指标。",
+     "tip": "主干是 Revenue targets are goals；听：that 后接用途说明。",
+     "focus": [
+      {
+       "text": "planned income goals",
+       "meaning": "预期收入目标",
+       "note": "用简单表达说明营收目标。"
+      },
+      {
+       "text": "track progress",
+       "meaning": "追踪进展",
+       "note": "常用于衡量工作或业务进度。"
+      }
+     ]
+    },
+    {
+     "en": "Missing most targets may raise questions about the company's business progress.",
+     "zh": "大部分目标未达成，可能会引发对公司业务进展的疑问。",
+     "tip": "主干是 Missing targets may raise questions；听：may 弱读，重读 raise questions。",
+     "focus": [
+      {
+       "text": "raise questions",
+       "meaning": "引发疑问",
+       "note": "表示某件事让人产生疑虑。"
+      },
+      {
+       "text": "business progress",
+       "meaning": "业务进展",
+       "note": "指公司业务发展的情况。"
+      }
+     ]
+    },
+    {
+     "en": "However, the report alone does not establish the reasons for the slowdown.",
+     "zh": "不过，仅凭这篇报道还无法确定增长放缓的原因。",
+     "tip": "主干是 the report does not establish；听：does not 弱读，重读 reasons。",
+     "focus": [
+      {
+       "text": "the report alone",
+       "meaning": "仅凭这篇报道",
+       "note": "alone 表示单凭这一信息。"
+      },
+      {
+       "text": "reasons for the slowdown",
+       "meaning": "放缓的原因",
+       "note": "for 后接需要解释的现象。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about the targets and the company's revenue growth.",
+     "zh": "请关注有关这些目标以及公司营收增长的更多细节。",
+     "tip": "主干是 Watch for further details；听：关注 targets 和 revenue growth 的重音。",
+     "focus": [
+      {
+       "text": "Watch for further details",
+       "meaning": "关注更多细节",
+       "note": "新闻播报中常用于提示后续关注点。"
+      },
+      {
+       "text": "revenue growth",
+       "meaning": "营收增长",
+       "note": "关注的重点之一是收入增长情况。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the report say OpenAI missed in November?",
+     "options": [
+      "Most of its revenue targets",
+      "All of its product launches",
+      "A set of hiring targets",
+      "Its annual spending plan"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，OpenAI在11月未能达到大部分营收目标。"
+    },
+    {
+     "q": "What does the summary say about the reasons for the missed targets?",
+     "options": [
+      "It explains them in detail",
+      "It blames lower demand",
+      "It gives no explanation",
+      "It links them to a new product"
+     ],
+     "answer": 2,
+     "explainZh": "摘要只提到目标未达成，没有说明原因。"
+    }
+   ]
+  },
+  {
+   "id": "1iwb4z4",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "publishedAt": "2026-12-13T15:00:00.000Z",
+   "title": "Video Games May Help Hinder AI Cyberattacks",
+   "titleZh": "电子游戏或能阻止人工智能网络攻击",
+   "summaryZh": "研究人员发现，像《俄罗斯方块》这样的电子游戏可能有助于阻止人工智能网络攻击。随着人工智能网络攻击威胁加剧，这一发现提供了一种不同寻常的应对思路。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Researchers have found an unusual way to help hinder AI-powered cyberattacks.",
+     "zh": "研究人员发现了一种不同寻常的方法，有助于阻止人工智能驱动的网络攻击。",
+     "tip": "主干是 Researchers have found a way；听：连读 found an。",
+     "focus": [
+      {
+       "text": "an unusual way",
+       "meaning": "一种不同寻常的方法",
+       "note": "常用于介绍新颖的解决思路。"
+      },
+      {
+       "text": "hinder AI-powered cyberattacks",
+       "meaning": "阻碍人工智能驱动的网络攻击",
+       "note": "hinder 表示妨碍或阻止。"
+      }
+     ]
+    },
+    {
+     "en": "Their research points to video games such as Tetris as a possible tool.",
+     "zh": "他们的研究指出，俄罗斯方块等电子游戏可能是一种工具。",
+     "tip": "主干是 research points to games；听：such as 后接例子。",
+     "focus": [
+      {
+       "text": "points to video games",
+       "meaning": "指出电子游戏",
+       "note": "point to 可用于说明证据或方向。"
+      },
+      {
+       "text": "a possible tool",
+       "meaning": "一种可能的工具",
+       "note": "possible 表示尚有可能，语气审慎。"
+      }
+     ]
+    },
+    {
+     "en": "The researchers say these familiar games could help combat the growing threat.",
+     "zh": "研究人员表示，这些熟悉的游戏可能有助于应对日益增长的威胁。",
+     "tip": "主干是 games could help combat；听：could 是弱读，重音落在 threat。",
+     "focus": [
+      {
+       "text": "help combat",
+       "meaning": "有助于应对",
+       "note": "combat 常指与威胁或问题作斗争。"
+      },
+      {
+       "text": "the growing threat",
+       "meaning": "日益增长的威胁",
+       "note": "growing 表示正在不断加剧。"
+      }
+     ]
+    },
+    {
+     "en": "That threat comes from cyberattacks powered by artificial intelligence.",
+     "zh": "这种威胁来自由人工智能驱动的网络攻击。",
+     "tip": "主干是 threat comes from cyberattacks；听：powered by 是后置修饰语。",
+     "focus": [
+      {
+       "text": "comes from cyberattacks",
+       "meaning": "来自网络攻击",
+       "note": "come from 用来说明来源。"
+      },
+      {
+       "text": "powered by artificial intelligence",
+       "meaning": "由人工智能驱动",
+       "note": "powered by 常表示由某技术支持。"
+      }
+     ]
+    },
+    {
+     "en": "Cyberattacks are harmful attempts to access or disrupt computer systems.",
+     "zh": "网络攻击是试图访问或破坏计算机系统的有害行为。",
+     "tip": "主干是 Cyberattacks are attempts；听：to access or disrupt 列出目的。",
+     "focus": [
+      {
+       "text": "harmful attempts",
+       "meaning": "有害的尝试",
+       "note": "attempts 后可接 to 加动词。"
+      },
+      {
+       "text": "disrupt computer systems",
+       "meaning": "扰乱计算机系统",
+       "note": "disrupt 常用于系统或服务中断。"
+      }
+     ]
+    },
+    {
+     "en": "Artificial intelligence can make these attacks a growing concern for many people.",
+     "zh": "人工智能可能使这类攻击成为越来越多人担心的问题。",
+     "tip": "主干是 AI can make attacks a concern；听：重音放在 growing concern。",
+     "focus": [
+      {
+       "text": "a growing concern",
+       "meaning": "日益令人担忧的问题",
+       "note": "常用于描述不断加重的风险。"
+      }
+     ]
+    },
+    {
+     "en": "The reported finding suggests a surprising role for entertainment in cybersecurity.",
+     "zh": "这项报道中的发现表明，娱乐活动可能在网络安全中发挥意想不到的作用。",
+     "tip": "主干是 finding suggests a role；听：surprising 与 entertainment 需清晰区分。",
+     "focus": [
+      {
+       "text": "a surprising role",
+       "meaning": "意想不到的作用",
+       "note": "role 表示某事物发挥的作用。"
+      },
+      {
+       "text": "in cybersecurity",
+       "meaning": "在网络安全领域",
+       "note": "in 可表示所属领域。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not explain exactly how the games might work against attacks.",
+     "zh": "报道没有具体解释这些游戏可能如何对付攻击。",
+     "tip": "主干是 report does not explain；听：does not 常弱读，注意否定。",
+     "focus": [
+      {
+       "text": "does not explain exactly",
+       "meaning": "没有具体解释",
+       "note": "exactly 强调说明的精确程度。"
+      },
+      {
+       "text": "work against attacks",
+       "meaning": "对付攻击",
+       "note": "work against 表示起到抵制作用。"
+      }
+     ]
+    },
+    {
+     "en": "Next, readers can watch for more details about this unusual research approach.",
+     "zh": "接下来，读者可以关注这一不同寻常的研究方法是否会有更多细节。",
+     "tip": "主干是 readers can watch for details；听：watch for 后接期待的信息。",
+     "focus": [
+      {
+       "text": "watch for more details",
+       "meaning": "关注更多细节",
+       "note": "watch for 表示留意即将出现的信息。"
+      },
+      {
+       "text": "research approach",
+       "meaning": "研究方法",
+       "note": "approach 指处理问题的方法。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What unusual tool did the researchers identify?",
+     "options": [
+      "Video games such as Tetris",
+      "A new computer network",
+      "A type of password",
+      "A security camera"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，研究人员发现电子游戏可能有助于应对人工智能网络攻击。"
+    },
+    {
+     "q": "Why does this finding matter?",
+     "options": [
+      "It may help combat the growing threat of AI-powered cyberattacks.",
+      "It proves that cyberattacks have ended.",
+      "It explains how to build a video game.",
+      "It gives a date for a new security system."
+     ],
+     "answer": 0,
+     "explainZh": "这一发现重要，是因为人工智能驱动的网络攻击威胁正在加剧。"
+    }
+   ]
+  },
+  {
+   "id": "99o6ev",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "publishedAt": "2026-12-12T20:50:56.000Z",
+   "title": "Google May Have Paused Work With Data Labeling Startup Mercor",
+   "titleZh": "谷歌可能已暂停与数据标注初创公司 Mercor 的合作",
+   "summaryZh": "据报道，谷歌可能已暂停与数据标注初创公司 Mercor 的合作。这一消息表面上与针对 Mercor 在中国业务的指控无关。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Google may have paused its work with data labeling startup Mercor.",
+     "zh": "谷歌可能已暂停与数据标注初创公司 Mercor 的合作。",
+     "tip": "主干是 Google may have paused its work；听：注意 may have 连读。",
+     "focus": [
+      {
+       "text": "paused its work",
+       "meaning": "暂停其工作",
+       "note": "常用于描述暂时停止某项合作或活动。"
+      },
+      {
+       "text": "data labeling startup",
+       "meaning": "数据标注初创公司",
+       "note": "名词短语，说明公司的类型。"
+      }
+     ]
+    },
+    {
+     "en": "The report describes a possible pause, rather than a confirmed end to the relationship.",
+     "zh": "报道描述的是可能暂停，而不是确认双方关系已经结束。",
+     "tip": "主干是 The report describes a possible pause；听：重读 possible 和 confirmed。",
+     "focus": [
+      {
+       "text": "a possible pause",
+       "meaning": "可能的暂停",
+       "note": "possible 表示事情尚未得到确认。"
+      },
+      {
+       "text": "a confirmed end",
+       "meaning": "已确认的结束",
+       "note": "confirmed 强调已有明确证实。"
+      }
+     ]
+    },
+    {
+     "en": "Mercor is the data labeling company named in the report.",
+     "zh": "报道中提到的公司是数据标注公司 Mercor。",
+     "tip": "主干是 Mercor is the company；听：注意 named in 连读。",
+     "focus": [
+      {
+       "text": "data labeling company",
+       "meaning": "数据标注公司",
+       "note": "用来说明公司的业务类别。"
+      },
+      {
+       "text": "named in the report",
+       "meaning": "在报道中被提及",
+       "note": "过去分词短语修饰 company。"
+      }
+     ]
+    },
+    {
+     "en": "The summary says the news is ostensibly unrelated to accusations about Mercor's business in China.",
+     "zh": "摘要称，这则消息表面上与针对 Mercor 在中国业务的指控无关。",
+     "tip": "主干是 the news is unrelated；听：注意 ostensibly 的重音。",
+     "focus": [
+      {
+       "text": "ostensibly unrelated",
+       "meaning": "表面上无关",
+       "note": "表示表面看来没有关联。"
+      },
+      {
+       "text": "business in China",
+       "meaning": "在中国的业务",
+       "note": "简洁描述公司在某地的经营活动。"
+      }
+     ]
+    },
+    {
+     "en": "The report does not say that those accusations caused Google to pause its work.",
+     "zh": "报道并未说那些指控导致谷歌暂停合作。",
+     "tip": "主干是 The report does not say；听：注意 does not 的弱读。",
+     "focus": [
+      {
+       "text": "does not say",
+       "meaning": "并未说",
+       "note": "用于指出报道没有作出某项说明。"
+      },
+      {
+       "text": "caused Google to pause",
+       "meaning": "导致谷歌暂停",
+       "note": "cause + 人或机构 + to do 表示造成某结果。"
+      }
+     ]
+    },
+    {
+     "en": "The available details leave the reason for the possible pause unclear.",
+     "zh": "现有信息没有说明可能暂停合作的原因。",
+     "tip": "主干是 the details leave the reason unclear；听：重读 reason 和 unclear。",
+     "focus": [
+      {
+       "text": "available details",
+       "meaning": "现有细节",
+       "note": "指目前可以获得的信息。"
+      }
+     ]
+    },
+    {
+     "en": "The story matters because it concerns Google's work with a data labeling startup.",
+     "zh": "这则报道值得关注，因为它涉及谷歌与一家数据标注初创公司的合作。",
+     "tip": "主干是 The story matters；听：注意 because 后的信息重音。",
+     "focus": [
+      {
+       "text": "The story matters",
+       "meaning": "这则报道值得关注",
+       "note": "简洁说明某件事的重要性。"
+      }
+     ]
+    },
+    {
+     "en": "For now, readers should treat the pause as possible, not certain.",
+     "zh": "目前，读者应将暂停合作视为一种可能，而非定论。",
+     "tip": "主干是 readers should treat the pause as possible；听：注意 not certain 的对比重音。",
+     "focus": [
+      {
+       "text": "For now",
+       "meaning": "目前",
+       "note": "用于限定当前阶段或现有信息。"
+      },
+      {
+       "text": "not certain",
+       "meaning": "并非确定",
+       "note": "用于提醒听众不要把可能性当作事实。"
+      }
+     ]
+    },
+    {
+     "en": "The next thing to watch is whether more details clarify Google's decision.",
+     "zh": "接下来值得关注的是，是否会有更多细节说明谷歌的决定。",
+     "tip": "主干是 The next thing to watch is whether...；听：注意 whether 后面的语调。",
+     "focus": [
+      {
+       "text": "The next thing to watch",
+       "meaning": "接下来值得关注的事",
+       "note": "新闻报道中常用于引出后续进展。"
+      },
+      {
+       "text": "more details clarify",
+       "meaning": "更多细节说明",
+       "note": "clarify 表示使情况更清楚。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the report say Google may have done?",
+     "options": [
+      "Paused its work with Mercor",
+      "Bought Mercor",
+      "Started a new business in China",
+      "Confirmed an end to all data labeling"
+     ],
+     "answer": 0,
+     "explainZh": "报道说谷歌可能暂停了与 Mercor 的合作；并未确认合作彻底结束。"
+    },
+    {
+     "q": "How does the summary describe the connection between the news and accusations about Mercor's China business?",
+     "options": [
+      "It says the news is ostensibly unrelated to them.",
+      "It says the accusations caused the pause.",
+      "It confirms the accusations are true.",
+      "It says Google made the accusations."
+     ],
+     "answer": 0,
+     "explainZh": "摘要称，这则消息表面上与针对 Mercor 中国业务的指控无关。"
+    }
+   ]
+  },
+  {
+   "id": "704txs",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "publishedAt": "2026-12-13T19:33:17.000Z",
+   "title": "Claude Users Say AI Safety Is Their Biggest Request",
+   "titleZh": "Claude 用户表示，AI 安全是他们最大的诉求",
+   "summaryZh": "Anthropic 调查了 Claude 和 Claude Code 用户，询问人工智能如何影响他们的生活，以及他们希望公司做什么。调查显示，用户最希望公司关注 AI 安全，这反映出安全问题对用户很重要。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Anthropic asked Claude users about artificial intelligence and what they want from the company.",
+     "zh": "Anthropic 询问 Claude 用户有关人工智能的问题，以及他们希望公司做些什么。",
+     "tip": "主干是 Anthropic asked users；听：连读 about artificial。",
+     "focus": [
+      {
+       "text": "asked Claude users",
+       "meaning": "询问 Claude 用户",
+       "note": "ask 后接被询问的人"
+      },
+      {
+       "text": "want from the company",
+       "meaning": "希望公司提供或采取的",
+       "note": "want from 表示对某方的期待"
+      }
+     ]
+    },
+    {
+     "en": "The survey included 490,074 people who use Claude and Claude Code.",
+     "zh": "这项调查涵盖了 490,074 名 Claude 和 Claude Code 用户。",
+     "tip": "主干是 The survey included people；听：数字后留意 who 的弱读。",
+     "focus": [
+      {
+       "text": "included 490,074 people",
+       "meaning": "涵盖了 490,074 人",
+       "note": "include 表示包含在内"
+      },
+      {
+       "text": "use Claude and Claude Code",
+       "meaning": "使用 Claude 和 Claude Code",
+       "note": "who 引导修饰 people 的从句"
+      }
+     ]
+    },
+    {
+     "en": "Anthropic wanted to learn how AI has affected users’ lives.",
+     "zh": "Anthropic 想了解人工智能如何影响用户的生活。",
+     "tip": "主干是 Anthropic wanted to learn；听：how AI has 连读。",
+     "focus": [
+      {
+       "text": "wanted to learn",
+       "meaning": "想要了解",
+       "note": "常用于表达调查目的"
+      },
+      {
+       "text": "affected users’ lives",
+       "meaning": "影响了用户的生活",
+       "note": "affect 作动词，表示影响"
+      }
+     ]
+    },
+    {
+     "en": "The company also asked what users want it to do.",
+     "zh": "公司还询问用户希望它采取什么行动。",
+     "tip": "主干是 The company asked；听：what 后注意宾语从句语序。",
+     "focus": [
+      {
+       "text": "also asked",
+       "meaning": "还询问了",
+       "note": "also 表示补充信息"
+      },
+      {
+       "text": "what users want it to do",
+       "meaning": "用户希望它做什么",
+       "note": "what 引导嵌入式疑问句"
+      }
+     ]
+    },
+    {
+     "en": "Their biggest request, according to the headline, is AI safety.",
+     "zh": "根据标题，他们最大的诉求是 AI 安全。",
+     "tip": "主干是 Their request is safety；听：重音落在 biggest 和 safety。",
+     "focus": [
+      {
+       "text": "biggest request",
+       "meaning": "最大的诉求",
+       "note": "biggest 是最高级"
+      },
+      {
+       "text": "AI safety",
+       "meaning": "人工智能安全",
+       "note": "简洁表达 AI 系统的安全议题"
+      }
+     ]
+    },
+    {
+     "en": "That finding connects users’ daily experiences with their expectations for the company.",
+     "zh": "这一发现把用户的日常体验与他们对公司的期待联系起来。",
+     "tip": "主干是 That finding connects experiences with expectations；听：connects 后有轻微停顿。",
+     "focus": [
+      {
+       "text": "daily experiences",
+       "meaning": "日常体验",
+       "note": "daily 作形容词修饰 experiences"
+      },
+      {
+       "text": "expectations for the company",
+       "meaning": "对公司的期待",
+       "note": "expectations for 表示对某方的期待"
+      }
+     ]
+    },
+    {
+     "en": "AI safety matters because the survey asked about AI’s effects on people’s lives.",
+     "zh": "AI 安全很重要，因为这项调查询问了人工智能对人们生活的影响。",
+     "tip": "主干是 AI safety matters；听：because 后是原因，effects 重读。",
+     "focus": [
+      {
+       "text": "AI safety matters",
+       "meaning": "AI 安全很重要",
+       "note": "matter 作动词，表示重要"
+      },
+      {
+       "text": "effects on people’s lives",
+       "meaning": "对人们生活的影响",
+       "note": "effect on 表示对……的影响"
+      }
+     ]
+    },
+    {
+     "en": "The survey gives Anthropic a picture of what these users value and expect.",
+     "zh": "这项调查让 Anthropic 了解这些用户重视什么、期待什么。",
+     "tip": "主干是 The survey gives Anthropic a picture；听：what 从句中 value 和 expect 并列。",
+     "focus": [
+      {
+       "text": "a picture of",
+       "meaning": "对……的概况",
+       "note": "比喻性表达，表示了解情况"
+      },
+      {
+       "text": "value and expect",
+       "meaning": "重视并期待",
+       "note": "两个动词并列，共用 what"
+      }
+     ]
+    },
+    {
+     "en": "The next question is how the company will respond to those expectations.",
+     "zh": "接下来要关注的是，公司将如何回应这些期待。",
+     "tip": "主干是 The next question is how；听：how 引导表语从句。",
+     "focus": [
+      {
+       "text": "The next question",
+       "meaning": "接下来的问题",
+       "note": "常用于引出后续关注点"
+      },
+      {
+       "text": "respond to those expectations",
+       "meaning": "回应这些期待",
+       "note": "respond to 表示回应"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Anthropic ask users about?",
+     "options": [
+      "How AI affected their lives and what they want from the company",
+      "Which new phone they planned to buy",
+      "How many employees the company should hire",
+      "Where they first heard about Claude"
+     ],
+     "answer": 0,
+     "explainZh": "调查询问了人工智能如何影响用户的生活，以及他们希望公司做些什么。"
+    },
+    {
+     "q": "According to the headline, what is Claude users’ biggest request?",
+     "options": [
+      "Lower subscription prices",
+      "More language choices",
+      "AI safety",
+      "Faster computers"
+     ],
+     "answer": 2,
+     "explainZh": "标题指出，Claude 用户最大的诉求是 AI 安全。"
+    }
+   ]
+  },
+  {
+   "id": "vlvibc",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "publishedAt": "2026-12-12T17:24:57.000Z",
+   "title": "OpenAI’s Environmental Metrics Miss Data Centers’ Local Impact",
+   "titleZh": "OpenAI的环境指标忽视了数据中心对当地的影响",
+   "summaryZh": "OpenAI发布了有关ChatGPT查询能耗的新数据，但报道认为，这些数字没有呈现数据中心对当地社区的实际影响。如何衡量人工智能基础设施的环境代价，仍值得关注。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI has released new figures on the energy use of ChatGPT queries.",
+     "zh": "OpenAI公布了ChatGPT查询能耗的新数据。",
+     "tip": "主干：OpenAI released figures；听：注意 figures 后面的停顿。",
+     "focus": [
+      {
+       "text": "released new figures",
+       "meaning": "公布了新数据",
+       "note": "新闻报道中常用的表达。"
+      },
+      {
+       "text": "energy use",
+       "meaning": "能源使用量",
+       "note": "可用于描述设备或服务的能耗。"
+      }
+     ]
+    },
+    {
+     "en": "The company says one query uses a median 0.33 watt-hours of energy.",
+     "zh": "该公司称，一次查询的能耗中位数为0.33瓦时。",
+     "tip": "主干：The company says...；听：注意 says 后接完整内容。",
+     "focus": [
+      {
+       "text": "a median 0.33 watt-hours",
+       "meaning": "中位数为0.33瓦时",
+       "note": "median 表示一组数值的中间水平。"
+      }
+     ]
+    },
+    {
+     "en": "That amount is roughly equal to 15 seconds of television watching.",
+     "zh": "这大约相当于看15秒电视所消耗的能量。",
+     "tip": "主干：That amount is equal to...；听：注意 roughly 表示约略。",
+     "focus": [
+      {
+       "text": "roughly equal to",
+       "meaning": "大约相当于",
+       "note": "用于近似比较。"
+      },
+      {
+       "text": "television watching",
+       "meaning": "看电视",
+       "note": "watching 在此作名词性表达。"
+      }
+     ]
+    },
+    {
+     "en": "The figures appeared in a technical report and a blog post published this week.",
+     "zh": "这些数据出现在本周发布的一份技术报告和一篇博客文章中。",
+     "tip": "主干：The figures appeared...；听：published this week 修饰报告和文章。",
+     "focus": [
+      {
+       "text": "technical report",
+       "meaning": "技术报告",
+       "note": "指包含技术信息的正式报告。"
+      },
+      {
+       "text": "published this week",
+       "meaning": "本周发布的",
+       "note": "过去分词短语，补充说明前面的内容。"
+      }
+     ]
+    },
+    {
+     "en": "But the report’s framing has drawn attention to what its measurements leave out.",
+     "zh": "但报告的呈现方式引起了人们对其测量遗漏内容的关注。",
+     "tip": "主干：the framing has drawn attention；听：注意 leave out 连读。",
+     "focus": [
+      {
+       "text": "drawn attention to",
+       "meaning": "引起对……的关注",
+       "note": "常用于描述某事受到关注。"
+      },
+      {
+       "text": "leave out",
+       "meaning": "遗漏；没有包括",
+       "note": "可指未纳入某项信息。"
+      }
+     ]
+    },
+    {
+     "en": "OpenAI uses comparisons such as sesame seeds and seconds of television watched.",
+     "zh": "OpenAI使用了芝麻和看电视秒数等比较方式。",
+     "tip": "主干：OpenAI uses comparisons；听：such as 后面是举例。",
+     "focus": [
+      {
+       "text": "uses comparisons",
+       "meaning": "使用比较方式",
+       "note": "用于说明数据如何被呈现。"
+      },
+      {
+       "text": "such as sesame seeds",
+       "meaning": "例如芝麻",
+       "note": "such as 用来引出例子。"
+      }
+     ]
+    },
+    {
+     "en": "The story says these measures do not show the toll data centers take in communities.",
+     "zh": "报道指出，这些指标没有呈现数据中心给社区带来的代价。",
+     "tip": "主干：these measures do not show...；听：注意 take in communities 的重音。",
+     "focus": [
+      {
+       "text": "do not show the toll",
+       "meaning": "没有呈现其代价",
+       "note": "toll 可指某事造成的损害或负担。"
+      },
+      {
+       "text": "in communities",
+       "meaning": "在社区中",
+       "note": "指出影响发生的地方。"
+      }
+     ]
+    },
+    {
+     "en": "Data centers are part of the wider infrastructure behind services like ChatGPT.",
+     "zh": "数据中心是ChatGPT等服务背后更广泛基础设施的一部分。",
+     "tip": "主干：Data centers are part...；听：behind 后面说明其支持的服务。",
+     "focus": [
+      {
+       "text": "wider infrastructure",
+       "meaning": "更广泛的基础设施",
+       "note": "指支撑服务运行的一整套设施。"
+      },
+      {
+       "text": "services like ChatGPT",
+       "meaning": "ChatGPT这类服务",
+       "note": "like 在此表示“例如”。"
+      }
+     ]
+    },
+    {
+     "en": "The figures matter, but they may not capture the full environmental picture.",
+     "zh": "这些数据很重要，但可能无法呈现完整的环境影响全貌。",
+     "tip": "主干：The figures matter, but...；听：but 后通常强调转折重点。",
+     "focus": [
+      {
+       "text": "may not capture",
+       "meaning": "可能无法呈现",
+       "note": "capture 可表示充分记录或反映。"
+      },
+      {
+       "text": "the full environmental picture",
+       "meaning": "完整的环境全貌",
+       "note": "picture 在此指整体情况。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for whether future reporting includes the effects on local communities.",
+     "zh": "接下来可以关注，未来的报告是否会纳入对当地社区的影响。",
+     "tip": "主干：Watch for whether...；听：whether 后引出需要关注的问题。",
+     "focus": [
+      {
+       "text": "Watch for whether",
+       "meaning": "留意是否",
+       "note": "用于提示读者关注后续发展。"
+      },
+      {
+       "text": "local communities",
+       "meaning": "当地社区",
+       "note": "指数据中心所在地区的居民群体。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to OpenAI, how much energy does one ChatGPT query use at the median?",
+     "options": [
+      "0.33 watt-hours",
+      "15 watt-hours",
+      "One second of television energy",
+      "The report gives no energy figure"
+     ],
+     "answer": 0,
+     "explainZh": "报道摘要称，OpenAI给出的单次查询能耗中位数为0.33瓦时。"
+    },
+    {
+     "q": "What does the story say OpenAI’s measurements do not show?",
+     "options": [
+      "The number of ChatGPT users",
+      "The toll data centers take in communities",
+      "The length of the technical report",
+      "How long people watch television"
+     ],
+     "answer": 1,
+     "explainZh": "报道认为，这些指标没有呈现数据中心对社区造成的实际代价。"
+    }
+   ]
+  },
+  {
+   "id": "1t6906d",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "publishedAt": "2026-12-13T21:51:05.000Z",
+   "title": "Apple Could Unveil Many Products for the iPhone’s 20th Anniversary",
+   "titleZh": "苹果或将在 iPhone 诞生 20 周年推出众多产品",
+   "summaryZh": "苹果可能会在 iPhone 诞生 20 周年之际推出大量新产品，其中包括智能眼镜。此事值得关注，因为苹果或将借这一重要纪念节点展示新产品阵容。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Apple could launch a wide range of new products in 2027.",
+     "zh": "苹果可能会在 2027 年推出种类繁多的新产品。",
+     "tip": "主干是 Apple could launch products；听：注意 could 的弱读。",
+     "focus": [
+      {
+       "text": "a wide range of",
+       "meaning": "种类繁多的",
+       "note": "常用于描述多样的产品或选择。"
+      }
+     ]
+    },
+    {
+     "en": "The company is preparing for the iPhone’s 20th anniversary.",
+     "zh": "这家公司正在为 iPhone 诞生 20 周年做准备。",
+     "tip": "主干是 The company is preparing；听：注意 is preparing 的连读。",
+     "focus": [
+      {
+       "text": "preparing for",
+       "meaning": "为……做准备",
+       "note": "后接名词或活动。"
+      },
+      {
+       "text": "20th anniversary",
+       "meaning": "20 周年纪念",
+       "note": "序数词表示纪念的周年数。"
+      }
+     ]
+    },
+    {
+     "en": "The anniversary is expected to bring a barrage of new products.",
+     "zh": "预计这次周年纪念将带来大量新产品。",
+     "tip": "主干是 The anniversary is expected to bring products；听：重读 barrage 和 products。",
+     "focus": [
+      {
+       "text": "is expected to bring",
+       "meaning": "预计将带来",
+       "note": "常用于表达预测。"
+      },
+      {
+       "text": "a barrage of new products",
+       "meaning": "大量新产品",
+       "note": "barrage 强调数量多、接连推出。"
+      }
+     ]
+    },
+    {
+     "en": "Smart glasses could be among the products Apple introduces.",
+     "zh": "智能眼镜可能会是苹果推出的产品之一。",
+     "tip": "主干是 Smart glasses could be；听：注意 among the 的弱读。",
+     "focus": [
+      {
+       "text": "smart glasses",
+       "meaning": "智能眼镜",
+       "note": "指具备智能功能的眼镜。"
+      },
+      {
+       "text": "among the products",
+       "meaning": "在这些产品之中",
+       "note": "表示属于某个更大的类别。"
+      }
+     ]
+    },
+    {
+     "en": "The headline also points to many iPhones arriving in 2027.",
+     "zh": "标题还指出，2027 年可能会有许多 iPhone 推出。",
+     "tip": "主干是 The headline points；听：注意 also 的轻读和 iPhones 的重音。",
+     "focus": [
+      {
+       "text": "points to",
+       "meaning": "指出；暗示",
+       "note": "常用来引出线索或可能性。"
+      },
+      {
+       "text": "many iPhones",
+       "meaning": "许多 iPhone",
+       "note": "many 后接可数名词复数。"
+      }
+     ]
+    },
+    {
+     "en": "Apple’s plans are linked to a major milestone for its best-known product.",
+     "zh": "苹果的计划与其最知名产品的一个重要里程碑有关。",
+     "tip": "主干是 Apple’s plans are linked；听：注意 linked to 的连读。",
+     "focus": [
+      {
+       "text": "are linked to",
+       "meaning": "与……有关",
+       "note": "用于说明事物之间的联系。"
+      },
+      {
+       "text": "a major milestone",
+       "meaning": "一个重要里程碑",
+       "note": "milestone 指重要的发展节点。"
+      }
+     ]
+    },
+    {
+     "en": "The iPhone has become a central part of Apple’s product lineup.",
+     "zh": "iPhone 已成为苹果产品阵容中的核心部分。",
+     "tip": "主干是 The iPhone has become a part；听：注意 has 的弱读。",
+     "focus": [
+      {
+       "text": "a central part of",
+       "meaning": "……的核心部分",
+       "note": "central 强调重要或居于中心。"
+      },
+      {
+       "text": "product lineup",
+       "meaning": "产品阵容",
+       "note": "指一家公司提供的产品集合。"
+      }
+     ]
+    },
+    {
+     "en": "A 20-year anniversary can give a company a reason to refresh its offerings.",
+     "zh": "20 周年纪念可以成为公司更新产品的契机。",
+     "tip": "主干是 An anniversary can give a company a reason；听：重读 reason 和 refresh。",
+     "focus": [
+      {
+       "text": "give a company a reason",
+       "meaning": "给公司一个理由",
+       "note": "give 后可接对象和 reason。"
+      },
+      {
+       "text": "refresh its offerings",
+       "meaning": "更新其产品",
+       "note": "offerings 指公司提供的产品或服务。"
+      }
+     ]
+    },
+    {
+     "en": "The key question is which products Apple will actually announce.",
+     "zh": "关键问题是苹果最终会宣布哪些产品。",
+     "tip": "主干是 The key question is which products；听：注意 which 的重音。",
+     "focus": [
+      {
+       "text": "The key question",
+       "meaning": "关键问题",
+       "note": "常用于引出接下来要关注的事。"
+      },
+      {
+       "text": "actually announce",
+       "meaning": "最终实际宣布",
+       "note": "actually 强调事实而非猜测。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further details about the glasses and the iPhone lineup.",
+     "zh": "请关注有关智能眼镜和 iPhone 产品阵容的更多细节。",
+     "tip": "主干是 Watch for further details；听：注意 watch for 的连读。",
+     "focus": [
+      {
+       "text": "Watch for",
+       "meaning": "留意；关注",
+       "note": "常用于提示听众关注后续信息。"
+      },
+      {
+       "text": "further details",
+       "meaning": "更多细节",
+       "note": "further 表示进一步的或更多的。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Apple expected to mark with a range of new products?",
+     "options": [
+      "The iPhone’s 20th anniversary",
+      "The launch of a new company",
+      "The opening of a new store",
+      "A software update"
+     ],
+     "answer": 0,
+     "explainZh": "摘要说明，苹果将迎来 iPhone 诞生 20 周年，并计划推出大量新产品。"
+    },
+    {
+     "q": "Which product does the headline say Apple could launch?",
+     "options": [
+      "Smart glasses",
+      "A new television network",
+      "Electric bicycles",
+      "A gaming console"
+     ],
+     "answer": 0,
+     "explainZh": "标题提到苹果可能推出智能眼镜，也提到许多 iPhone。"
+    }
+   ]
+  },
+  {
+   "id": "e16dq5",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+   "publishedAt": "2026-12-13T22:01:49.000Z",
+   "title": "Trump Administration Sets an America First Tone for G20 Summit",
+   "titleZh": "特朗普政府为二十国集团峰会定下“美国优先”基调",
+   "summaryZh": "特朗普政府在本周二十国集团峰会前，展现出强硬的“美国优先”立场；峰会将在总统自己的高尔夫球场举行。这一立场凸显了全球主义议题的重要性，值得关注峰会期间各方如何回应。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The Trump administration has set an assertive America First tone ahead of this week’s G20 summit.",
+     "zh": "特朗普政府在本周二十国集团峰会前，定下了强硬的“美国优先”基调。",
+     "tip": "主干是“政府定下基调”；听：注意 ahead of 的连读。",
+     "focus": [
+      {
+       "text": "ahead of this week’s",
+       "meaning": "在本周……之前",
+       "note": "用于说明事件发生的时间关系。"
+      }
+     ]
+    },
+    {
+     "en": "The summit is being held at the president’s own golf course.",
+     "zh": "峰会将在总统自己的高尔夫球场举行。",
+     "tip": "主干是“峰会正在举行”；听：弱读 is being。",
+     "focus": [
+      {
+       "text": "is being held",
+       "meaning": "正在举行",
+       "note": "被动语态，常用于活动或会议。"
+      },
+      {
+       "text": "the president’s own golf course",
+       "meaning": "总统自己的高尔夫球场",
+       "note": "own 用来强调归属。"
+      }
+     ]
+    },
+    {
+     "en": "The administration’s message is clear: America’s interests come first.",
+     "zh": "政府传递的信息很明确：美国的利益优先。",
+     "tip": "主干是“信息很明确”；听：冒号后重读 America’s interests。",
+     "focus": [
+      {
+       "text": "message is clear",
+       "meaning": "信息很明确",
+       "note": "用于引出清晰的立场。"
+      },
+      {
+       "text": "come first",
+       "meaning": "优先考虑",
+       "note": "常用于表达优先顺序。"
+      }
+     ]
+    },
+    {
+     "en": "The summit brings together leaders from the world’s major economies.",
+     "zh": "这场峰会汇集了世界主要经济体的领导人。",
+     "tip": "主干是“峰会汇集领导人”；听：注意 brings together 的连读。",
+     "focus": [
+      {
+       "text": "brings together",
+       "meaning": "汇集；使相聚",
+       "note": "常描述会议聚集不同人士。"
+      },
+      {
+       "text": "major economies",
+       "meaning": "主要经济体",
+       "note": "用于描述经济规模较大的国家或地区。"
+      }
+     ]
+    },
+    {
+     "en": "Its focus on national interests contrasts with the idea of globalism.",
+     "zh": "峰会对国家利益的关注，与全球主义理念形成对比。",
+     "tip": "主干是“关注形成对比”；听：重读 contrasts 和 globalism。",
+     "focus": [
+      {
+       "text": "focus on national interests",
+       "meaning": "关注国家利益",
+       "note": "focus on 后接关注的主题。"
+      },
+      {
+       "text": "contrasts with the idea",
+       "meaning": "与这一理念形成对比",
+       "note": "contrast with 用来比较差异。"
+      }
+     ]
+    },
+    {
+     "en": "The headline describes globalism as an era that is over.",
+     "zh": "这条新闻标题将全球主义描述为一个已经结束的时代。",
+     "tip": "主干是“标题描述全球主义”；听：留意 describes 后面的宾语补足语。",
+     "focus": [
+      {
+       "text": "describes globalism as",
+       "meaning": "将全球主义描述为",
+       "note": "describe A as B 表示把A描述成B。"
+      },
+      {
+       "text": "an era that is over",
+       "meaning": "一个已经结束的时代",
+       "note": "that 引导修饰 era 的从句。"
+      }
+     ]
+    },
+    {
+     "en": "The summit’s setting makes the administration’s message especially visible.",
+     "zh": "峰会的举办地点让政府传递的信息格外显眼。",
+     "tip": "主干是“地点让信息显眼”；听：注意 makes 后接形容词。",
+     "focus": [
+      {
+       "text": "the summit’s setting",
+       "meaning": "峰会的举办地点",
+       "note": "setting 可指活动发生的场所。"
+      },
+      {
+       "text": "especially visible",
+       "meaning": "格外显眼",
+       "note": "用于强调某事容易被注意到。"
+      }
+     ]
+    },
+    {
+     "en": "The gathering matters because major economies must address shared challenges.",
+     "zh": "这场聚会很重要，因为主要经济体必须应对共同挑战。",
+     "tip": "主干是“聚会很重要”；听：because 后说明原因。",
+     "focus": [
+      {
+       "text": "major economies must address",
+       "meaning": "主要经济体必须应对",
+       "note": "address a challenge 指处理挑战。"
+      },
+      {
+       "text": "shared challenges",
+       "meaning": "共同挑战",
+       "note": "shared 表示多个方面共同面对。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for how leaders respond to the America First tone during the summit.",
+     "zh": "请关注各国领导人在峰会期间将如何回应“美国优先”的基调。",
+     "tip": "主干是“关注领导人如何回应”；听：how 引导宾语从句。",
+     "focus": [
+      {
+       "text": "how leaders respond to",
+       "meaning": "领导人如何回应",
+       "note": "respond to 后接回应对象。"
+      },
+      {
+       "text": "during the summit",
+       "meaning": "在峰会期间",
+       "note": "用于说明事件发生的时间。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where is this week’s G20 summit being held?",
+     "options": [
+      "At the president’s own golf course",
+      "At a national parliament",
+      "At an international airport",
+      "At a university campus"
+     ],
+     "answer": 0,
+     "explainZh": "摘要指出，峰会将在总统自己的高尔夫球场举行。"
+    },
+    {
+     "q": "What tone has the Trump administration set ahead of the summit?",
+     "options": [
+      "An assertive America First tone",
+      "A focus on tourism",
+      "A call to cancel the summit",
+      "A neutral tone on trade"
+     ],
+     "answer": 0,
+     "explainZh": "摘要说明，特朗普政府在峰会前展现出强硬的“美国优先”基调。"
+    }
+   ]
+  },
+  {
+   "id": "13daud7",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+   "publishedAt": "2026-12-14T08:05:06.000Z",
+   "title": "UK Accuses Russia of Major Cyber-Attack on Energy Sector",
+   "titleZh": "英国指控俄罗斯对能源行业发动重大网络攻击",
+   "summaryZh": "英国称俄罗斯对英国能源系统发动了重大网络攻击，并将制裁与俄罗斯情报部门有关联的黑客组织。英国承诺作出强硬回应；此事受到关注，因为这是英国已知的首起此类国家支持的攻击。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The UK says Russia launched a major cyber-attack on British energy systems.",
+     "zh": "英国称，俄罗斯对英国能源系统发动了重大网络攻击。",
+     "tip": "主干是 The UK says；听：注意 says 后直接接宾语从句。",
+     "focus": [
+      {
+       "text": "launched a major cyber-attack",
+       "meaning": "发动重大网络攻击",
+       "note": "常用于报道网络或军事行动。"
+      }
+     ]
+    },
+    {
+     "en": "The accusation concerns a hacking group linked to Russian intelligence.",
+     "zh": "这项指控涉及一个与俄罗斯情报部门有关联的黑客组织。",
+     "tip": "主干是 The accusation concerns a group；听：linked to 连读较快。",
+     "focus": [
+      {
+       "text": "linked to Russian intelligence",
+       "meaning": "与俄罗斯情报部门有关联",
+       "note": "过去分词短语，用来补充说明组织背景。"
+      }
+     ]
+    },
+    {
+     "en": "The UK calls it the first known attack of its kind against Britain.",
+     "zh": "英国称，这是针对英国的首起已知此类攻击。",
+     "tip": "主干是 The UK calls it...；听：重读 first known。",
+     "focus": [
+      {
+       "text": "the first known attack",
+       "meaning": "首起已知的攻击",
+       "note": "用于强调目前已知记录中的首次事件。"
+      },
+      {
+       "text": "of its kind",
+       "meaning": "此类的",
+       "note": "常放在名词后，表示某一类别。"
+      }
+     ]
+    },
+    {
+     "en": "The group is linked to the FSB, Russia’s security service.",
+     "zh": "该组织与俄罗斯安全机构联邦安全局（FSB）有关联。",
+     "tip": "主干是 The group is linked；听：留意 FSB 后的解释。",
+     "focus": [
+      {
+       "text": "linked to the FSB",
+       "meaning": "与联邦安全局有关联",
+       "note": "linked to 表示存在联系，不等于说明具体指挥关系。"
+      }
+     ]
+    },
+    {
+     "en": "The attempted targeting of Britain’s energy sector took place in June.",
+     "zh": "这次试图针对英国能源行业的行动发生在六月。",
+     "tip": "主干是 The targeting took place；听：句末 in June 是时间信息。",
+     "focus": [
+      {
+       "text": "energy sector",
+       "meaning": "能源行业",
+       "note": "常用于概括能源生产与供应领域。"
+      }
+     ]
+    },
+    {
+     "en": "The UK says it will impose sanctions on FSB Centre 16.",
+     "zh": "英国称将对 FSB Centre 16 实施制裁。",
+     "tip": "主干是 The UK says it will impose；听：注意 will 的弱读。",
+     "focus": [
+      {
+       "text": "impose sanctions on",
+       "meaning": "对……实施制裁",
+       "note": "正式新闻中常用的政策表达。"
+      }
+     ]
+    },
+    {
+     "en": "The prime minister has promised a robust response to the attack.",
+     "zh": "首相承诺将对这次攻击作出强硬回应。",
+     "tip": "主干是 The prime minister has promised；听：重读 robust response。",
+     "focus": [
+      {
+       "text": "a robust response",
+       "meaning": "强硬回应",
+       "note": "表示有力、坚定的回应。"
+      }
+     ]
+    },
+    {
+     "en": "State-sponsored cyber-attacks involve hackers supported by a government.",
+     "zh": "国家支持的网络攻击涉及得到政府支持的黑客。",
+     "tip": "主干是 cyber-attacks involve hackers；听：supported by 是后置修饰。",
+     "focus": [
+      {
+       "text": "State-sponsored cyber-attacks",
+       "meaning": "国家支持的网络攻击",
+       "note": "state-sponsored 表示由国家支持或资助。"
+      }
+     ]
+    },
+    {
+     "en": "The case matters because energy systems are essential to daily life.",
+     "zh": "这起事件之所以重要，是因为能源系统对日常生活至关重要。",
+     "tip": "主干是 The case matters；听：because 引出原因，句尾重读 daily life。",
+     "focus": [
+      {
+       "text": "essential to daily life",
+       "meaning": "对日常生活至关重要",
+       "note": "essential to 后接重要对象。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further UK action against the group and any response from Russia.",
+     "zh": "接下来关注英国是否对该组织采取进一步行动，以及俄罗斯是否作出回应。",
+     "tip": "主干是 Watch for...；听：and 连接两个后续关注点。",
+     "focus": [
+      {
+       "text": "further UK action",
+       "meaning": "英国进一步行动",
+       "note": "further 表示在现有行动之外继续推进。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the UK say Russia had attacked?",
+     "options": [
+      "British energy systems",
+      "The UK’s transport network",
+      "Russian intelligence offices",
+      "A group of government websites"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，英国指控俄罗斯对英国能源系统发动网络攻击。"
+    },
+    {
+     "q": "What action did the UK say it would take against FSB Centre 16?",
+     "options": [
+      "Offer it support",
+      "Impose sanctions on it",
+      "Invite it to talks",
+      "Publish its report"
+     ],
+     "answer": 1,
+     "explainZh": "英国称将对 FSB Centre 16 实施制裁。"
+    }
+   ]
+  },
+  {
+   "id": "37vqbw",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-14T10:00:36.000Z",
+   "title": "Nigeria Ranked Second-Deadliest Conflict Nation After Ukraine",
+   "titleZh": "尼日利亚被列为全球冲突致死人数第二高的国家，仅次于乌克兰",
+   "summaryZh": "一则报道指出，尼日利亚在冲突致死情况方面位居全球第二，仅次于乌克兰。持续的暴力也引发了人们对2027年1月总统选举的担忧。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nigeria has been ranked the world's second-deadliest conflict nation, after Ukraine.",
+     "zh": "尼日利亚被列为全球冲突致死情况第二严重的国家，仅次于乌克兰。",
+     "tip": "主干：Nigeria has been ranked...；听：注意 second-deadliest 的重音。",
+     "focus": [
+      {
+       "text": "has been ranked",
+       "meaning": "已被列为",
+       "note": "常用于报道排名或评估结果。"
+      },
+      {
+       "text": "after Ukraine",
+       "meaning": "排在乌克兰之后",
+       "note": "after 在这里表示排名次序。"
+      }
+     ]
+    },
+    {
+     "en": "The ranking places the country among the places most affected by deadly conflict.",
+     "zh": "这一排名将该国列入受致命冲突影响最严重的地区之列。",
+     "tip": "主干：The ranking places the country...；听：places the 连读。",
+     "focus": [
+      {
+       "text": "places the country",
+       "meaning": "将该国置于",
+       "note": "place A among B 表示把A归入B。"
+      },
+      {
+       "text": "deadly conflict",
+       "meaning": "致命冲突",
+       "note": "deadly 常用来描述造成死亡的事件。"
+      }
+     ]
+    },
+    {
+     "en": "The reported violence has also raised concerns ahead of Nigeria's presidential election.",
+     "zh": "据报道，暴力事件也引发了人们对尼日利亚总统选举的担忧。",
+     "tip": "主干：The reported violence has raised concerns；听：has 读得较轻。",
+     "focus": [
+      {
+       "text": "raised concerns",
+       "meaning": "引发担忧",
+       "note": "新闻报道中常见的搭配。"
+      },
+      {
+       "text": "ahead of Nigeria's presidential election",
+       "meaning": "在尼日利亚总统选举前",
+       "note": "ahead of 表示某事发生之前。"
+      }
+     ]
+    },
+    {
+     "en": "That election is scheduled for January 2027, according to the summary.",
+     "zh": "根据摘要，选举定于2027年1月举行。",
+     "tip": "主干：That election is scheduled...；听：注意 January 的重音。",
+     "focus": [
+      {
+       "text": "is scheduled for",
+       "meaning": "定于",
+       "note": "用于说明活动安排的时间。"
+      }
+     ]
+    },
+    {
+     "en": "The summary links the violence to concerns surrounding the election period.",
+     "zh": "摘要将暴力事件与选举期间的相关担忧联系起来。",
+     "tip": "主干：The summary links A to B；听：links the 中的 s 与 th 连读。",
+     "focus": [
+      {
+       "text": "links the violence to",
+       "meaning": "将暴力与……联系起来",
+       "note": "link A to B 表示建立关联。"
+      },
+      {
+       "text": "election period",
+       "meaning": "选举期间",
+       "note": "指选举相关的一段时间。"
+      }
+     ]
+    },
+    {
+     "en": "Political elections can be sensitive moments when public safety draws attention.",
+     "zh": "政治选举可能是敏感时期，公共安全问题会受到关注。",
+     "tip": "主干：Political elections can be sensitive moments；听：when 引出补充说明。",
+     "focus": [
+      {
+       "text": "sensitive moments",
+       "meaning": "敏感时期",
+       "note": "可用于描述容易引发关注的阶段。"
+      },
+      {
+       "text": "public safety",
+       "meaning": "公共安全",
+       "note": "常见公共事务表达。"
+      }
+     ]
+    },
+    {
+     "en": "The report's ranking highlights the seriousness of conflict-related deaths in Nigeria.",
+     "zh": "这份报道的排名凸显了尼日利亚冲突相关死亡问题的严重性。",
+     "tip": "主干：The ranking highlights the seriousness；听：重读 highlights 和 seriousness。",
+     "focus": [
+      {
+       "text": "highlights the seriousness",
+       "meaning": "凸显严重性",
+       "note": "highlight 表示强调某事的重要或突出之处。"
+      },
+      {
+       "text": "conflict-related deaths",
+       "meaning": "冲突相关死亡",
+       "note": "related 用来说明死亡与冲突有关。"
+      }
+     ]
+    },
+    {
+     "en": "The summary gives no further details about the causes or locations of the violence.",
+     "zh": "摘要没有进一步说明暴力事件的原因或发生地点。",
+     "tip": "主干：The summary gives no further details；听：about the 弱读并连读。",
+     "focus": [
+      {
+       "text": "no further details",
+       "meaning": "没有更多细节",
+       "note": "用于指出信息尚未提供。"
+      },
+      {
+       "text": "causes or locations",
+       "meaning": "原因或地点",
+       "note": "or 连接两种可能的信息。"
+      }
+     ]
+    },
+    {
+     "en": "Attention will now turn to how violence may affect concerns before the election.",
+     "zh": "接下来，人们将关注暴力事件可能如何影响选举前的担忧。",
+     "tip": "主干：Attention will turn to...；听：will 弱读，重读 affect 和 election。",
+     "focus": [
+      {
+       "text": "turn to how",
+       "meaning": "转而关注如何",
+       "note": "turn to 表示把注意力转向某事。"
+      },
+      {
+       "text": "before the election",
+       "meaning": "选举之前",
+       "note": "说明相关担忧的时间背景。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which country is ranked ahead of Nigeria in the report?",
+     "options": [
+      "Ukraine",
+      "Ghana",
+      "Kenya",
+      "South Africa"
+     ],
+     "answer": 0,
+     "explainZh": "报道将尼日利亚列为第二，仅次于乌克兰。"
+    },
+    {
+     "q": "What upcoming event has raised concerns because of the violence?",
+     "options": [
+      "A presidential election in January 2027",
+      "A national census",
+      "A parliamentary vote in 2026",
+      "A sports tournament"
+     ],
+     "answer": 0,
+     "explainZh": "摘要说，暴力引发了人们对2027年1月总统选举的担忧。"
+    }
+   ]
+  },
+  {
+   "id": "1c9jen5",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "publishedAt": "2026-12-14T09:57:54.000Z",
+   "title": "Somali Airlines Returns After 35 Years",
+   "titleZh": "索马里航空停飞35年后复航",
+   "summaryZh": "索马里航空在摩加迪沙举行复航仪式后，载着164名乘客飞往内罗毕。国家航空公司恢复运营，标志着该国航空服务迎来重要时刻。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Somali Airlines has returned to service, taking to the skies for the first time in 35 years.",
+     "zh": "索马里航空已恢复运营，这是该公司35年来首次飞上天空。",
+     "tip": "主干：航空公司已复航；听：注意 has returned 的重音。",
+     "focus": [
+      {
+       "text": "returned to service",
+       "meaning": "恢复运营",
+       "note": "常用于服务或交通恢复。"
+      },
+      {
+       "text": "taking to the skies",
+       "meaning": "飞上天空",
+       "note": "形象表达，指飞机开始飞行。"
+      }
+     ]
+    },
+    {
+     "en": "The country officially relaunched its national carrier after a ceremony at Mogadishu airport.",
+     "zh": "在摩加迪沙机场举行仪式后，该国正式重新启动了国家航空公司。",
+     "tip": "主干：该国重新启动航空公司；听：注意 officially 与 relaunched 的连接。",
+     "focus": [
+      {
+       "text": "officially relaunched",
+       "meaning": "正式重新启动",
+       "note": "可用于机构或服务恢复。"
+      },
+      {
+       "text": "national carrier",
+       "meaning": "国家航空公司",
+       "note": "指代表一国的航空公司。"
+      }
+     ]
+    },
+    {
+     "en": "The inaugural passenger flight left Aden Abdulle international airport in the capital.",
+     "zh": "首班客运航班从首都的阿丹·阿德国际机场起飞。",
+     "tip": "主干：首班客运航班离开机场；听：注意 flight left 的连读。",
+     "focus": [
+      {
+       "text": "inaugural passenger flight",
+       "meaning": "首班客运航班",
+       "note": "inaugural 表示首次举行或开通。"
+      },
+      {
+       "text": "in the capital",
+       "meaning": "在首都",
+       "note": "说明地点，常放在句尾。"
+      }
+     ]
+    },
+    {
+     "en": "The aircraft carried 164 passengers on a flight to Nairobi in neighbouring Kenya.",
+     "zh": "这架飞机载着164名乘客飞往邻国肯尼亚的内罗毕。",
+     "tip": "主干：飞机载客飞往内罗毕；听：注意 carried 的重音。",
+     "focus": [
+      {
+       "text": "carried 164 passengers",
+       "meaning": "载有164名乘客",
+       "note": "carry 可表示运送乘客。"
+      },
+      {
+       "text": "neighbouring Kenya",
+       "meaning": "邻国肯尼亚",
+       "note": "neighbouring 表示相邻的。"
+      }
+     ]
+    },
+    {
+     "en": "The ceremony and flight marked the airline’s return to service.",
+     "zh": "这场仪式和首航标志着航空公司恢复运营。",
+     "tip": "主干：仪式和航班标志复航；听：注意 marked 后的弱读 the。",
+     "focus": [
+      {
+       "text": "marked the airline’s return",
+       "meaning": "标志着航空公司回归",
+       "note": "mark 可表示标志某个重要时刻。"
+      },
+      {
+       "text": "return to service",
+       "meaning": "恢复运营",
+       "note": "表示重新开始提供服务。"
+      }
+     ]
+    },
+    {
+     "en": "Somalia’s civil war began 35 years ago, according to the headline.",
+     "zh": "据标题所述，索马里内战始于35年前。",
+     "tip": "主干：内战始于35年前；听：注意 began 的重读。",
+     "focus": [
+      {
+       "text": "civil war began",
+       "meaning": "内战开始",
+       "note": "简洁说明冲突开始的时间。"
+      },
+      {
+       "text": "35 years ago",
+       "meaning": "35年前",
+       "note": "表示距离现在的时间。"
+      }
+     ]
+    },
+    {
+     "en": "The airline’s long absence makes this return an important moment for the country.",
+     "zh": "这家航空公司长期停运，因此此次复航对该国而言是一个重要时刻。",
+     "tip": "主干：长期停运使复航变得重要；听：注意 makes 后面的宾语补足语。",
+     "focus": [
+      {
+       "text": "long absence",
+       "meaning": "长期停运",
+       "note": "absence 可表示不在或缺席。"
+      },
+      {
+       "text": "important moment",
+       "meaning": "重要时刻",
+       "note": "用于强调事件的意义。"
+      }
+     ]
+    },
+    {
+     "en": "The route to Nairobi connects Mogadishu with a neighbouring country.",
+     "zh": "飞往内罗毕的航线将摩加迪沙与一个邻国连接起来。",
+     "tip": "主干：航线连接两地；听：注意 connects 的尾音。",
+     "focus": [
+      {
+       "text": "route to Nairobi",
+       "meaning": "飞往内罗毕的航线",
+       "note": "route 表示路线或航线。"
+      },
+      {
+       "text": "connects Mogadishu with",
+       "meaning": "将摩加迪沙与……连接",
+       "note": "connect A with B 表示连接两地。"
+      }
+     ]
+    },
+    {
+     "en": "The report describes the inaugural flight, but gives no further details about future services.",
+     "zh": "报道介绍了首航，但没有提供未来航班服务的更多细节。",
+     "tip": "主干：报道介绍首航但未谈更多安排；听：注意 but 前后的对比。",
+     "focus": [
+      {
+       "text": "describes the inaugural flight",
+       "meaning": "介绍首航",
+       "note": "describe 表示描述或介绍。"
+      },
+      {
+       "text": "future services",
+       "meaning": "未来的服务",
+       "note": "services 在这里指航班服务。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many passengers were on the inaugural flight?",
+     "options": [
+      "164",
+      "35",
+      "The report does not say",
+      "Sunday"
+     ],
+     "answer": 0,
+     "explainZh": "报道说，这架飞往内罗毕的飞机载有164名乘客。"
+    },
+    {
+     "q": "Where did the inaugural passenger flight travel?",
+     "options": [
+      "Nairobi",
+      "Mogadishu",
+      "Aden Abdulle",
+      "The report does not say"
+     ],
+     "answer": 0,
+     "explainZh": "首班客运航班从摩加迪沙飞往邻国肯尼亚的内罗毕。"
+    }
+   ]
+  }
+ ]
+}
