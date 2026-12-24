@@ -1,0 +1,1132 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T02:57:06.501Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1wwjmk5",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "publishedAt": "2026-12-23T18:51:10.000Z",
+   "title": "Anthropic AI agents run the show",
+   "titleZh": "Anthropic AI代理主导运营",
+   "summaryZh": "两句中文：Anthropic作为首家上市AI公司，代理数量远超人类，员工和研究人员观察到这一现象。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Anthropic, the first publicly traded AI company, now runs mostly on tens of thousands of autonomous agents.",
+     "zh": "Anthropic作为首家上市AI公司，现在主要由数万个自主代理运行。",
+     "tip": "主干：Anthropic now runs on agents；听：注意 runs on 连读，on 可能弱读为 /ən/；代理 vs 人类的对比是重点。",
+     "focus": [
+      {
+       "text": "autonomous agents",
+       "meaning": "自主代理",
+       "note": "常用搭配：run autonomous agents，deploy agents"
+      }
+     ]
+    },
+    {
+     "en": "Employees and embedded researchers report that human staff struggle to keep pace with the fast-moving agent operations.",
+     "zh": "员工和嵌入式研究人员报告称，人类员工难以跟上代理运营的快速步伐。",
+     "tip": "主干：staff struggle to keep pace；听：keep pace 连读，pace 可能弱读；struggle 要注意元音拉长。",
+     "focus": [
+      {
+       "text": "keep pace with",
+       "meaning": "跟上……的步伐",
+       "note": "固定搭配：keep pace with sth./sb."
+      }
+     ]
+    },
+    {
+     "en": "Two new independent research reports confirm the scale of agent usage and the challenges of human oversight.",
+     "zh": "两份新的独立研究报告确认了代理使用的规模和人类监督的挑战。",
+     "tip": "主干：reports confirm the scale and challenges；听：confirm 重音在首词，reports 是重点名词。",
+     "focus": [
+      {
+       "text": "independent research",
+       "meaning": "独立研究",
+       "note": "常用搭配：independent research reports，conduct research"
+      }
+     ]
+    },
+    {
+     "en": "The company's rapid growth as a public AI firm has amplified the gap between machine agents and human operators.",
+     "zh": "该公司作为公共AI企业的快速增长放大了机器代理与人类操作员之间的差距。",
+     "tip": "主干：growth has amplified the gap；听：amplified 重音在前半部分，gap 是关键词，注意从 has amplified 到 the 的连读。",
+     "focus": [
+      {
+       "text": "amplified the gap",
+       "meaning": "放大了差距",
+       "note": "常用搭配：amplify the gap，bridge the gap"
+      }
+     ]
+    },
+    {
+     "en": "Industry analysts watch Anthropic as a bellwether for how public AI companies balance agent autonomy and human control.",
+     "zh": "行业分析师将 Anthropic 视为公共AI公司在代理自主权与人类控制间平衡的风向标。",
+     "tip": "主干：analysts watch Anthropic as a bellwether；听：bellwether 重音在首词，常用搭配 watch sth. as a bellwether。",
+     "focus": [
+      {
+       "text": "bellwether for",
+       "meaning": "……的风向标",
+       "note": "固定搭配：be a bellwether for sth.，indicator of change"
+      }
+     ]
+    },
+    {
+     "en": "Observers note that the agent-heavy model raises questions about accountability and decision-making transparency.",
+     "zh": "观察者指出，以代理为主的模式引发了关于问责制和决策透明度的疑问。",
+     "tip": "主干：raises questions about accountability and transparency；听：raises questions 连读，questions 可能弱读，about 后接名词短语。",
+     "focus": [
+      {
+       "text": "decision-making transparency",
+       "meaning": "决策透明度",
+       "note": "常用搭配：ensure transparency，lack of transparency"
+      }
+     ]
+    },
+    {
+     "en": "Anthropic faces pressure to develop safeguards that keep agent actions aligned with human values and safety standards.",
+     "zh": "Anthropic面临开发保障措施的压力，以确保代理行为与人类价值观和安全标准保持一致。",
+     "tip": "主干：faces pressure to develop safeguards；听：safeguards 重音在首音，aligned with 要注意 with 的弱读 /wɪð/。",
+     "focus": []
+    },
+    {
+     "en": "Viewers should watch for updates on how Anthropic manages the balance between agent independence and human oversight.",
+     "zh": "观众应关注 Anthropic 如何在代理独立性和人类监督间取得平衡的更新。",
+     "tip": "主干：should watch for updates on the balance；听：watch for 连读，for 可能弱读，balance 是核心词。",
+     "focus": [
+      {
+       "text": "human oversight",
+       "meaning": "人类监督",
+       "note": "常用搭配：exercise oversight，lack of oversight"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to the briefing, what is the primary operational model of Anthropic as a publicly traded AI company?",
+     "options": [
+      "A) Human employees manage all decisions",
+      "B) Tens of thousands of autonomous agents run the operations",
+      "C) Government regulators control the system",
+      "D) External research firms oversee daily tasks"
+     ],
+     "answer": 1,
+     "explainZh": "简报指出 Anthropic 主要由数万个自主代理运行，人类员工难以跟上步伐。"
+    },
+    {
+     "q": "Which phrase from the briefing means 'to keep up with the speed or rate of something'?",
+     "options": [
+      "A) keep pace with",
+      "B) catch up on",
+      "C) run ahead of",
+      "D) fall behind in"
+     ],
+     "answer": 0,
+     "explainZh": "keep pace with 意为跟上……的步伐，文中提到 human staff struggle to keep pace with the fast-moving agent operations。"
+    }
+   ]
+  },
+  {
+   "id": "188f8e5",
+   "category": "ai",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "publishedAt": "2026-12-23T18:30:32.000Z",
+   "title": "UK judge urges better AI prompts to cut wordiness",
+   "titleZh": "英国法官呼吁使用更好AI提示词",
+   "summaryZh": "两句中文：英国法官因AI回复啰嗦而建议使用更好提示词。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A UK judge warns that AI often produces too many words without good prompts.",
+     "zh": "英国法官警告，AI在没有好提示词时常产生过多文字。",
+     "tip": "主干警告；产生过多文字；听：注意 produce 后接宾语的连读。",
+     "focus": [
+      {
+       "text": "good prompts",
+       "meaning": "好的提示词",
+       "note": "指引 AI 产出所需内容"
+      }
+     ]
+    },
+    {
+     "en": "The judge suggests that clearer instructions help AI write more concisely.",
+     "zh": "法官建议，更清晰的指令有助于 AI 更简洁地写作。",
+     "tip": "建议；更清晰的指令；听：注意 suggest that 从句中主谓倒置的语感。",
+     "focus": [
+      {
+       "text": "clearer instructions",
+       "meaning": "更清晰的指令",
+       "note": "帮助 AI 理解任务边界"
+      }
+     ]
+    },
+    {
+     "en": "Poor prompts lead to verbose and unfocused AI responses.",
+     "zh": "糟糕的提示词导致 AI 写出啰嗦且无聚焦的回复。",
+     "tip": "lead to；啰嗦且无聚焦；听：注意 lead to 后接动词ing形式的连读。",
+     "focus": []
+    },
+    {
+     "en": "AI models tend to expand on topics at length when prompts lack direction.",
+     "zh": "当提示词缺乏方向时，AI模型倾向于对话题进行详细展开。",
+     "tip": "tend to；expand on；听：注意 expand on 是短语动词，重音在 on 上。",
+     "focus": [
+      {
+       "text": "expand on topics",
+       "meaning": "展开的话题",
+       "note": "指 AI 详细阐述某个主题"
+      }
+     ]
+    },
+    {
+     "en": "The ruling highlights a growing concern about AI efficiency in professional settings.",
+     "zh": "这一裁决凸显了职业环境中 AI 效率日益增长的担忧。",
+     "tip": "highlighting a growing concern；职业环境；听：注意 highlight 为重音词，concern 为轻音。",
+     "focus": [
+      {
+       "text": "professional settings",
+       "meaning": "职业环境",
+       "note": "工作场景中 AI 应用的常用表达"
+      }
+     ]
+    },
+    {
+     "en": "Experts say better prompt engineering can significantly improve output quality.",
+     "zh": "专家表示，更好的提示工程可以显著提高输出质量。",
+     "tip": "significantly improve；prompt engineering；听：注意 engineering 的重音在第一音节。",
+     "focus": [
+      {
+       "text": "prompt engineering",
+       "meaning": "提示工程",
+       "note": "优化提示词的技术方法"
+      }
+     ]
+    },
+    {
+     "en": "Users are encouraged to test different phrasing to achieve desired brevity.",
+     "zh": "用户被鼓励测试不同的措辞以实现所需的简洁性。",
+     "tip": "test different phrasing；achieve brevity；听：注意 phrasing 的/f/为齿龈擦音，连读时 tongue tip 抬起。",
+     "focus": [
+      {
+       "text": "desired brevity",
+       "meaning": "期望的简洁性",
+       "note": "用户希望输出的简短程度"
+      }
+     ]
+    },
+    {
+     "en": "The judge's advice aims to help users get more useful results from AI tools.",
+     "zh": "法官的建议旨在帮助用户从 AI 工具获得更有用的结果。",
+     "tip": "aim to；get more useful results；听：注意 aim to 中 to 的弱读，几乎化为零。",
+     "focus": [
+      {
+       "text": "more useful results",
+       "meaning": "更有用的结果",
+       "note": "用户追求的 AI 输出价值"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the UK judge suggest helps AI write more concisely?",
+     "options": [
+      "Shorter prompts.",
+      "Clearer instructions.",
+      "Fewer words in the prompt.",
+      "More technical terms."
+     ],
+     "answer": 1,
+     "explainZh": "法官建议更清晰的指令有助于 AI 更简洁地写作。"
+    }
+   ]
+  },
+  {
+   "id": "c2mr7y",
+   "category": "ai",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "publishedAt": "2026-12-23T17:22:03.000Z",
+   "title": "Chip crunch worsens as Trump warns of trade war",
+   "titleZh": "芯片危机加剧 特朗普警告大规模贸易战",
+   "summaryZh": "中国对稀土的打击可能全球芯片产量下降，特朗普警告将爆发大规模贸易战。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Analysts predict the global chip shortage will intensify throughout 2027.",
+     "zh": "分析人士预测全球芯片短缺将在2027年持续加剧。",
+     "tip": "预测将持续；加剧 means getting worse.",
+     "focus": [
+      {
+       "text": "global chip shortage",
+       "meaning": "全球芯片短缺",
+       "note": "常用搭配：shortage of..."
+      }
+     ]
+    },
+    {
+     "en": "China may restrict rare earth exports, which are essential for making semiconductors.",
+     "zh": "中国可能限制稀土出口，这些对制造半导体至关重要。",
+     "tip": "essential for doing；restrict means limit.",
+     "focus": [
+      {
+       "text": "rare earth exports",
+       "meaning": "稀土出口",
+       "note": "rare earths are key materials for chips."
+      }
+     ]
+    },
+    {
+     "en": "US President Donald Trump has warned that a large-scale trade war could begin soon.",
+     "zh": "美国总统唐纳德·特朗普警告说，大规模贸易战可能 soon 爆发。",
+     "tip": "large-scale trade war；warned that ... could begin.",
+     "focus": [
+      {
+       "text": "large-scale trade war",
+       "meaning": "大规模贸易战",
+       "note": "scale means size or extent."
+      }
+     ]
+    },
+    {
+     "en": "A trade war between the US and China would likely disrupt global supply chains.",
+     "zh": "美国与中国之间的贸易战可能会扰乱全球供应链。",
+     "tip": "disrupt supply chains；likely means probably.",
+     "focus": [
+      {
+       "text": "global supply chains",
+       "meaning": "全球供应链",
+       "note": "supply chain 是生产网络的常用词."
+      }
+     ]
+    },
+    {
+     "en": "Semiconductor makers rely on rare earths for magnets and polishing processes.",
+     "zh": "半导体制造商依赖稀土用于磁铁和抛光工艺。",
+     "tip": "rely on；magnets and polishing",
+     "focus": [
+      {
+       "text": "semiconductor makers",
+       "meaning": "半导体制造商",
+       "note": "maker 生产者的意思."
+      }
+     ]
+    },
+    {
+     "en": "If exports are cut, chip factories may slow production or stop temporarily.",
+     "zh": "如果出口被切断，芯片工厂可能减速生产或暂时停止。",
+     "tip": "cut off；slow production",
+     "focus": [
+      {
+       "text": "chip factories",
+       "meaning": "芯片工厂",
+       "note": "factory 是工厂的意思."
+      }
+     ]
+    },
+    {
+     "en": "Consumers may face higher prices and longer waits for electronics like phones and cars.",
+     "zh": "消费者可能面临电子产品如手机和汽车的更高价格和更长等待时间。",
+     "tip": "face higher prices；longer waits",
+     "focus": [
+      {
+       "text": "electronics like phones",
+       "meaning": "如手机等电子产品",
+       "note": "electronics 是电子产品的意思."
+      }
+     ]
+    },
+    {
+     "en": "The situation highlights the world's heavy dependence on a few key materials.",
+     "zh": "这一情况凸显了世界对少数关键材料的高度依赖。",
+     "tip": "highlight dependence on；few key materials",
+     "focus": [
+      {
+       "text": "heavy dependence",
+       "meaning": "高度依赖",
+       "note": "dependence on 是依赖的常用结构."
+      }
+     ]
+    },
+    {
+     "en": "Watch for policy changes from both the US and Chinese governments in the coming months.",
+     "zh": "关注未来几个月美国和中国政府的政策变化。",
+     "tip": "policy changes；coming months",
+     "focus": [
+      {
+       "text": "policy changes",
+       "meaning": "政策变化",
+       "note": "changes 是变化的意思."
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is expected to worsen in 2027 according to the briefing?",
+     "options": [
+      "Global chip shortage",
+      "Rare earth exports",
+      "US-China trade relations",
+      "Semiconductor production costs"
+     ],
+     "answer": 0,
+     "explainZh": "全球芯片短缺预计将在2027年加剧。"
+    },
+    {
+     "q": "Why might chip production slow down globally?",
+     "options": [
+      "Factories run out of electricity",
+      "China may restrict rare earth exports",
+      "Consumers stop buying electronics",
+      "New chip designs are too expensive"
+     ],
+     "answer": 1,
+     "explainZh": "中国可能限制稀土出口，而稀土对制造芯片至关重要。"
+    }
+   ]
+  },
+  {
+   "id": "can41i",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "publishedAt": "2026-12-23T16:43:29.000Z",
+   "title": "Cloudflare reports 3,000% jump in cyberattack calls",
+   "titleZh": "Cloudflare 12月网络攻击求助激增3000倍",
+   "summaryZh": "AI攻击工具让国家级黑客加速攻击，利用被忽视的安全漏洞。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Cloudflare reported a 3,000 percent jump in cyberattack response calls in December as AI hacking took off.",
+     "zh": "Cloudflare在12月报告称，随着AI黑客攻击兴起，网络攻击求助激增了3000%。",
+     "focus": [
+      {
+       "text": "3,000 percent jump",
+       "meaning": "3000%的激增",
+       "note": "强调增长幅度"
+      }
+     ]
+    },
+    {
+     "en": "AI-powered hacking tools allow attackers including nation-states to accelerate their campaigns.",
+     "zh": "AI驱动的黑客工具让包括国家级黑客在内的攻击者加速了他们的攻击活动。",
+     "focus": [
+      {
+       "text": "AI-powered hacking tools",
+       "meaning": "AI驱动的黑客工具",
+       "note": "核心技术手段"
+      }
+     ]
+    },
+    {
+     "en": "Attackers exploit overlooked security weaknesses that traditional methods miss.",
+     "zh": "攻击者利用传统方法忽视的安全漏洞。",
+     "focus": [
+      {
+       "text": "overlooked security weaknesses",
+       "meaning": "被忽视的安全漏洞",
+       "note": "强调容易被遗漏的目标"
+      }
+     ]
+    },
+    {
+     "en": "The surge shows how quickly AI can transform the cyber threat landscape.",
+     "zh": "这一激增展示了AI多快改变了网络威胁格局。",
+     "focus": [
+      {
+       "text": "transform the cyber threat landscape",
+       "meaning": "改变网络威胁格局",
+       "note": "强调局面的根本性转变"
+      }
+     ]
+    },
+    {
+     "en": "Cloudflare will continue monitoring the situation as AI hacking evolves worldwide.",
+     "zh": "Cloudflare将继续监控全球AI黑客攻击的演变情况。",
+     "focus": [
+      {
+       "text": "AI hacking evolves",
+       "meaning": "AI黑客攻击不断演变",
+       "note": "强调技术或手段的持续变化"
+      }
+     ]
+    },
+    {
+     "en": "Nation-states are using these tools to speed up offensive operations.",
+     "zh": "国家级实体正在使用这些工具加速进攻行动。",
+     "focus": [
+      {
+       "text": "speed up offensive operations",
+       "meaning": "加速进攻行动",
+       "note": "强调攻击速度的提升"
+      }
+     ]
+    },
+    {
+     "en": "Security experts warn that overlooked weaknesses pose serious risks to networks.",
+     "zh": "安全专家警告说，被忽视的漏洞对网络构成严重风险。",
+     "focus": [
+      {
+       "text": "pose serious risks",
+       "meaning": "构成严重风险",
+       "note": "强调风险的严重性"
+      }
+     ]
+    },
+    {
+     "en": "Users should update security software to defend against AI-driven attacks.",
+     "zh": "用户应更新安全软件以防御AI驱动的攻击。",
+     "focus": [
+      {
+       "text": "defend against AI-driven attacks",
+       "meaning": "防御AI驱动的攻击",
+       "note": "强调防护的重要性"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What caused the 3,000 percent jump in cyberattack response calls in December?",
+     "options": [
+      "A new cloud service launch",
+      "AI-powered hacking tools accelerating attacks",
+      "A change in internet regulations",
+      "An increase in user traffic"
+     ],
+     "answer": 1,
+     "explainZh": "AI驱动的黑客工具让攻击者加速了攻击活动，导致求助激增。"
+    },
+    {
+     "q": "Which group of attackers is mentioned as using AI tools to accelerate campaigns?",
+     "options": [
+      "Individual hackers only",
+      "Nation-states and other attackers",
+      "Only small businesses",
+      "Government agencies only"
+     ],
+     "answer": 1,
+     "explainZh": "文章提到包括国家级黑客在内的攻击者都在使用AI工具加速攻击。"
+    }
+   ]
+  },
+  {
+   "id": "20josm",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "publishedAt": "2026-12-23T22:19:38.000Z",
+   "title": "Sam Altman proposes new AI safety agency",
+   "titleZh": "山姆·奥特曼提议设立新的AI安全机构",
+   "summaryZh": "奥特曼在X平台表示AI安全需联邦政府关注，模型已超越人类在某些关键方面",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Sam Altman proposes a new federal agency for AI safety oversight",
+     "zh": "奥特曼提议设立新的联邦机构负责AI安全监督",
+     "tip": "主语是奥特曼；动词是proposes；注意preposition for后接什么",
+     "focus": [
+      {
+       "text": "federal agency",
+       "meaning": "联邦机构",
+       "note": "常用于政府或官方组织"
+      }
+     ]
+    },
+    {
+     "en": "He says AI safety requires the attention of the federal government",
+     "zh": "他说AI安全需要联邦政府的关注",
+     "tip": "requires后接of短语；注意requires the attention of",
+     "focus": [
+      {
+       "text": "requires the attention of",
+       "meaning": "需要……的关注",
+       "note": "固定搭配，表示需要重视"
+      }
+     ]
+    },
+    {
+     "en": "He argues advanced AI models now exceed human ability in important ways",
+     "zh": "他认为先进的AI模型现在在重要方面已超越人类能力",
+     "tip": "主语是models；动词是exceed；注意介词in后接什么",
+     "focus": [
+      {
+       "text": "in important ways",
+       "meaning": "在重要方面",
+       "note": "表示在关键领域的比较"
+      }
+     ]
+    },
+    {
+     "en": "He posted on X that current AI models are smarter than people in some areas",
+     "zh": "他在X平台发帖称当前AI模型在某些方面比人类更聪明",
+     "tip": "posted on X是固定表达；that引导的宾语从句",
+     "focus": [
+      {
+       "text": "smarter than people",
+       "meaning": "比人类更聪明",
+       "note": "比较级结构"
+      }
+     ]
+    },
+    {
+     "en": "The proposal comes as AI capabilities continue to advance rapidly",
+     "zh": "此提议随AI能力的快速进步而来",
+     "tip": "comes as引起的时间状语从句；注意continuing to advance",
+     "focus": [
+      {
+       "text": "continue to advance",
+       "meaning": "继续进步",
+       "note": "表示持续的发展过程"
+      }
+     ]
+    },
+    {
+     "en": "Many experts warn about risks of unsupervised powerful AI systems",
+     "zh": "许多专家警告未受监管的强大AI系统的风险",
+     "tip": "warn about后接名词短语；unsupervised表示未受监管",
+     "focus": [
+      {
+       "text": "unsupervised powerful AI",
+       "meaning": "未受监管的强大AI",
+       "note": "常见的技术讨论词汇"
+      }
+     ]
+    },
+    {
+     "en": "The tech industry closely watches government responses to AI development",
+     "zh": "科技行业密切关注政府对AI发展的响应",
+     "tip": "closely watches是现在进行时；industry表示行业",
+     "focus": [
+      {
+       "text": "government responses",
+       "meaning": "政府的响应",
+       "note": "表示政府如何回应某种情况"
+      }
+     ]
+    },
+    {
+     "en": "Regulators face pressure to balance innovation with public safety",
+     "zh": "监管者面临在创新与公共安全间取平衡的压力",
+     "tip": "balance A with B是固定结构；面临pressure to do something",
+     "focus": [
+      {
+       "text": "balance innovation with",
+       "meaning": "在……与……间取平衡",
+       "note": "表示在两者之间寻找中间地带"
+      }
+     ]
+    },
+    {
+     "en": "Watch for official announcements about the new agency structure",
+     "zh": "关注关于新机构结构的官方公告",
+     "tip": "watch for后接名词；announcements表示公告",
+     "focus": [
+      {
+       "text": "official announcements",
+       "meaning": "官方公告",
+       "note": "表示正式发布的消息"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Sam Altman propose regarding AI safety?",
+     "options": [
+      "A new federal agency for AI safety oversight",
+      "An international AI treaty",
+      "A ban on advanced AI development",
+      "A private sector AI safety board"
+     ],
+     "answer": 0,
+     "explainZh": "正确答案是A。文章第一句明确提到奥特曼提议设立新的联邦机构负责AI安全监督。"
+    }
+   ]
+  },
+  {
+   "id": "lx7lg0",
+   "category": "ai",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "publishedAt": "2026-12-23T17:00:00.000Z",
+   "title": "MIT Review shares border death data",
+   "titleZh": "MIT评论分享边境死亡数据",
+   "summaryZh": "MIT评论调查为何人员在US-Mexico边境死亡，并公开相关数据供他人分析。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "MIT Technology Review investigated deaths at the US-Mexico border where advanced surveillance technology is used.",
+     "zh": "MIT技术评论调查了在使用先进监控技术的US-Mexico边境发生的死亡事件。",
+     "tip": "主干 investigated deaths；where引导定语从句。听：where后主语倒置。",
+     "focus": []
+    },
+    {
+     "en": "The review collected and analyzed large amounts of data about border fatalities.",
+     "zh": "该评论收集并分析了关于边境死亡的大量数据。",
+     "tip": "主语 The review；收集并分析。听：collected和analyzed的ed发音。",
+     "focus": [
+      {
+       "text": "large amounts of",
+       "meaning": "大量的",
+       "note": "表示数量的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "MIT Technology Review is making this data publicly available for researchers and developers.",
+     "zh": "MIT技术评论正在向研究人员和开发人员公开这些数据。",
+     "tip": "making sth publicly available；研究人员和开发人员。听：publicly的重音在第二个音节。",
+     "focus": [
+      {
+       "text": "publicly available",
+       "meaning": "公开可用",
+       "note": "被动语态常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The data includes information about surveillance systems and border crossing incidents.",
+     "zh": "数据包括关于监控系统和边境越境事件的信息。",
+     "tip": "includes信息 about；surveillance系统。听：systems的s发清辅音。",
+     "focus": []
+    },
+    {
+     "en": "Researchers can use the data to analyze patterns and improve border safety measures.",
+     "zh": "研究人员可以利用这些数据分析模式并改善边境安全措施。",
+     "tip": "分析模式 improve safety measures。听：analyze的a发短音，注意连读。",
+     "focus": [
+      {
+       "text": "improve border safety",
+       "meaning": "改善边境安全",
+       "note": "固定搭配，表示加强安全"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did MIT Technology Review investigate?",
+     "options": [
+      "Deaths at the US-Mexico border",
+      "New surveillance technology",
+      "Political policies at the border",
+      "Economic data from Mexico"
+     ],
+     "answer": 0,
+     "explainZh": "标题和摘要明确提到调查边境死亡事件。"
+    },
+    {
+     "q": "What is the main purpose of making the data publicly available?",
+     "options": [
+      "To sell the data to companies",
+      "To help researchers analyze and build upon it",
+      "To replace government records",
+      "To promote new surveillance tech"
+     ],
+     "answer": 1,
+     "explainZh": "文中明确表示是为了让他人分析和建 upon，有广泛用途。"
+    }
+   ]
+  },
+  {
+   "id": "1ahzhdl",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-23T16:54:36.000Z",
+   "title": "Finland shoots down unmanned object near Russian border",
+   "titleZh": "芬兰在俄边境击落无人机",
+   "summaryZh": "两句中文：芬兰在俄罗斯边境附近击落一架无人机或导弹。官方未确认发射来源。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Finnish authorities confirmed an unmanned object was shot down near the eastern border with Russia yesterday.",
+     "zh": "芬兰当局证实，昨天在俄罗斯边境附近击落了一架无人机。",
+     "tip": "主语是芬兰当局；shot down 是短语动词，注意/d/的清辅音。",
+     "focus": [
+      {
+       "text": "shot down",
+       "meaning": "击落",
+       "note": "常用于军事或航空语境"
+      }
+     ]
+    },
+    {
+     "en": "Officials said the object was likely an unmanned aircraft or missile, but refused to confirm its origin.",
+     "zh": "官员称该物体可能是无人机或导弹，但拒绝确认其来源。",
+     "tip": "refuse to do sth 结构；注意/un/的弱读和/or的语流连接。",
+     "focus": [
+      {
+       "text": "unmanned aircraft",
+       "meaning": "无人机",
+       "note": "aviation 专用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The object crossed the border into Finnish airspace before being intercepted by the air force.",
+     "zh": "该物体越境进入芬兰领空后被空军拦截。",
+     "tip": "cross the border 短语；注意/ɪ/和/i:/的区别。",
+     "focus": [
+      {
+       "text": "intercepted by the air force",
+       "meaning": "被空军拦截",
+       "note": "被动语态常见于新闻"
+      }
+     ]
+    },
+    {
+     "en": "No casualties were reported as the incident happened in a remote, uninhabited area.",
+     "zh": "未报告人员伤亡，因为事件发生在偏远无人区。",
+     "tip": "no casualties 固定搭配；注意/were reported 的被动语态。",
+     "focus": []
+    },
+    {
+     "en": "Finland is a member of NATO and often monitors airspace for potential security threats.",
+     "zh": "芬兰是北约成员，经常监控领空以应对潜在安全威胁。",
+     "tip": "member of 结构；注意/əʊ/的长短音。",
+     "focus": [
+      {
+       "text": "potential security threats",
+       "meaning": "潜在安全威胁",
+       "note": "新闻词汇常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The incident highlights rising tensions in the Baltic region following recent geopolitical shifts.",
+     "zh": "此事件凸显了波罗的海地区地缘政治变动后紧张局势的升级。",
+     "tip": "highlight sb/sth 的用法；注意/rising tensions 的语流。",
+     "focus": [
+      {
+       "text": "geopolitical shifts",
+       "meaning": "地缘政治变动",
+       "note": "政治类新闻固定搭配"
+      }
+     ]
+    },
+    {
+     "en": "Authorities are investigating the source and type of the unmanned object involved.",
+     "zh": "当局正在调查涉事无人机或导弹的来源和类型。",
+     "tip": "investigate the source 和 investigate the type 两个并行结构；注意/v/和/f的区别。",
+     "focus": [
+      {
+       "text": "investigating the source",
+       "meaning": "调查来源",
+       "note": "警方或官方常用动作"
+      }
+     ]
+    },
+    {
+     "en": "Neighbouring countries are on high alert as they monitor the situation closely.",
+     "zh": "邻国提高警惕，密切关注局势发展。",
+     "tip": "be on high alert 固定表达；注意/are monitoring 的现在进行时。",
+     "focus": [
+      {
+       "text": "on high alert",
+       "meaning": "提高警惕",
+       "note": "新闻中常用的状态短语"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Finnish officials confirm about the object shot down near the Russian border?",
+     "options": [
+      "It was a commercial drone",
+      "It was likely an unmanned aircraft or missile",
+      "It was fired from a NATO country",
+      "It was a weather balloon"
+     ],
+     "answer": 1,
+     "explainZh": "官员称该物体可能是无人机或导弹，但拒绝确认其来源。"
+    },
+    {
+     "q": "Why did officials refuse to say whether the object had been fired from Russia?",
+     "options": [
+      "They lacked evidence",
+      "It was not relevant to the incident",
+      "They were not authorized to disclose the origin",
+      "They wanted to protect Russian interests"
+     ],
+     "answer": 2,
+     "explainZh": "官员拒绝确认发射来源，属于/news reporting中的常见做法。"
+    },
+    {
+     "q": "What was the location of the incident?",
+     "options": [
+      "Near the western border with Sweden",
+      "In the capital city Helsinki",
+      "Near the eastern border with Russia",
+      "In the Arctic Circle"
+     ],
+     "answer": 2,
+     "explainZh": "事件发生在芬兰与俄罗斯的东部边境附近。"
+    }
+   ]
+  },
+  {
+   "id": "u8gvsg",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-23T08:03:46.000Z",
+   "title": "Serbia picks new PM after student protests",
+   "titleZh": "塞尔维亚在学生抗议后选出新总理",
+   "summaryZh": "两句中文：学生运动两个月后终于同意总理人选。前央行行长德扬·什奥西奇是少数有国家机构经验的学生名单成员。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Two months after ousting President Vučić, student protesters finally agreed on a new prime minister candidate.",
+     "zh": "两个月后推翻武契奇总统后，学生抗议者终于就新总理人选达成一致。",
+     "tip": "主干：Two months after... finally agreed on...；听：注意 /aʊt/ 与 /ʌt/ 的区别，以及 /ˈprəʊtɛstəz/ 的重音。",
+     "focus": [
+      {
+       "text": "ousting President Vučić",
+       "meaning": "推翻武契奇总统",
+       "note": "political context，常用于新闻报道"
+      }
+     ]
+    },
+    {
+     "en": "Dejan Šoškić, former governor of the National Bank of Serbia, is the chosen candidate.",
+     "zh": "德扬·什奥西奇，前塞尔维亚国家银行行长，是被选中的候选人。",
+     "tip": "主干：Dejan... is the chosen candidate；听：/ˈʃɒkʃɪtʃ/ 的发音，注意 /ʃ/ 与 /tʃ/ 的区别。",
+     "focus": [
+      {
+       "text": "former governor of the National Bank",
+       "meaning": "前央行行长",
+       "note": "金融机构头衔，常见搭配"
+      }
+     ]
+    },
+    {
+     "en": "He is one of the very few from the Student List with experience running a major state institution.",
+     "zh": "他是学生名单中极少数有国家机构管理经验的人选。",
+     "tip": "主干：He is one of the very few with experience...；听：注意 /ˈɪnstɪtuːʃn/ 的重音和 /rʌnɪŋ/ 的弱读。",
+     "focus": [
+      {
+       "text": "running a major state institution",
+       "meaning": "管理主要国家机构",
+       "note": "动名词短语，表示持续的活动"
+      }
+     ]
+    },
+    {
+     "en": "The Student List is a group formed by students who led the protest movement against the previous government.",
+     "zh": "学生名单是由领导反对派政府抗议运动的学生组成的团体。",
+     "tip": "主干：The Student List is a group formed by...；听：注意 /ˈlɛd/ 的过去式发音和 /ˈprəʊtɛst/ 的连读。",
+     "focus": []
+    },
+    {
+     "en": "His appointment signals a possible shift towards technocratic governance in Serbia.",
+     "zh": "他的任命可能预示着塞尔维亚向技术官治转变。",
+     "tip": "主干：His appointment signals a possible shift...；听：注意 /ˈtɛknəkrət/ 的音标和 /ˈɡʌvənəns/ 的重音。",
+     "focus": [
+      {
+       "text": "technocratic governance",
+       "meaning": "技术官治",
+       "note": "政治体制术语，指由技术专家治理"
+      }
+     ]
+    },
+    {
+     "en": "Observers say this choice aims to restore public trust after months of unrest.",
+     "zh": "观察人士称，这一选择旨在在数月动荡后恢复公众信任。",
+     "tip": "主干：Observers say this choice aims to restore...；听：注意 /ˈɜːbˌsɜːvəz/ 的重音和 /rɪˈstɔːr/ 的连读。",
+     "focus": [
+      {
+       "text": "restore public trust",
+       "meaning": "恢复公众信任",
+       "note": "固定搭配，常用于政治语境"
+      }
+     ]
+    },
+    {
+     "en": "The new prime minister will face the challenge of economic reform and EU integration.",
+     "zh": "新总理将面临经济改革和欧盟融合的挑战。",
+     "tip": "主干：The new prime minister will face the challenge of...；听：注意 /ˈfiːsɪŋ/ 的发音和 /ɪnˈteɡreɪʃn/ 的重音。",
+     "focus": [
+      {
+       "text": "economic reform and EU integration",
+       "meaning": "经济改革和欧盟融合",
+       "note": "国际关系与经济发展的常见话题"
+      }
+     ]
+    },
+    {
+     "en": "Analysts will watch how the Student List performs in the upcoming parliamentary vote.",
+     "zh": "分析人士将关注学生名单在即将到来的议会选举中的表现。",
+     "tip": "主干：Analysts will watch how... performs...；听：注意 /ˈænəlist/ 的重音和 /wɪtʃ/ 的连读。",
+     "focus": []
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "3p5y5n",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-24T01:46:12.000Z",
+   "title": "Severe weather hits US before Christmas",
+   "titleZh": "严重天气袭击美国圣诞前",
+   "summaryZh": "美国中部和南部出现暴风雪和龙卷风威胁，圣诞前旅行高峰期出现严重天气。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Severe weather swept across the US on the busiest travel day before Christmas.",
+     "zh": "严重天气在圣诞前最繁忙的旅行日袭击了美国。",
+     "tip": "主干：Severe weather swept across；听：swept 过去式，注意 across 连读",
+     "focus": [
+      {
+       "text": "severe weather",
+       "meaning": "严重天气",
+       "note": "常用作主语或状语"
+      },
+      {
+       "text": "busiest travel day",
+       "meaning": "最繁忙的旅行日",
+       "note": "形容圣诞前的高峰期"
+      }
+     ]
+    },
+    {
+     "en": "Blizzard warnings are in place across large parts of the central US.",
+     "zh": "美国中部大部分地区已发布暴风雪警报。",
+     "tip": "主干：Blizzard warnings are in place；听：warnings 弱形式 /z/ 连读",
+     "focus": [
+      {
+       "text": "blizzard warnings",
+       "meaning": "暴风雪警报",
+       "note": "天气预报中的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The south faces threats of flash flooding and tornadoes.",
+     "zh": "南部面临闪血洪水和龙卷风的威胁。",
+     "tip": "主干：The south faces threats of；听：threats of 连读，flooding 元音拉长",
+     "focus": [
+      {
+       "text": "flash flooding",
+       "meaning": "闪血洪水",
+       "note": "形容突发性强的洪水"
+      },
+      {
+       "text": "tornadoes",
+       "meaning": "龙卷风",
+       "note": "重点发音 tornadoes 尾部 /z/"
+      }
+     ]
+    },
+    {
+     "en": "Travel disruptions are expected as millions journey home for the holidays.",
+     "zh": "预计将有数百万旅客在假期返程途中受阻。",
+     "tip": "主干：Travel disruptions are expected；听：disruptions 重音在第一音节",
+     "focus": [
+      {
+       "text": "travel disruptions",
+       "meaning": "旅行中断",
+       "note": "天气导致的航班或道路延误"
+      }
+     ]
+    },
+    {
+     "en": "Airlines and road authorities are preparing for challenging conditions.",
+     "zh": "航空公司和道路当局正准备应对艰难条件。",
+     "tip": "主干：Airlines and road authorities are preparing；听：are preparing 连读，注意 ed 发音",
+     "focus": [
+      {
+       "text": "challenging conditions",
+       "meaning": "艰难条件",
+       "note": "形容天气或运营环境困难"
+      }
+     ]
+    },
+    {
+     "en": "The combination of snow, ice and rain creates dangerous travel situations.",
+     "zh": "雪、冰和雨的组合造成了危险的旅行情况。",
+     "tip": "主干：The combination of... creates；听：combination of 连读，situations 重音在第二音节",
+     "focus": [
+      {
+       "text": "dangerous travel",
+       "meaning": "危险的旅行",
+       "note": "常用搭配，形容安全风险"
+      }
+     ]
+    },
+    {
+     "en": "Meteorologists advise people to check forecasts before departing.",
+     "zh": "气象专家建议人们出发前查看天气预报。",
+     "tip": "主干：Meteorologists advise people to check；听：advise 重音在第二音节，notice 连读",
+     "focus": [
+      {
+       "text": "check forecasts",
+       "meaning": "查看预报",
+       "note": "出行前的重要步骤"
+      }
+     ]
+    },
+    {
+     "en": "Authorities warn of possible power outages in affected areas.",
+     "zh": "当局警告受影响地区可能出现停电。",
+     "tip": "主干：Authorities warn of possible；听：warn of 连读，possible 重音在第二音节",
+     "focus": [
+      {
+       "text": "power outages",
+       "meaning": "停电",
+       "note": "冬季风暴常见的后果"
+      }
+     ]
+    },
+    {
+     "en": "Travelers should allow extra time and pack emergency supplies.",
+     "zh": "旅客应额外留出时间并准备应急物资。",
+     "tip": "主干：Travelers should allow extra time；听：allow 发音 /əˈlaʊ/，注意 should 的弱形式",
+     "focus": [
+      {
+       "text": "emergency supplies",
+       "meaning": "应急物资",
+       "note": "包括食物水充电宝等"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What weather threats are mentioned for the southern US?",
+     "options": [
+      "Hurricanes and typhoons",
+      "Flash flooding and tornadoes",
+      "Drought and heatwaves",
+      "Snow and ice storms"
+     ],
+     "answer": 1,
+     "explainZh": "南部面临闪血洪水和龙卷风的威胁，这是摘要中提到的主要天气风险。"
+    },
+    {
+     "q": "What is expected on the busiest travel day before Christmas according to the report?",
+     "options": [
+      "Clear skies and smooth travel",
+      "Severe weather causing disruptions",
+      "Increased flight prices",
+      "Government travel bans"
+     ],
+     "answer": 1,
+     "explainZh": "摘要提到大部分美国中部和南部出现暴风雪和龙卷风威胁，旅行将受阻。"
+    }
+   ]
+  }
+ ]
+}
