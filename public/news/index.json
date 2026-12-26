@@ -1,7 +1,15 @@
 {
- "latest": "2026-12-25",
- "updatedAt": "2026-12-25T02:49:49.466Z",
+ "latest": "2026-12-26",
+ "updatedAt": "2026-12-26T02:39:37.435Z",
  "days": [
+  {
+   "date": "2026-12-26",
+   "count": 9,
+   "ai": 5,
+   "world": 4,
+   "sentences": 76,
+   "headline": "Things应用添加ChatGPT和Claude AI"
+  },
   {
    "date": "2026-12-25",
    "count": 10,
